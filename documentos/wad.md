@@ -142,15 +142,24 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 </div>
 
 ### 2.1.4. Solução (sprints 1 a 5): 
-A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
+&nbsp;&nbsp;&nbsp;&nbsp;A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
 
-A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [1].
+&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [1].
 
-O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
+&nbsp;&nbsp;&nbsp;&nbsp;O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
 
-### 2.1.5. Proposta de Valor (sprint 1)
+### 2.1.5. Proposta de Valor
 
-*Posicione aqui o canvas de proposta de valor. Descreva os aspectos essenciais para a criação de valor da ideia do produto com o objetivo de ajudar a entender melhor a realidade do cliente e entregar uma solução que está alinhado com o que ele espera.*
+&nbsp;&nbsp;&nbsp;&nbsp;A proposta de valor, segundo [2] e [3], consiste em uma análise do consumidor que visa a compreender as dores, necessidades e desejos do cliente; dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público alvo. Nesse sentido, o canvas de proposta de valor (Figura X) é a ferramenta visual para organização da análise feita. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente, a fim de adequar o projeto às necessidades do cliente. Nessa etapa, avaliam-se quais as dores (Pains) dos clientes, isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (Gains) que os clientes adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (Costumer Jobs) que o cliente tenta executar, mas demanda novas soluções. Em seguida, deve-se, com base nas conclusões sobre o cliente, propor uma solução em três fases: analgésicos (Pain Relievers), criadores de ganho (Gain Creators) e produtos e serviços (Products and Services). Os analgésicos representam como a solução aliviará as dores do cliente, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor aos clientes e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa.
+
+<div align="center">
+<sub>Figura x - Canvas da Proposta de Valor</sub>
+<img src="../assets/images/documentos/proposta_de_valor.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024) com template de [4]</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação web proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
 
 ### 2.1.6. Matriz de Riscos (sprint 1)
 
@@ -263,17 +272,15 @@ Critério de aceite ... | CR...
 
 # <a name="c7"></a>7. Referências (sprints 1 a 5)
 
-_Incluir as principais referências de seu projeto, para que seu parceiro possa consultar caso ele se interessar em aprofundar. Um exemplo de referência de livro e de site:_<br>
-
-LUCK, Heloisa. Liderança em gestão escolar. 4. ed. Petrópolis: Vozes, 2010. <br>
-SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publicação: Nome da editora, Ano de publicação. <br>
-
-INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
-SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
-
 [1]  [Guia completo] O que é análise de dados? Para que serve? Disponível em: https://www.cortex-intelligence.com/blog/inteligencia-de-mercado/o-que-e-analise-de-dados. Acesso em: 23 abr. 2024
 
-‌
+[2] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: <https://www.youtube.com/watch?v=ReM1uqmVfP0>
+
+‌[3] Canvas de proposta de valor: para que serve e como preencher. Disponível em: <https://blog.somostera.com/product-management/canvas-de-proposta-de-valor>.
+
+[4] STRATEGYZER AG. Strategyzer | Trusted by over 5 million business practitioners. Disponível em: <https://www.strategyzer.com/>.
+
+
 
 # <a name="c8"></a>Anexos
 
