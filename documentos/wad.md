@@ -83,7 +83,63 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 ### 2.1.3. Análise SWOT (sprint 1)
 
-*Posicione aqui a análise SWOT relacionada ao parceiro de projeto. Utilize a análise SWOT para fazer uma análise ambiental do parceiro no âmbito estratégico. Leve em consideração o contexto da indústria, concorrência e as características do ambiente interno (forças e fraquezas) e externo (oportunidades e ameaças) do parceiro.*
+&nbsp;&nbsp;&nbsp;&nbsp; A análise SWOT do INSPA, Instituto de Saúde e Psicologia Animal, oferece uma visão estratégica abrangente do ambiente interno e externo desta instituição(figura x). Ao examinar as forças, fraquezas, oportunidades e ameaças que moldam o seu contexto operacional, podemos identificar áreas-chave de vantagem competitiva e potenciais desafios. Esta análise serve como uma ferramenta fundamental para o INSPA na formulação de estratégias eficazes para maximizar seus pontos fortes, superar suas fraquezas, capitalizar oportunidades emergentes e mitigar ameaças futuras. 
+
+### FORÇAS:
+
+#### Reputação e pioneirismo
+&nbsp;&nbsp;&nbsp;&nbsp; O INSPA é reconhecido como pioneiro na área de saúde e psicologia animal, estabelecendo uma sólida reputação ao longo dos anos.
+
+#### Ampla oferta educacional
+&nbsp;&nbsp;&nbsp;&nbsp; A empresa oferece uma variedade de cursos e programas de pós-graduação, demonstrando sua experiência e capacidade de atender às demandas do mercado.
+
+#### Parcerias estratégicas
+&nbsp;&nbsp;&nbsp;&nbsp; A realização de parcerias com universidades renomadas para oferecer cursos de pós-graduação em Comportamento Animal amplia sua oferta educacional e credibilidade.
+
+### FRAQUEZAS:
+
+#### Limitação geográfica
+&nbsp;&nbsp;&nbsp;&nbsp; Embora tenha impacto nacional e internacional, o INSPA pode enfrentar desafios para alcançar regiões remotas ou menos desenvolvidas.
+
+#### Falta de diversificação de serviços
+&nbsp;&nbsp;&nbsp;&nbsp; A empresa pode se tornar vulnerável se sua oferta educacional não se diversificar o suficiente para acompanhar as mudanças nas demandas do mercado.
+
+#### Carência de colaboradores qualificados
+&nbsp;&nbsp;&nbsp;&nbsp; A instituição pode enfrentar desafios na manutenção de um corpo docente de alto nível, o que pode impactar a qualidade do ensino oferecido.
+
+### OPORTUNIDADES:
+
+#### Crescente interesse em bem-estar animal
+&nbsp;&nbsp;&nbsp;&nbsp; O aumento da conscientização sobre o bem-estar animal cria oportunidades para expandir a demanda por cursos e serviços oferecidos pelo INSPA.
+
+#### Expansão internacional
+&nbsp;&nbsp;&nbsp;&nbsp; A reputação estabelecida da empresa e seu compromisso com o desenvolvimento do campo podem facilitar a expansão para novos mercados internacionais.
+
+#### Avanços tecnológicos
+&nbsp;&nbsp;&nbsp;&nbsp; A integração de tecnologias educacionais pode abrir novas formas de entrega de cursos e programas, alcançando um público mais amplo e diversificado.
+
+#### Demanda por serviços de consultoria especializada
+&nbsp;&nbsp;&nbsp;&nbsp; A crescente conscientização sobre o bem-estar animal pode gerar uma demanda por serviços de consultoria especializada, como orientação comportamental e treinamento de tutores, oferecendo ao INSPA a oportunidade de expandir sua oferta além dos cursos tradicionais.
+
+### AMEAÇAS:
+
+#### Concorrência crescente
+&nbsp;&nbsp;&nbsp;&nbsp; O aumento da concorrência de outras instituições educacionais e empresas no campo do bem-estar animal pode impactar a participação de mercado do INSPA.
+
+#### Regulamentação
+&nbsp;&nbsp;&nbsp;&nbsp; Mudanças nas regulamentações governamentais relacionadas ao ensino e prática em saúde animal podem afetar as operações da empresa.
+
+#### Flutuações econômicas
+&nbsp;&nbsp;&nbsp;&nbsp; Instabilidade econômica pode influenciar negativamente a capacidade dos clientes de investir em educação e serviços relacionados a animais.
+
+#### Riscos tecnológicos
+&nbsp;&nbsp;&nbsp;&nbsp; Dependência excessiva de plataformas tecnológicas pode expor a empresa a riscos relacionados à segurança de dados e interrupções no serviço.
+
+<div align="center">
+<sub>Figura x - Análise SWOT</sub>
+<img src="https://github.com/Inteli-College/2024-1B-T14-IN02-G04/blob/docs/matriz-swot/assets/images/matrizSwot.png">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 ### 2.1.4. Solução (sprints 1 a 5): 
 *(entre 20 e 60 palavras para cada subitem)*
