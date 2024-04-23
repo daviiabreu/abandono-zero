@@ -137,7 +137,7 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 <div align="center">
 <sub>Figura x - Análise SWOT</sub>
-<img src="https://github.com/Inteli-College/2024-1B-T14-IN02-G04/blob/docs/matriz-swot/assets/images/matrizSwot.png">
+<img src="../assets/images/documentos/matrizSwot.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
