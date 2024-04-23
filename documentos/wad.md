@@ -142,13 +142,11 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 </div>
 
 ### 2.1.4. Solução (sprints 1 a 5): 
-*(entre 20 e 60 palavras para cada subitem)*
-1. qual é o problema a ser resolvido 
-2. quais os dados disponíveis (fonte e conteúdo - exemplo: dados da área de Compras da empresa descrevendo seus fornecedores - se não houver, apenas indique "não se aplica") 
-3. qual a solução proposta 
-4. como a solução proposta deverá ser utilizada 
-5. quais os benefícios trazidos pela solução proposta 
-6. qual será o critério de sucesso e qual medida será utilizada para o avaliar 
+A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
+
+A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [1].
+
+O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
 
 ### 2.1.5. Proposta de Valor (sprint 1)
 
@@ -272,6 +270,10 @@ SOBRENOME, Nome. Título do livro: subtítulo do livro. Edição. Cidade de publ
 
 INTELI. Adalove. Disponível em: https://adalove.inteli.edu.br/feed. Acesso em: 1 out. 2023 <br>
 SOBRENOME, Nome. Título do site. Disponível em: link do site. Acesso em: Dia Mês Ano
+
+[1]  [Guia completo] O que é análise de dados? Para que serve? Disponível em: https://www.cortex-intelligence.com/blog/inteligencia-de-mercado/o-que-e-analise-de-dados. Acesso em: 23 abr. 2024
+
+‌
 
 # <a name="c8"></a>Anexos
 
