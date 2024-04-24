@@ -46,7 +46,7 @@
 
 ### 2.1.1. Contexto da indústria (sprint 1)
 
-*Posicione aqui o texto que explica o contexto da indústria/mercado do qual o parceiro de projeto faz parte. Contextualize o segmento de atuação do parceiro (pode ser indústria, comércio ou serviço). Caracterize as atividades executadas pelo negócio do parceiro e a abrangência de suas atividades (âmbito internacional, nacional ou regional).*
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; O INSPA - Instituto de Saúde e Psicologia Animal é pioneira na área da educação brasileira através da criação de cursos e programas de pós-graduação que mediam o bem-estar e a interação humano-animal. A educação por meio de cursos de pós-graduação é uma estratégia de aprendizagem abrangente e aplicável a todos, visando resolver desafios na interação entre humanos e animais. [1] Em 2018, o INSPA foi responsável também pelo lançamento da primeira pós-graduação sobre Psicofarmacologia Veterinária, consolidando na prática o conceito de psiquiatria veterinária e consolidando-se no mercado. [2] O mercado PET gerou R$46,8 bilhões em receitas no ano de 2023, sendo R$10 bilhões provenientes de novos serviços pets, como por exemplo a venda de cursos que se deu início com o INSPA. [3] Nesse cenário de venda de cursos de pós-graduação há somente um concorrente em questão, que é o Instituto Qualitas, tendo uma abrangência nacional a eles. Entretanto, é um mercado em crescimento onde o INSPA teve um início promissor e ocupou uma lacuna que até 2011(ano de criação do INSPA)era muito pouco aparente.
 
 ### 2.1.2. Modelo de 5 Forças de Porter (sprint 1)
 
