@@ -44,7 +44,7 @@
 
 # <a name="c1"></a>1. Introdução (sprints 1 a 5)
 
-A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
+&nbsp;&nbsp;&nbsp;&nbsp;A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
 
 
 # <a name="c2"></a>2. Visão Geral da Aplicação Web (sprint 1)
@@ -73,7 +73,7 @@ A problemática central está na falta de dados e base científica relacionados 
 
 **Rivalidade entre os concorrentes existentes:** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada
+&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada.
 
 **Ameaça de novos entrantes:** 
 
@@ -212,7 +212,7 @@ A problemática central está na falta de dados e base científica relacionados 
     - Análise da Vertente: Divergências de ideias e comunicação ineficaz podem resultar em conflitos e atrasos na tomada de decisões.
     - Plano de Ação: Estabelecer canais de comunicação claros e eficazes, promover uma cultura de colaboração e respeito mútuo.
 
-## Oportunidades:
+#### Oportunidades:
 
 1. Educação e conscientização da comunidade:
     - Análise da Vertente: A oportunidade de educar e conscientizar a comunidade pode resultar em uma mudança positiva de comportamento em relação ao abandono de animais de estimação.
@@ -280,7 +280,7 @@ A problemática central está na falta de dados e base científica relacionados 
 
 ## 2.3. User Stories (sprints 1 a 5)
 
-O User Stories é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
+&nbsp;&nbsp;&nbsp;&nbsp;O User Stories é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
 Identificação | US01
 --- | ---
