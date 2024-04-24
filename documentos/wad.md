@@ -177,24 +177,92 @@
 
 ### 2.1.6. Matriz de Riscos (sprint 1)
 
-*Registre na matriz os riscos identificados no projeto, visando avaliar situações que possam representar ameaças e oportunidades, bem como os impactos relevantes sobre o projeto. Apresente os riscos, ressaltando, para cada um, impactos e probabilidades com plano de ação e respostas.*
+&nbsp;&nbsp;&nbsp;&nbsp;A matriz de riscos desempenha um papel crucial na gestão de projetos e no gerenciamento de riscos, sendo uma ferramenta visual que facilita a identificação, classificação e avaliação dos riscos e oportunidades em um projeto. Tipicamente, os riscos são organizados com base em sua probabilidade e impacto, oferecendo uma visão clara dos desafios principais que podem impactar o sucesso do projeto. Ao priorizar esforços de mitigação e desenvolver estratégias, as equipes de projeto podem lidar de forma eficaz com os riscos identificados. Em suma, a matriz de riscos é essencial para tomar decisões informadas e garantir que os projetos estejam prontos para enfrentar obstáculos ou aproveitar oportunidades (Figura Y).
+
+<div align="center">
+<sub>Figura Y - Matriz de Risco</sub>
+<img src="../assets/images/documentos/matriz_risco_inspa.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+#### Riscos:
+
+1. Problemas técnicos e problemas de saúde:
+    - Análise da Vertente: Esses problemas podem surgir devido à falta de familiaridade da equipe com a as tecnologias que serão utilizadas no projeto e questões de saúde que podem afetar a produtividade.
+    - Plano de Ação: Os membros da equipe podem oferecer ajuda e suporte uns aos outros nos conteúdos que serão passados em sala de aula, além de poderem consultar professores e monitores. No quesito da saúde, pode ser feito o gerenciamento das atividades dos membros que tiverem problemas de saúde ao longo do projeto, de forma à não prejudicar a equipe.
+
+2. Tempo insuficiente:
+    - Análise da Vertente: A falta de tempo pode resultar em entregas atrasadas ou incompletas devido a uma estimativa inadequada do tempo necessário para concluir as tarefas.
+    - Plano de Ação: Realizar uma análise detalhada do cronograma do projeto, identificando as tarefas críticas e estimando realisticamente o tempo necessário para cada uma delas. Priorizar tarefas essenciais e revisar regularmente o progresso do projeto para garantir que o cronograma seja cumprido.
+
+3. Segurança dos dados dos respondentes:
+    - Análise da Vertente: A segurança dos dados é uma preocupação importante devido ao potencial impacto negativo de uma violação de dados na confiança dos usuários e na reputação da empresa.
+    - Plano de Ação: Implementar medidas de segurança robustas, como criptografia de dados, controle de acesso e políticas de privacidade claras. Além disso, manter o time atualizado sobre as melhores práticas de proteção de dados, sempre pedindo ajuda aos professores, seria uma ótima prática.
+
+4. Conformidade regulatória:
+    - Análise da Vertente: O não cumprimento das regulamentações pode resultar em penalidades legais e danos à reputação da empresa.
+    - Plano de Ação: Realizar uma análise das regulamentações aplicáveis, como a LGPD, e implementar políticas e procedimentos para garantir a conformidade. Ter o acompanhamento dos professores nesse ponto será essencial.
+
+5. Falhas e bugs no código:
+    - Análise da Vertente: Falhas e bugs no código podem comprometer a funcionalidade e usabilidade da aplicação.
+    - Plano de Ação: Implementar práticas de desenvolvimento de software efetivas, como revisões de código, testes de unidade e integração contínua. Realizar testes extensivos de qualidade para identificar e corrigir falhas antes do lançamento da aplicação.
+
+6. Erros de usabilidade e escopo mal interpretado:
+    - Análise da Vertente: Erros de usabilidade podem surgir devido a uma interpretação inadequada dos requisitos do projeto.
+    - Plano de Ação: Realizar uma análise detalhada dos requisitos do projeto, envolvendo os parceiros de projeto no processo de definição de requisitos sempre que possível, aproveitando-se das apresentações ao final de cada sprint. Realizar testes de usabilidade com usuários reais para identificar e corrigir problemas de usabilidade antes do lançamento da aplicação.
+
+7. Ideias diferentes para tomada de decisão e comunicação ineficiente:
+    - Análise da Vertente: Divergências de ideias e comunicação ineficaz podem resultar em conflitos e atrasos na tomada de decisões.
+    - Plano de Ação: Estabelecer canais de comunicação claros e eficazes, promover uma cultura de colaboração e respeito mútuo.
+
+## Oportunidades:
+
+1. Educação e conscientização da comunidade:
+    - Análise da Vertente: A oportunidade de educar e conscientizar a comunidade pode resultar em uma mudança positiva de comportamento em relação ao abandono de animais de estimação.
+    - Plano de Ação: Desenvolver, caso possível, ao final do formulário, uma página para levar o respondente a mais informações sobre o assunto do abando de cães, no sentido de conscientizá-lo.
+
+2. Potencial de expansão da pesquisa no futuro:
+    - Análise da Vertente: Os insights obtidos com a pesquisa podem servir como base para futuros estudos e investigações sobre o tema.
+    - Plano de Ação: Fazer uma base de dados robusta que possa ser utilizada com facilidade no futuro e fazer um site agradável para atrair mais respostas para o formulário.
+
+3. Site agradável visualmente que atraia mais respondentes:
+    - Análise da Vertente: Um site visualmente atraente pode aumentar a participação na pesquisa e melhorar a representatividade dos dados coletados.
+    - Plano de Ação:*Investir em design de interface de usuário e experiência do usuário (UI/UX), utilizando elementos visuais atrativos e intuitivos para incentivar a participação na pesquisa.
+
+4. Proposta bem apresentada para gerar respostas mais fidedignas:
+    - Análise da Vertente: Uma proposta bem apresentada pode aumentar a credibilidade da pesquisa e incentivar respostas mais honestas e detalhadas dos respondentes.
+    - Plano de Ação: Desenvolver uma proposta clara e persuasiva, destacando a importância e relevância da pesquisa, e fornecendo informações detalhadas sobre a metodologia e objetivos do estudo.
+
+5. Reconhecimento do INSPA pela pesquisa:
+    - Análise da Vertente: O sucesso da pesquisa pode aumentar o reconhecimento e a reputação do INSPA na área de estudos sobre comportamento animal.
+    - Plano de Ação: Desenvolver a aplicação de forma a contribuir para que isso aconteça, trazendo uma base de dados robusta para a aplicação, um formulário que atraia mais respostas, entre outros.
+
+6. Construção de uma comunidade ativa:
+    - Análise da Vertente: O projeto oferece a oportunidade de construir uma comunidade ativa de tutores de animais de estimação interessados em contribuir para a pesquisa e compartilhar experiências.
+    - Plano de Ação: Criar fóruns de discussão, grupos de apoio e eventos para envolver a comunidade, e incentivar a participação e interação entre os membros.
+
+7. Esquema customer get customer para atrair respondentes:
+    - Análise da Vertente: Implementar um esquema "customer get customer" pode aumentar o número de respondentes e melhorar a representatividade dos dados coletados.
+    - Plano de Ação: Criar um programa de incentivo para os participantes existentes que indicarem novos respondentes, oferecendo recompensas ou benefícios para incentivar o engajamento e a participação na pesquisa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ao identificar e abordar esses riscos e oportunidades com planos de ação específicos, a equipe pode aumentar as chances de sucesso do projeto e alcançar seus objetivos de forma eficaz.
 
 ## 2.2. Personas (sprint 1)
 
 <div align="center">
-<sub>Figura x - Persona Catarina</sub>
+<sub>Figura A - Persona Catarina</sub>
 <img src="../assets/images/documentos/persona_catarina.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura x - Persona José</sub>
+<sub>Figura B - Persona José</sub>
 <img src="../assets/images/documentos/persona_jose.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura x - Persona Nathalia</sub>
+<sub>Figura C - Persona Nathalia</sub>
 <img src="../assets/images/documentos/persona_nathalia.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
