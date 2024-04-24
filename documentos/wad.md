@@ -3,11 +3,21 @@
 
 # WAD - Web Application Document - Módulo 2 - Inteli
 
-**_Os trechos em itálico servem apenas como guia para o preenchimento da seção. Por esse motivo, não devem fazer parte da documentação final_**
+## Patrulha Canina
 
-## Nome do Grupo
+#### <a href="https://www.linkedin.com/in/davi-abreu-da-silveira/">Davi Abreu da Silveira</a>
 
-#### Nomes dos integrantes do grupo
+#### <a href="https://www.linkedin.com/in/felipe-zillo-72b367247/">Felipe Gutierres Zillo</a>
+
+#### <a href="https://www.linkedin.com/in/j%C3%BAlia-alvesdejesus/">Júlia Alves de Jesus</a>
+
+#### <a href="https://www.linkedin.com/in/mateus-martins-pretti-03ba952b4/">Mateus Martins Silveira Pretti</a>
+
+#### <a href="https://www.linkedin.com/in/rafael-barbosa-b4386b293/">Rafael Rocha Barbosa</a>
+
+#### <a href="https://www.linkedin.com/in/renan-reis-483a10289/">Renan Sabino dos Reis</a>
+
+#### <a href="https://www.linkedin.com/in/sophia-emanuele-de-senne-silva/">Sophia Emanuele de Senne Silva</a>
 
 
 
@@ -50,9 +60,9 @@
 
 ### 2.1.2. Modelo de 5 Forças de Porter (sprint 1)
 
-Desenvolvido pelo professor da Harvard Business School Michael Porter, o Modelo das Cinco Forças de Porter é um modelo que analisa a competitividade de um setor industrial. Como o próprio nome já diz, existem 5 elementos importantes para essa análise: a rivalidade entre empresas do mesmo segmento, o poder de barganha dos fornecedores e dos clientes, a ameaça de produtos substitutos e a possibilidade de entrada de novos concorrentes. Esses fatores influenciam a dinâmica competitiva do setor,e com isso,  afetam  aspectos como a quantidade de clientes, preços, qualidade dos produtos, lucratividade das empresas, entre outros. 
+&nbsp;&nbsp;&nbsp;&nbsp;Desenvolvido pelo professor da Harvard Business School Michael Porter, o Modelo das Cinco Forças de Porter é um modelo que analisa a competitividade de um setor industrial. Como o próprio nome já diz, existem 5 elementos importantes para essa análise: a rivalidade entre empresas do mesmo segmento, o poder de barganha dos fornecedores e dos clientes, a ameaça de produtos substitutos e a possibilidade de entrada de novos concorrentes. Esses fatores influenciam a dinâmica competitiva do setor,e com isso,  afetam  aspectos como a quantidade de clientes, preços, qualidade dos produtos, lucratividade das empresas, entre outros. 
 
-A seguir temos a análise de 5 forças de Porter da empresa INSPA:
+&nbsp;&nbsp;&nbsp;&nbsp;A seguir temos a análise de 5 forças de Porter da empresa INSPA:
 
 <div align="center">
 <sub> Figura 1 - Análise 5 Forças de Porter </sub> <br>
@@ -62,23 +72,27 @@ A seguir temos a análise de 5 forças de Porter da empresa INSPA:
 <sup>Fonte: Material produzido pelos autores, 2024</sup>
 </div>
 
-Segue abaixo uma versão mais detalhada das 5 forças de Porter:
+&nbsp;&nbsp;&nbsp;&nbsp;Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 **Rivalidade entre os concorrentes existentes:** 
 
-&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada
+&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada
 
 **Ameaça de novos entrantes:** 
-&nbsp;&nbsp;É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Um grande ponto a ser levado em conta é que é preciso um bom investimento para a criação de cursos com a mesma qualidade da INSPA. Por isso, é um mercado que pode trazer muitos concorrentes, mas a ameaça é moderada.
+
+&nbsp;&nbsp;&nbsp;&nbsp;É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Um grande ponto a ser levado em conta é que é preciso um bom investimento para a criação de cursos com a mesma qualidade da INSPA. Por isso, é um mercado que pode trazer muitos concorrentes, mas a ameaça é moderada.
 
 **Poder de negociação dos fornecedores:**
-&nbsp;&nbsp;Os fornecedores do INSPA podem variar de materiais de estudo, de gravação, ou até professores e editores. Os produtos são fornecidos por várias empresas. Pensando nos profissionais, segundo Antônio Felipe Wouk, mais de 11.000 médicos veterinários são formados por ano, e pela baixa demanda, o poder de barganha se concentra no INSPA. Por isso, o poder de barganha dos fornecedores é baixo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os fornecedores do INSPA podem variar de materiais de estudo, de gravação, ou até professores e editores. Os produtos são fornecidos por várias empresas. Pensando nos profissionais, segundo Antônio Felipe Wouk, mais de 11.000 médicos veterinários são formados por ano, e pela baixa demanda, o poder de barganha se concentra no INSPA. Por isso, o poder de barganha dos fornecedores é baixo.
 
 **Ameaça de produtos ou serviços substitutos:**
-&nbsp;&nbsp;Por ser um mercado bem definido, existem poucos produtos diferentes que podem se caracterizar como uma ameaça. Por esse motivo, a ameaça de concorrentes é baixa.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por ser um mercado bem definido, existem poucos produtos diferentes que podem se caracterizar como uma ameaça. Por esse motivo, a ameaça de concorrentes é baixa.
 
 **Poder de barganha dos compradores:**
-&nbsp;&nbsp;Como já supracitado, o INSPA possui alguns concorrentes, dessa forma, os compradores têm o poder de escolher dentre várias empresas, por isso, o poder barganha dos compradores é alto.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Como já supracitado, o INSPA possui alguns concorrentes, dessa forma, os compradores têm o poder de escolher dentre várias empresas, por isso, o poder barganha dos compradores é alto.
 
 
 ### 2.1.3. Análise SWOT (sprint 1)
