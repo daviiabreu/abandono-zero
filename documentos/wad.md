@@ -167,7 +167,19 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 ## 2.2. Personas (sprint 1)
 
-*Posicione aqui suas Personas em forma de texto markdown com imagens, ou como imagem de template preenchido. Atualize esta seção ao longo do módulo se necessário.*
+"Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
+
+Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
+
+Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura A), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura B) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura C).
+
+De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda têm muitas motivações que a incentivem à fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
+
+José, homem idoso, é um dos principais interesses do projeto, já que podemos analisar pela sua persona que ele já abandonou cães e têm características que explicitam isso. Assim, ele é uma persona ideal para traçar o perfil das pessoas que praticam esse tipo de atitude, o objetivo final e central de tal projeto.
+
+Nathalia, com seu perfil praticamente "ideal", trará um bom norte ao projeto do oposto do que o José traz, que é o perfil de pessoas que são extremamente amigáveis e adoram animaiszinhos, nesse caso, especialmente cães. Sendo assim, as métricas que ela trouxer para a pesquisa servirão de norte e exemplo de como uma pessoa com o perfil como o dela é, sendo importantíssima para se chegar à uma conclusão no final das pesquisas.
+
+Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
 
 ## 2.3. User Stories (sprints 1 a 5)
 
