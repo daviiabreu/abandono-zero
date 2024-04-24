@@ -57,7 +57,7 @@ A seguir temos a análise de 5 forças de Porter da empresa INSPA:
 <div align="center">
 <sub> Figura 1 - Análise 5 Forças de Porter </sub> <br>
 	
-<img src="../assets/images/documentos/5ForcasPorter.png" width="100%" height="auto">
+<img src="../assets/images/documentos/5ForcasPorter.png" width="100%" height="auto" alt="5-Forças-de-Porter">
 	
 <sup>Fonte: Material produzido pelos autores, 2024</sup>
 </div>
@@ -141,7 +141,7 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-### 2.1.4. Solução (sprints 1 a 5): 
+### 2.1.4. Solução: 
 &nbsp;&nbsp;&nbsp;&nbsp;A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [1].
@@ -171,18 +171,29 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 ## 2.3. User Stories (sprints 1 a 5)
 
-*Posicione aqui a lista de User Stories levantadas para o projeto. Siga o template de User Stories e utilize a mesma referência USXX no roadmap de seu quadro Kanban. Indique todas as User Stories mapeadas, mesmo aquelas que não forem implementadas ao longo do projeto.*
+O User Stories é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
-*ATUALIZE ESTA SEÇÃO SEMPRE QUE ALGUMA DEMANDA MUDAR EM SEU PROJETO*
-
-*Template de User Story*
-Identificação | USXX (troque XX por numeração ordenada das User Stories)
+Identificação | US01
 --- | ---
-Persona | nome da Persona
-User Story | "como (papel/perfil), posso (ação/meta), para (benefício/razão)"
-Critério de aceite 1 | CR1: descrever cenário + testes de aceite
-Critério de aceite 2 | CR2: descrever cenário + testes de aceite
-Critério de aceite ... | CR...
+Persona | Nathalia Freitas
+User Story | "Como uma psicologa e mãe pet, quero fornecer minhas informações no formulário para contribuir com a pesquisa realizada"
+Critério de aceite 1 | CR1: O site deve permitir que o usuário insira suas respostas para as questões do formulário. <br> Validação: O site deve coletar essas informações e armazená-las no banco de dados.
+Critério de aceite 2 | CR1: O site deve permitir que o usuário passe ou volte uma pergunta. <br> Validação: O site apresenta a pergunta correspondente.
+Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou = O site apresenta a próxima pergunta <br> Recusou = O usuário não clicou no botão correto.
+
+Identificação | US02
+--- | ---
+Persona | José Freitas
+User Story | "Como um idoso, quero criar minha conta facilmente para ter acesso ao formulário"
+Critério de aceite 1 | CR1: O site deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O site deve fornecer uma tela de cadastro de dados.
+Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O site cria uma conta para o usuário <br> Recusou = O usuário não preencheu todas as informações necessárias.
+
+Identificação | US03
+--- | ---
+Persona | Catarina Oliveira
+User Story | "Como pesquisadora em comportamento animal, quero acessar estatísticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
+Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve verificar se o usuário tem conta de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
+Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
 
 # <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
 
