@@ -57,7 +57,7 @@ A seguir temos a análise de 5 forças de Porter da empresa INSPA:
 <div align="center">
 <sub> Figura 1 - Análise 5 Forças de Porter </sub> <br>
 	
-<img src="../assets/images/documentos/5ForcasPorter.png" width="100%" height="auto">
+<img src="../assets/images/documentos/5ForcasPorter.png" width="100%" height="auto" alt="5-Forças-de-Porter">
 	
 <sup>Fonte: Material produzido pelos autores, 2024</sup>
 </div>
@@ -141,7 +141,7 @@ Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-### 2.1.4. Solução (sprints 1 a 5): 
+### 2.1.4. Solução: 
 &nbsp;&nbsp;&nbsp;&nbsp;A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
 
 &nbsp;&nbsp;&nbsp;&nbsp;A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [1].
@@ -191,9 +191,9 @@ Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceit
 Identificação | US03
 --- | ---
 Persona | Catarina Oliveira
-User Story | "como pesquisadora em comportamento animal, quero acessar estatisticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
-Critério de aceite 1 | CR1: O site deve apresentar uma tela especifica para administradores <br> Validação: O site deve verificar se o usuário tem e-mail de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
-Teste de aceitação | CR1: Tentou acessor a página de administrador <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
+User Story | "Como pesquisadora em comportamento animal, quero acessar estatísticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
+Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve verificar se o usuário tem conta de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
+Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
 
 # <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
 
