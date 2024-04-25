@@ -44,7 +44,7 @@
 
 # <a name="c1"></a>1. Introdução (sprints 1 a 5)
 
-A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
+&nbsp;&nbsp;&nbsp;&nbsp;A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
 
 
 # <a name="c2"></a>2. Visão Geral da Aplicação Web (sprint 1)
@@ -73,7 +73,7 @@ A problemática central está na falta de dados e base científica relacionados 
 
 **Rivalidade entre os concorrentes existentes:** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada
+&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP (faculdade método de São Paulo) ou puc minas, mas a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas, mas o INSPA possui um grande diferencial na quantidade de animais englobados e, também, na qualidade. Por isso, a rivalidade entre concorrentes é considerada moderada.
 
 **Ameaça de novos entrantes:** 
 
@@ -212,7 +212,7 @@ A problemática central está na falta de dados e base científica relacionados 
     - Análise da Vertente: Divergências de ideias e comunicação ineficaz podem resultar em conflitos e atrasos na tomada de decisões.
     - Plano de Ação: Estabelecer canais de comunicação claros e eficazes, promover uma cultura de colaboração e respeito mútuo.
 
-## Oportunidades:
+#### Oportunidades:
 
 1. Educação e conscientização da comunidade:
     - Análise da Vertente: A oportunidade de educar e conscientizar a comunidade pode resultar em uma mudança positiva de comportamento em relação ao abandono de animais de estimação.
@@ -280,7 +280,7 @@ A problemática central está na falta de dados e base científica relacionados 
 
 ## 2.3. User Stories (sprints 1 a 5)
 
-O User Stories é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
+&nbsp;&nbsp;&nbsp;&nbsp;O User Stories é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
 Identificação | US01
 --- | ---
@@ -312,7 +312,113 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 
 ## 3.2. Wireframes (sprint 1)
 
-*Posicione aqui as imagens do wireframe construído para sua solução e, opcionalmente, o link para acesso (mantenha o link sempre público para visualização)*
+&nbsp;&nbsp;&nbsp;&nbsp;Wireframe, segundo [5], é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o wireframe do projeto (Figuras X a Y) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
+
+<div align="center">
+<sub>Figura X - Wireframe da Homepage</sub> <br>
+<img src="../assets/images/documentos/Wireframe_Mobile_Um.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da barra de navegação</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Dois.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de login</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Tres.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de cadastro</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Quatro.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de descrição dos idealizadores</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Cinco.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de cadastro</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Seis.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de formulário de cadastro</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Sete.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela do questionário</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Oito.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela visível ao administrador</sub>
+<img src="../assets/images/documentos/Wireframe_Mobile_Nove.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Representação da navegação entre as telas do wireframe</sub>
+<img src="../assets/images/documentos/navegacao_Entre_Telas.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da homepage e da tela de descrição dos idealizadores</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Um.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de login</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Dois.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela de cadastro</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Tres.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe </sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Quatro.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe do formulário de cadastro</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Cinco.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela do questionário</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Seis.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura X - Wireframe da tela do administrador</sub>
+<img src="../assets/images/documentos/Wireframe_Desktop_Sete.png" width="100%">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Na Figura A, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a User Story 1. Na tela representada na Figura B, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a User Story 2 também é atendida. Ainda, a tela visível na Figura C poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a User Story 3.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Portanto, por meio do wireframe é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
 
 ## 3.3. Guia de estilos (sprints 2 e 3)
 
@@ -399,6 +505,8 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 ‌[3] Canvas de proposta de valor: para que serve e como preencher. Disponível em: <https://blog.somostera.com/product-management/canvas-de-proposta-de-valor>.
 
 [4] STRATEGYZER AG. Strategyzer | Trusted by over 5 million business practitioners. Disponível em: <https://www.strategyzer.com/>.
+
+[5] Wireframe: O Que É e Como Criar Um Para Seus Projetos De UX Design? - Aela School. Disponível em: <https://aelaschool.com/pt/designdeinteracao/wireframe-o-que-e-como-desenhar/>. Acesso em: 24 abr. 2024.
 
 
 
