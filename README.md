@@ -86,9 +86,9 @@ npm start
 * 0.2.0 - XX/XX/2024
     * 
 * 0.1.0 - 26/04/2024
-    *Adiciona toda a análise da industria
-    *Adiciona Wireframe e a arquitetura MVC
-    *Adiciona personas e user Stories
+    * Adiciona toda a análise da industria
+    * Adiciona Wireframe e a arquitetura MVC
+    * Adiciona personas e user Stories
 
 ## 📋 Licença/License
 ```
