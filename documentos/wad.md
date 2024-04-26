@@ -320,11 +320,15 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+
 <div align="center">
 <sub>Figura X - Wireframe da barra de navegação</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Dois.png" width="100%">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa página abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
 <sub>Figura X - Wireframe da tela de login</sub>
@@ -332,11 +336,15 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
+
 <div align="center">
 <sub>Figura X - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Quatro.png" width="100%">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
 <sub>Figura X - Wireframe da tela de descrição dos idealizadores</sub>
@@ -344,11 +352,16 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+
 <div align="center">
 <sub>Figura X - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Seis.png" width="100%">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa parte do site é bem “clean”, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “Typeform”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
 <sub>Figura X - Wireframe da tela de formulário de cadastro</sub>
@@ -356,17 +369,25 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
+
+
 <div align="center">
 <sub>Figura X - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Oito.png" width="100%">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Para desktop, ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+
 <div align="center">
 <sub>Figura X - Wireframe da tela visível ao administrador</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Nove.png" width="100%">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Este é o rodapé do nosso site, onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+
 
 <div align="center">
 <sub>Figura X - Representação da navegação entre as telas do wireframe</sub>
