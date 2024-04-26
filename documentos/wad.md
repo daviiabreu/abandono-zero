@@ -77,7 +77,7 @@
 
 **Ameaça de novos entrantes:** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Um grande ponto a ser levado em conta é que é preciso um bom investimento para a criação de cursos com a mesma qualidade da INSPA. Por isso, é um mercado que pode trazer muitos concorrentes, mas a ameaça é moderada.
+&nbsp;&nbsp;&nbsp;&nbsp;É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Um grande ponto a ser levado em conta é que é preciso um bom investimento para a criação de cursos com a mesma qualidade do INSPA. Por isso, é um mercado que pode trazer muitos concorrentes, mas a ameaça é moderada.
 
 **Poder de negociação dos fornecedores:**
 
