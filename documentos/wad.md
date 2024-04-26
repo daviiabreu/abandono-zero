@@ -246,6 +246,12 @@
 
 ## 2.2. Personas
 
+&nbsp;&nbsp;&nbsp;&nbsp;"Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
+
 <div align="center">
 <sub>Figura 5 - Persona Catarina</sub>
 <img src="../assets/images/documentos/persona_catarina.png" width="100%" height="auto">
@@ -263,12 +269,6 @@
 <img src="../assets/images/documentos/persona_nathalia.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
-
-&nbsp;&nbsp;&nbsp;&nbsp;"Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
-
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
 
 &nbsp;&nbsp;&nbsp;&nbsp;De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda têm muitas motivações que a incentivem à fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
 
