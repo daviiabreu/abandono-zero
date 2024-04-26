@@ -49,8 +49,6 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 - <b>document</b>: aqui estão todos os documentos do projeto, como o Web Application  Document (WAD) bem como documentos complementares, na pasta "other".
 
-- <b>src</b>: Todo o código fonte criado para o desenvolvimento do projeto de aplicação web.
-
 - <b>README.md</b>: arquivo que serve como guia introdutório e explicação geral sobre o projeto e a aplicação (o mesmo arquivo que você está lendo agora).
 
 ## 💻 Configuração para desenvolvimento e execução do código
@@ -87,8 +85,10 @@ npm start
     * 
 * 0.2.0 - XX/XX/2024
     * 
-* 0.1.0 - XX/XX/2024
-    *
+* 0.1.0 - 26/04/2024
+    *Adiciona toda a análise da industria
+    *Adiciona Wireframe e a arquitetura MVC
+    *Adiciona personas e user Stories
 
 ## 📋 Licença/License
 ```
