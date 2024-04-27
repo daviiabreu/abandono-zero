@@ -339,7 +339,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelo autor (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O MVC acima (figura 10) representa a interação do administrador com o relátorio final. Ele tem acesso às respostas, que podem ser filtradas, e um relátorio.
+&nbsp;&nbsp;&nbsp;&nbsp;O MVC acima (figura 3) representa a interação do administrador com o relátorio final. Ele tem acesso às respostas, que podem ser filtradas, baixadas ou procuradas, além de um relátorio e um painel.
 
 ## 3.2. Wireframes
 &nbsp;&nbsp;&nbsp;&nbsp;Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 11 a 27) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
