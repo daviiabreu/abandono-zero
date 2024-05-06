@@ -495,7 +495,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Figura x - Paleta de cores</sub>
-<img src="../assets/images/documentos/colors.jpg" width="100%" height="auto">
+<img src="../assets/images/documentos/Colors.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
