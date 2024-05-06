@@ -1,6 +1,5 @@
 <img src="../assets/logointeli.png">
 
-
 # WAD - Web Application Document - Módulo 2 - Inteli
 
 ## Patrulha Canina
@@ -506,9 +505,155 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.3 Iconografia e imagens 
 
-*(esta subseção é opcional, caso não existam ícones e imagens, apague esta subseção)*
+&nbsp;&nbsp;&nbsp;&nbsp;Ícones são elementos visuais que ficam na interface do usuário. Eles representam objetos, ações, por meio de pequenas imagens. Eles são muito importantes pois agregam na usabilidade, acessibilidade e experiência do usuário em sites e apps, facilitando a comunicação entre o usuário e a interface.
 
-*posicione aqui imagens e textos contendo exemplos padronizados de ícones e imagens, com seus respectivos atributos de aplicação, utilizadas na solução*
+&nbsp;&nbsp;&nbsp;&nbsp;Os ícones têm várias funções em uma interface, como agregar e facilitar a compreensão. Eles ajudam os usuários a entender a função de um elemento em uma interface, sem ter que ler textos. Isso também agrega na otimização do espaço, já que eles são simples e pequenos, assim ocupam menos espaço e fazem com que alguns textos (que também ocupam espaço) sejam dispensáveis. Isso permite uma melhor utilização da interface, por exemplo.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
+
+<div align="center">
+<sub>Figura x - Icon</sub>
+<img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória.
+
+<div align="center">
+<sub>Figura x - Icon Entrar</sub>
+<img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.
+
+<div align="center">
+<sub>Figura x - Icon Infos</sub>
+<img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.
+
+<div align="center">
+<sub>Figura x - Icon Download</sub>
+<img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais "clean".
+
+<div align="center">
+<sub>Figura x - Icon Facebook</sub>
+<img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.
+
+<div align="center">
+<sub>Figura x - Icon Filtro</sub>
+<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados.
+
+<div align="center">
+<sub>Figura x - Icon Localização</sub>
+<img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.
+
+<div align="center">
+<sub>Figura x - Icon Change Language</sub>
+<img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto.
+
+<div align="center">
+<sub>Figura x - Icon Home</sub>
+<img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home".
+
+<div align="center">
+<sub>Figura x - Icon Infos</sub>
+<img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto.
+
+<div align="center">
+<sub>Figura x - Icon Instagram</sub>
+<img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.
+
+<div align="center">
+<sub>Figura x - Icon Lista</sub>
+<img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site.
+
+<div align="center">
+<sub>Figura x - Icon Perfil</sub>
+<img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje.
+
+<div align="center">
+<sub>Figura x - Icon Search</sub>
+<img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados.
+
+<div align="center">
+<sub>Figura x - Icon Share</sub>
+<img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães.
+
+<div align="center">
+<sub>Figura x - Icon Contatos</sub>
+<img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação.
+
+<div align="center">
+<sub>Figura x - Icon Delete Account</sub>
+<img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal.
+
+<div align="center">
+<sub>Figura x - Icon Whatsapp</sub>
+<img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto">
+<sup>Fonte: Bootstrap (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp.
 
 ## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
 
