@@ -44,7 +44,7 @@
 
 # <a name="c1"></a>1. Introdução (sprints 1 a 5)
 
-&nbsp;&nbsp;&nbsp;&nbsp;A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
+&nbsp;&nbsp;&nbsp;&nbsp; A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
 
 
 # <a name="c2"></a>2. Visão Geral da Aplicação Web
@@ -57,9 +57,9 @@
 
 ### 2.1.2. Modelo de 5 Forças de Porter
 
-&nbsp;&nbsp;&nbsp;&nbsp;Desenvolvido pelo professor da Harvard Business School Michael Porter, o Modelo das Cinco Forças de Porter é um modelo que analisa a competitividade de um setor industrial. Como o próprio nome já diz, existem 5 elementos importantes para essa análise: a rivalidade entre empresas do mesmo segmento, o poder de barganha dos fornecedores e dos clientes, a ameaça de produtos substitutos e a possibilidade de entrada de novos concorrentes. Esses fatores influenciam a dinâmica competitiva do setor,e com isso,  afetam  aspectos como a quantidade de clientes, preços, qualidade dos produtos, lucratividade das empresas, entre outros. 
+&nbsp;&nbsp;&nbsp;&nbsp; Desenvolvido pelo professor da Harvard Business School Michael Porter, o Modelo das Cinco Forças de Porter é um modelo que analisa a competitividade de um setor industrial. Como o próprio nome já diz, existem 5 elementos importantes para essa análise: a rivalidade entre empresas do mesmo segmento, o poder de barganha dos fornecedores e dos clientes, a ameaça de produtos substitutos e a possibilidade de entrada de novos concorrentes. Esses fatores influenciam a dinâmica competitiva do setor,e com isso,  afetam  aspectos como a quantidade de clientes, preços, qualidade dos produtos, lucratividade das empresas, entre outros. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;A seguir temos a análise de 5 forças de Porter da empresa INSPA:
+&nbsp;&nbsp;&nbsp;&nbsp; A seguir temos a análise de 5 forças de Porter da empresa INSPA:
 
 <div align="center">
 <sub> Figura 1 - Análise 5 Forças de Porter </sub> <br>
@@ -69,27 +69,27 @@
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Segue abaixo uma versão mais detalhada das 5 forças de Porter:
+&nbsp;&nbsp;&nbsp;&nbsp; Segue abaixo uma versão mais detalhada das 5 forças de Porter:
 
 **Rivalidade entre os concorrentes existentes:** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Existem diversos cursos de psicologia animal na internet, como os da FAMESP [[8]](#7-referências)(faculdade método de São Paulo) ou puc minas [[9]](#7-referências), outra a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas. Por isso, a rivalidade entre concorrentes é considerada alta.
+&nbsp;&nbsp;&nbsp;&nbsp; Existem diversos cursos de psicologia animal na internet, como os da FAMESP [[8]](#7-referências)(faculdade método de São Paulo) ou puc minas [[9]](#7-referências), outra a grande maioria é focada em cachorros, como a fitdog e a Educa Mundo. Dessa forma, existem muitos concorrentes que fazem coisas muito parecidas. Por isso, a rivalidade entre concorrentes é considerada alta.
 
 **Ameaça de novos entrantes:** 
 
-&nbsp;&nbsp;&nbsp;&nbsp;É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Por isso, é um mercado que pode trazer muitos concorrentes, então, a ameaça é alta.
+&nbsp;&nbsp;&nbsp;&nbsp; É necessário um estudo maior para criar uma empresa voltada para o mesmo fim, mas, pensando nos números de faculdades de zootecnia ou veterinária no Brasil, muitas pessoas já são capacitadas para desenvolver esse negócio. Por isso, é um mercado que pode trazer muitos concorrentes, então, a ameaça é alta.
 
 **Poder de negociação dos fornecedores:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os fornecedores do INSPA podem variar de materiais de estudo, de gravação, ou até professores e editores. Os produtos são fornecidos por várias empresas. Pensando nos profissionais, segundo [[10]](#7-referências), mais de 11.000 médicos veterinários são formados por ano, e pela baixa demanda, o poder de barganha se concentra no INSPA. Por isso, o poder de barganha dos fornecedores é baixo.
+&nbsp;&nbsp;&nbsp;&nbsp; Os fornecedores do INSPA podem variar de materiais de estudo, de gravação, ou até professores e editores. Os produtos são fornecidos por várias empresas. Pensando nos profissionais, segundo [[10]](#7-referências), mais de 11.000 médicos veterinários são formados por ano, e pela baixa demanda, o poder de barganha se concentra no INSPA. Por isso, o poder de barganha dos fornecedores é baixo.
 
 **Ameaça de produtos ou serviços substitutos:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por ser um mercado bem definido, existem poucos produtos diferentes que podem se caracterizar como uma ameaça. Por esse motivo, a ameaça de concorrentes é baixa.
+&nbsp;&nbsp;&nbsp;&nbsp; Por ser um mercado bem definido, existem poucos produtos diferentes que podem se caracterizar como uma ameaça. Por esse motivo, a ameaça de concorrentes é baixa.
 
 **Poder de barganha dos compradores:**
 
-&nbsp;&nbsp;&nbsp;&nbsp;Como já supracitado, o INSPA possui alguns concorrentes, dessa forma, os compradores têm o poder de escolher dentre várias empresas, por isso, o poder barganha dos compradores é alto.
+&nbsp;&nbsp;&nbsp;&nbsp; Como já supracitado, o INSPA possui alguns concorrentes, dessa forma, os compradores têm o poder de escolher dentre várias empresas, por isso, o poder barganha dos compradores é alto.
 
 
 ### 2.1.3. Análise SWOT
@@ -153,16 +153,16 @@
 </div>
 
 ### 2.1.4. Solução: 
-&nbsp;&nbsp;&nbsp;&nbsp;A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
+&nbsp;&nbsp;&nbsp;&nbsp; A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [[3]](#7-referências).
+&nbsp;&nbsp;&nbsp;&nbsp; A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [[3]](#7-referências).
 
-&nbsp;&nbsp;&nbsp;&nbsp;O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
+&nbsp;&nbsp;&nbsp;&nbsp; O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
 
 ### 2.1.5. Proposta de Valor
 
-&nbsp;&nbsp;&nbsp;&nbsp;A proposta de valor, segundo [[4]](#7-referências) e [[5]](#7-referências), consiste em uma análise do consumidor que visa a compreender as dores, necessidades e desejos do cliente; dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público alvo. Nesse sentido, o canvas de proposta de valor (Figura 3) é a ferramenta visual para organização da análise feita. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Primeiramente, faz-se uma análise do cliente, a fim de adequar o projeto às necessidades do cliente. Nessa etapa, avaliam-se quais as dores (_Pains_) dos clientes, isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (_Gains_) que os clientes adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (_Costumer Jobs_) que o cliente tenta executar, mas demanda novas soluções. Em seguida, deve-se, com base nas conclusões sobre o cliente, propor uma solução em três fases: analgésicos (_Pain Relievers_), criadores de ganho (_Gain Creators_) e produtos e serviços (_Products and Services_). Os analgésicos representam como a solução aliviará as dores do cliente, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor aos clientes e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa.
+&nbsp;&nbsp;&nbsp;&nbsp; A proposta de valor, segundo [[4]](#7-referências) e [[5]](#7-referências), consiste em uma análise do consumidor que visa a compreender as dores, necessidades e desejos do cliente; dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público alvo. Nesse sentido, o canvas de proposta de valor (Figura 3) é a ferramenta visual para organização da análise feita. <br>
+&nbsp;&nbsp;&nbsp;&nbsp; Primeiramente, faz-se uma análise do cliente, a fim de adequar o projeto às necessidades do cliente. Nessa etapa, avaliam-se quais as dores (_Pains_) dos clientes, isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (_Gains_) que os clientes adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (_Costumer Jobs_) que o cliente tenta executar, mas demanda novas soluções. Em seguida, deve-se, com base nas conclusões sobre o cliente, propor uma solução em três fases: analgésicos (_Pain Relievers_), criadores de ganho (_Gain Creators_) e produtos e serviços (_Products and Services_). Os analgésicos representam como a solução aliviará as dores do cliente, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor aos clientes e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa.
 
 <div align="center">
 <sub>Figura 3 - Canvas da Proposta de Valor</sub>
@@ -170,11 +170,11 @@
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação web proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação web proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
 
 ### 2.1.6. Matriz de Riscos (sprint 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;A matriz de riscos desempenha um papel crucial na gestão de projetos e no gerenciamento de riscos, sendo uma ferramenta visual que facilita a identificação, classificação e avaliação dos riscos e oportunidades em um projeto. Tipicamente, os riscos são organizados com base em sua probabilidade e impacto, oferecendo uma visão clara dos desafios principais que podem impactar o sucesso do projeto. Ao priorizar esforços de mitigação e desenvolver estratégias, as equipes de projeto podem lidar de forma eficaz com os riscos identificados. Em suma, a matriz de riscos é essencial para tomar decisões informadas e garantir que os projetos estejam prontos para enfrentar obstáculos ou aproveitar oportunidades (Figura 4).
+&nbsp;&nbsp;&nbsp;&nbsp; A matriz de riscos desempenha um papel crucial na gestão de projetos e no gerenciamento de riscos, sendo uma ferramenta visual que facilita a identificação, classificação e avaliação dos riscos e oportunidades em um projeto. Tipicamente, os riscos são organizados com base em sua probabilidade e impacto, oferecendo uma visão clara dos desafios principais que podem impactar o sucesso do projeto. Ao priorizar esforços de mitigação e desenvolver estratégias, as equipes de projeto podem lidar de forma eficaz com os riscos identificados. Em suma, a matriz de riscos é essencial para tomar decisões informadas e garantir que os projetos estejam prontos para enfrentar obstáculos ou aproveitar oportunidades (Figura 4).
 
 <div align="center">
 <sub>Figura 4 - Matriz de Risco</sub>
@@ -242,15 +242,15 @@
     - Análise da Vertente: Implementar um esquema "customer get customer" pode aumentar o número de respondentes e melhorar a representatividade dos dados coletados.
     - Plano de Ação: Criar um programa de incentivo para os participantes existentes que indicarem novos respondentes, oferecendo recompensas ou benefícios para incentivar o engajamento e a participação na pesquisa.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ao identificar e abordar esses riscos e oportunidades com planos de ação específicos, a equipe pode aumentar as chances de sucesso do projeto e alcançar seus objetivos de forma eficaz.
+&nbsp;&nbsp;&nbsp;&nbsp; Ao identificar e abordar esses riscos e oportunidades com planos de ação específicos, a equipe pode aumentar as chances de sucesso do projeto e alcançar seus objetivos de forma eficaz.
 
 ## 2.2. Personas
 
-&nbsp;&nbsp;&nbsp;&nbsp;"Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
+&nbsp;&nbsp;&nbsp;&nbsp; "Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
+&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
 
 <div align="center">
 <sub>Figura 5 - Persona Catarina</sub>
@@ -270,17 +270,17 @@
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda têm muitas motivações que a incentivem à fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
+&nbsp;&nbsp;&nbsp;&nbsp; De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda têm muitas motivações que a incentivem à fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
 
-&nbsp;&nbsp;&nbsp;&nbsp;José, homem idoso, é um dos principais interesses do projeto, já que podemos analisar pela sua persona que ele já abandonou cães e têm características que explicitam isso. Assim, ele é uma persona ideal para traçar o perfil das pessoas que praticam esse tipo de atitude, o objetivo final e central de tal projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; José, homem idoso, é um dos principais interesses do projeto, já que podemos analisar pela sua persona que ele já abandonou cães e têm características que explicitam isso. Assim, ele é uma persona ideal para traçar o perfil das pessoas que praticam esse tipo de atitude, o objetivo final e central de tal projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nathalia, com seu perfil praticamente "ideal", trará um bom norte ao projeto do oposto do que o José traz, que é o perfil de pessoas que são extremamente amigáveis e adoram animaiszinhos, nesse caso, especialmente cães. Sendo assim, as métricas que ela trouxer para a pesquisa servirão de norte e exemplo de como uma pessoa com o perfil como o dela é, sendo importantíssima para se chegar à uma conclusão no final das pesquisas.
+&nbsp;&nbsp;&nbsp;&nbsp; Nathalia, com seu perfil praticamente "ideal", trará um bom norte ao projeto do oposto do que o José traz, que é o perfil de pessoas que são extremamente amigáveis e adoram animaiszinhos, nesse caso, especialmente cães. Sendo assim, as métricas que ela trouxer para a pesquisa servirão de norte e exemplo de como uma pessoa com o perfil como o dela é, sendo importantíssima para se chegar à uma conclusão no final das pesquisas.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
 
 ## 2.3. User Stories (sprints 1 a 5)
 
-&nbsp;&nbsp;&nbsp;&nbsp;O _User Stories_ é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
+&nbsp;&nbsp;&nbsp;&nbsp; O _User Stories_ é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
 Identificação | US01
 --- | ---
@@ -308,7 +308,7 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 
 ## 3.1. Arquitetura (sprints 1)
 
-&nbsp;&nbsp;&nbsp;&nbsp;MVC é um padrão de arquitetura de _software_ que é dividida em 3 camadas:
+&nbsp;&nbsp;&nbsp;&nbsp; MVC é um padrão de arquitetura de _software_ que é dividida em 3 camadas:
     _View_: É a camada de interação com usuário, tudo que o usuário consegue enxergar está presente nessa camada
     _Controller_: É a camada de controle, ela é responsável por gerenciar a interação entre as outras duas camadas, aumentando a segurança do site
     _Model_: Camada de manipulação dos dados, controla a interação entre as outras camadas e o banco de dados
@@ -321,7 +321,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O MVC acima (figura 8) representa 3 telas que serão vistas pelo o usuário, sendo elas a inicial, de cadastro e de Login. A tela inicial não se conecta com o controller, visto que não haverá a troca de informações entre as informações lá dispostas. Por outro lado, as telas de login e cadastro precisam ser verificadas e enviadas ao banco de dados, por esse motivo, passa pelo controller e, logo em seguida, para o model. Nesse caso em especifico temos o Services, responsável por verificar validar as informações no banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 8) representa 3 telas que serão vistas pelo o usuário, sendo elas a inicial, de cadastro e de Login. A tela inicial não se conecta com o controller, visto que não haverá a troca de informações entre as informações lá dispostas. Por outro lado, as telas de login e cadastro precisam ser verificadas e enviadas ao banco de dados, por esse motivo, passa pelo controller e, logo em seguida, para o model. Nesse caso em especifico temos o Services, responsável por verificar validar as informações no banco de dados.
 
 <div align="center">
 <sub>Figura 9 - MVC usuário</sub>
@@ -329,7 +329,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelo autor (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O MVC acima (figura 9) representa as telas dos diversos formulários presentes no site. O primeiro formulário geral conta com um botão de perfil, esse botão redireciona ele para o formulário mais condizente com o seu perfil. Com exceção disso, todos os formulários possuem tópicos iguais, por esse motivo, possuem os mesmos atributos.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 9) representa as telas dos diversos formulários presentes no site. O primeiro formulário geral conta com um botão de perfil, esse botão redireciona ele para o formulário mais condizente com o seu perfil. Com exceção disso, todos os formulários possuem tópicos iguais, por esse motivo, possuem os mesmos atributos.
 As respostas desse formulário são enviadas, junto com o ID do usuário, para o controller, que faz a comunicação com o Models, salvando no banco de dados.
 
 
@@ -339,10 +339,10 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelo autor (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O MVC acima (figura 3) representa a interação do administrador com o relátorio final. Ele tem acesso às respostas, que podem ser filtradas, baixadas ou procuradas, além de um relátorio e um painel.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 3) representa a interação do administrador com o relátorio final. Ele tem acesso às respostas, que podem ser filtradas, baixadas ou procuradas, além de um relátorio e um painel.
 
 ## 3.2. Wireframes
-&nbsp;&nbsp;&nbsp;&nbsp;Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 11 a 27) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
+&nbsp;&nbsp;&nbsp;&nbsp; Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 11 a 27) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
 
 <div align="center">
 <sub>Figura 11 - Wireframe da Homepage</sub> <br>
@@ -350,7 +350,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial (figura 11) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa disposição da tela inicial (figura 11) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
 
 <div align="center">
 <sub>Figura 12 - Wireframe da barra de navegação</sub>
@@ -358,7 +358,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa página (figura 12) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa página (figura 12) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
 <sub>Figura 13 - Wireframe da tela de login</sub>
@@ -366,7 +366,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa tela (figura 13) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (figura 13) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
 <sub>Figura 14 - Wireframe da tela de cadastro</sub>
@@ -374,7 +374,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro (figura 14) segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; A tela de cadastro (figura 14) segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
 <sub>Figura 15 - Wireframe da tela de descrição dos idealizadores</sub>
@@ -382,7 +382,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” (figura 15) possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+&nbsp;&nbsp;&nbsp;&nbsp; O campo “Sobre” (figura 15) possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
 
 <div align="center">
 <sub>Figura 16 - Wireframe da tela de cadastro</sub>
@@ -390,7 +390,7 @@ As respostas desse formulário são enviadas, junto com o ID do usuário, para o
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa parte do site (figura 16) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (figura 16) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
 Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
@@ -399,7 +399,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa tela (figura 17) é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (figura 17) é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
 
 
 <div align="center">
@@ -408,7 +408,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para desktop (figura 18), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+&nbsp;&nbsp;&nbsp;&nbsp; Para desktop (figura 18), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
 
 <div align="center">
 <sub>Figura 19 - Wireframe da tela visível ao administrador</sub>
@@ -416,7 +416,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Este é o rodapé do nosso site (figura 19), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+&nbsp;&nbsp;&nbsp;&nbsp; Este é o rodapé do nosso site (figura 19), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
 
 
 <div align="center">
@@ -467,9 +467,9 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Na Figura 23, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 25, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 27 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a _User Story_ 3.
+&nbsp;&nbsp;&nbsp;&nbsp; Na Figura 23, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 25, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 27 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a _User Story_ 3.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Portanto, por meio do _wireframe_ é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
+&nbsp;&nbsp;&nbsp;&nbsp; Portanto, por meio do _wireframe_ é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
 
 ## 3.3. Guia de estilos (sprints 2 e 3)
 
@@ -477,7 +477,28 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.1 Cores
 
-*Apresente aqui a paleta de cores, com seus códigos de aplicação e suas respectivas funções*
+&nbsp;&nbsp;&nbsp;&nbsp; No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir, é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
+
+#### Alice Blue | #D9F0FF | rgb(217, 240, 255)
+&nbsp;&nbsp;&nbsp;&nbsp; Essa cor foi escolhida, pois é uma cor suave e refrescante, frequentemente associada à tranquilidade e à pureza. Pode transmitir uma sensação de calma e serenidade aos visitantes do seu site, criando uma atmosfera acolhedora e relaxante. Sendo também, parecida com o branco.
+
+#### Light Sky Blue | #A3D5FF | rgb(163, 213, 255)
+&nbsp;&nbsp;&nbsp;&nbsp; O azul claro do céu é frequentemente relacionado à paz e à serenidade. Essa cor pode prococar uma sensação de espaço aberto e liberdade, criando uma atmosfera agradável no site.
+
+#### Light Sky Blue | #83C9F4 | rgb(131, 201, 244)
+&nbsp;&nbsp;&nbsp;&nbsp; Essa cor também está relacionada com o céu, sendo usada para criar uma sensação de expansão e claridade, proporcionando uma experiência visual agradável aos usuários.
+
+#### Medium slate blue | #6F73D2 | rgb(111, 115, 210)
+&nbsp;&nbsp;&nbsp;&nbsp; Este tom de azul é mais profundo e sólido, transmitindo uma sensação de estabilidade e confiança. Sendo utilizado para fornecer contraste ou como cor de destaque em nosso site, adicionando uma sensação de solidez e profundidade ao design.
+
+#### Glaucous | #7681B3 | rgb(118, 129, 179)
+&nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu site, criando um espaço intrigante e cativante para os visitantes.
+
+<div align="center">
+<sub>Figura x - Paleta de cores</sub>
+<img src="../assets/images/documentos/colors.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 ### 3.3.2 Tipografia
 
