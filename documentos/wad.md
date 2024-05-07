@@ -337,37 +337,93 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 ## 3.1. Arquitetura (sprints 1)
 
 &nbsp;&nbsp;&nbsp;&nbsp; MVC é um padrão de arquitetura de _software_ que é dividida em 3 camadas:
-    _View_: É a camada de interação com usuário, tudo que o usuário consegue enxergar está presente nessa camada
-    _Controller_: É a camada de controle, ela é responsável por gerenciar a interação entre as outras duas camadas, aumentando a segurança do site
-    _Model_: Camada de manipulação dos dados, controla a interação entre as outras camadas e o banco de dados
+ * _View_: É a camada de interação com usuário, tudo que o usuário consegue enxergar está presente nessa camada
+*  _Controller_: É a camada de controle, ela é responsável por gerenciar a interação entre as outras duas camadas, aumentando a segurança do site
+* _Model_: Camada de manipulação dos dados, controla a interação entre as outras camadas e o banco de dados
 Ele está sendo utilizado pela facilidade de escalabilidade
 
 <div align="center">
 <sub>Figura 8 - MVC usuário</sub>
 <img src="../assets/images/documentos/MVCFinal1.drawio.png" width="100%" height="auto">
-<sup>Fonte: Material produzido pelo autor (2024)</sup>
+<sup>Fonte: Material produzido pelos autores(2024)</sup>
 
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 8) representa 3 telas que serão vistas pelo o usuário, sendo elas a inicial, de cadastro e de Login. A tela inicial não se conecta com o controller, visto que não haverá a troca de informações entre as informações lá dispostas. Por outro lado, as telas de login e cadastro precisam ser verificadas e enviadas ao banco de dados, por esse motivo, passa pelo controller e, logo em seguida, para o model. Nesse caso em especifico temos o Services, responsável por verificar validar as informações no banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 8) realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 <div align="center">
-<sub>Figura 9 - MVC usuário</sub>
+<sub>Figura 9 - MVC administrador</sub>
 <img src="../assets/images/documentos/MVCFinal2.drawio.png" width="100%" height="auto">
-<sup>Fonte: Material produzido pelo autor (2024)</sup>
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 9) representa as telas dos diversos formulários presentes no site. O primeiro formulário geral conta com um botão de perfil, esse botão redireciona ele para o formulário mais condizente com o seu perfil. Com exceção disso, todos os formulários possuem tópicos iguais, por esse motivo, possuem os mesmos atributos.
-As respostas desse formulário são enviadas, junto com o ID do usuário, para o controller, que faz a comunicação com o Models, salvando no banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 9) realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
 
 
 <div align="center">
-<sub>Figura 10 - MVC usuário</sub>
+<sub>Figura 10 - MVC formulário</sub>
 <img src="../assets/images/documentos/MVCFinal3.drawio.png" width="100%" height="auto">
-<sup>Fonte: Material produzido pelo autor (2024)</sup>
+<sup>Fonte: Material produzido pelos autores(2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 3) representa a interação do administrador com o relátorio final. Ele tem acesso às respostas, que podem ser filtradas, baixadas ou procuradas, além de um relátorio e um painel.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 3) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados da aplicação serão armazenados em um Banco de Dados PostgreSQL, o qual será conectado à camada Model da arquitetura MVC, ao disponibilizar a essa camada os dados estruturados nela. Para que o usuário acesse a camada View, ele utilizará um browser, o que facilita o acesso, por ser uma ferramenta comumente disponível e por não precisar realizar a instalação de aplicações extras. Isso será disposto da seguinte forma:
+
+- ### Modelos (Models):
+<div align="center">
+<sub>Quadro 01 - Entidades</sub>
+</div>
+<div align="center">
+
+| Entidade | Descrição | Atributos |
+| ------- | -------- | ------------|
+| Usuários   | Armazena os dados essenciais para a realização do cadastro e a chave para o próximo formulário.    | ID, data de cadastramento, email, senha, data de nascimento, foreign key formulário |
+| Formulário 0   | Armazena os dados do formulário inicial com os dados do usuário e a chave para qual será o formulário que ele irá responder em seguida.    | ID, nome, nome social, celular, país, estado/região, cidade, bairro, escolaridade, constituição familiar, faixa de renda familiar, tipo de moradia, número de moradores da casa, foreign key formulários|
+| Formulário 1 (presente)  | Armazena os dados correspondentes às perguntas feitas a quem possui cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
+| Formulário 2 (passado)   | Armazena os dados correspondentes às perguntas feitas a quem já teve algum cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
+| Formulário 3 (futuro) | Armazena os dados correspondentes às perguntas feitas a quem quer ter cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
+| Formulário 4 (null)  | Armazena os dados correspondentes às perguntas feitas a quem não tem e não quer ter cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
+
+</div>
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+&nbsp;&nbsp;&nbsp;&nbsp;A entidade Usuários relaciona-se com a entidade Formulário 0, sendo que para um usuário pode haver várias respostas (é possível responder novamente após determinado período de tempo); portanto, as relações são 1:N. Ademais, a entidade Formulário 0 relaciona-se com as entidades Formulário 1, Formulário 2, Formulário 3 e Formulário 4, sendo que para cada vez que o Formulário 0 é preenchido é possível responder apenas uma vez a algum dos demais formulários; logo, a relação é 1:1.
+
+- ### Controladores (Controllers):
+- #### Usuários <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+
+- #### Tela do Administrador <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
+
+- #### Formulário <br>
+&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+
+- ### Views (Views):
+
+<div align="center">
+<sub>Quadro 2 - Views</sub>
+</div>
+
+<div align="center">
+
+| View | Função |
+| ------- | -------- |
+| Homepage   | Disponibiliza as informações sobre o projeto, além de um botão que direciona o usuário à tela de cadastro.    |
+| Login   | Apresenta os campos a serem preenchidos pelo usuário a fim de acessar o formulário no status correto para ele.    | 
+| Cadastrar-se   | Apresenta os campos a serem preenchidos para a criação de um novo usuário.    | 
+| Tela Administrador   | Tela em que são dispostos alguns dos dados e onde é possível baixá-los em sua totalidade ou em partes.     | 
+| Formulário 0, Formulário 1, Formulário 2, Formulário 3, Formulário 4    | Possui os enunciados e os campos para respostas das perguntas do questionário.    | 
+
+</div>
+
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, toda a estrutura do site está completa, sendo possível imaginar como toda a interação entre as camadas funcionarão. Com isso, é mais fácil de desenvolver o código da aplicação.
 
 ## 3.2. Wireframes
 &nbsp;&nbsp;&nbsp;&nbsp; Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 11 a 27) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
