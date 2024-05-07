@@ -303,6 +303,35 @@ User Story | "Como pesquisadora em comportamento animal, quero acessar estatíst
 Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve verificar se o usuário tem conta de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
 Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
 
+|Identificação|US04|
+|---|---|
+|Persona| José Oliveira |
+|User Story|Eu como idoso quero preencher um formulário intuitivo e de fácil utilização para conseguir respondê-lo sem ajuda.|
+|Critério de aceite 1|CR1: A aplicação deve possuir telas com as perguntas a serem respondidas.<br>Validação: A transição entre as perguntas deve possuir uma estrutura clara e lógica, com campos intuitivos.|
+|Teste de aceitação|CR1: Apertou o botão para alterar a pergunta. <br>Aceitou = A aplicação mostrou a próxima pergunta e salvou a resposta anterior.<br>Recusou = A resposta anterior não foi preenchida.|
+
+|Identificação|US05|
+|---|---|
+|Persona| Nathália Freitas|
+|User Story| Eu como profissional quero fornecer meus dados apenas a lugares confiáveis para não usarem minhas informações de forma inadequada.|
+|Critério de aceite 1|CR1: A aplicação deve fornecer informações claras sobre as parcerias e os propósitos para os quais os dados serão utilizados.<br> Validação: A aplicação possui uma tela com a descrição sobre o Inspa e o Alexandre Rossi.
+|Teste de aceitação| CR1: Tentou acessar a tela “sobre” na barra de navegação.<br> Aceitou = A tela com a explicação dos idealizadores foi aberta. <br> Recusou = Clicou-se no lugar errado.|
+
+|Identificação|US06|
+|---|---|
+|Persona| Nathália Freitas|
+|User Story| Eu como profissional e mãe quero saber porque preencher o formulário para não desperdiçar meu tempo.|
+|Critério de aceite 1|CR1: A aplicação deve fornecer uma explicação clara e concisa sobre o propósito da coleta de dados, informando por que preenchê-lo. <br> Validação: A aplicação possui uma tela com a descrição sobre o projeto Abandono Zero.|
+|Teste de aceitação| CR1: Tentou acessar a “home” na barra de navegação. <br>Aceitou = A tela com a explicação do projeto foi aberta. <br> Recusou = Clicou-se no lugar errado.|
+
+|Identificação|US07|
+|---|---|
+|Persona| Nathália Freitas|
+|User Story| Eu como profissional e mãe quero poder preencher cada parte do formulário em um momento diferente para não ter que deixá-lo por falta de tempo com a rotina corrida.|
+|Critério de aceite 1|CR1: Deve haver a opção de salvar o progresso e continuar posteriormente, permitindo que o profissional divida o preenchimento ao longo do tempo, conforme sua conveniência.<br> Validação: A cada transição de pergunta ocorre o salvamento da resposta.|
+|Teste de aceitação| CR1: Clica-se no botão para avançar no formulário.<br>Aceitou = Avança-se para a próxima pergunta e a resposta da anterior é salva no banco de dados.<br>Recusou = A resposta anterior não foi preenchida.|
+
+
 # <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
 
 ## 3.1. Arquitetura (sprints 1)
@@ -551,7 +580,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Figura x - Paleta de cores</sub>
-<img src="../assets/images/documentos/colors.jpg" width="100%" height="auto">
+<img src="../assets/images/documentos/Colors.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
