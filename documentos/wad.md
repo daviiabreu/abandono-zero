@@ -586,15 +586,21 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.2 Tipografia
 
-*Apresente aqui a tipografia da solução, com famílias de fontes e suas respectivas funções*
+&nbsp;&nbsp;&nbsp;&nbsp; A tipografia desempenha um papel fundamental na experiência do usuário em um site. Ela não apenas comunica o conteúdo textual, mas também influencia a legibilidade, a acessibilidade e a estética geral da página. A escolha da fonte certa pode transmitir a personalidade da marca, estabelecer a hierarquia visual do conteúdo e até mesmo influenciar as emoções dos visitantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 ### 3.3.3 Iconografia e imagens 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ícones são elementos visuais que ficam na interface do usuário. Eles representam objetos, ações, por meio de pequenas imagens. Eles são muito importantes pois agregam na usabilidade, acessibilidade e experiência do usuário em sites e apps, facilitando a comunicação entre o usuário e a interface.
+&nbsp;&nbsp;&nbsp;&nbsp; Ícones são elementos visuais que ficam na interface do usuário. Eles representam objetos, ações, por meio de pequenas imagens. Eles são muito importantes pois agregam na usabilidade, acessibilidade e experiência do usuário em sites e apps, facilitando a comunicação entre o usuário e a interface.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os ícones têm várias funções em uma interface, como agregar e facilitar a compreensão. Eles ajudam os usuários a entender a função de um elemento em uma interface, sem ter que ler textos. Isso também agrega na otimização do espaço, já que eles são simples e pequenos, assim ocupam menos espaço e fazem com que alguns textos (que também ocupam espaço) sejam dispensáveis. Isso permite uma melhor utilização da interface, por exemplo.
+&nbsp;&nbsp;&nbsp;&nbsp; Os ícones têm várias funções em uma interface, como agregar e facilitar a compreensão. Eles ajudam os usuários a entender a função de um elemento em uma interface, sem ter que ler textos. Isso também agrega na otimização do espaço, já que eles são simples e pequenos, assim ocupam menos espaço e fazem com que alguns textos (que também ocupam espaço) sejam dispensáveis. Isso permite uma melhor utilização da interface, por exemplo.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
+&nbsp;&nbsp;&nbsp;&nbsp; Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
 
 <div align="center">
 <sub>Figura x - Icon</sub>
@@ -602,7 +608,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória.
 
 <div align="center">
 <sub>Figura x - Icon Entrar</sub>
@@ -610,7 +616,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.
 
 <div align="center">
 <sub>Figura x - Icon Infos</sub>
@@ -618,7 +624,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.
 
 <div align="center">
 <sub>Figura x - Icon Download</sub>
@@ -626,7 +632,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais "clean".
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais "clean".
 
 <div align="center">
 <sub>Figura x - Icon Facebook</sub>
@@ -634,7 +640,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.
 
 <div align="center">
 <sub>Figura x - Icon Filtro</sub>
@@ -642,7 +648,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados.
 
 <div align="center">
 <sub>Figura x - Icon Localização</sub>
@@ -650,7 +656,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.
 
 <div align="center">
 <sub>Figura x - Icon Change Language</sub>
@@ -658,7 +664,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto.
 
 <div align="center">
 <sub>Figura x - Icon Home</sub>
@@ -666,7 +672,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home".
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home".
 
 <div align="center">
 <sub>Figura x - Icon Infos</sub>
@@ -674,7 +680,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto.
 
 <div align="center">
 <sub>Figura x - Icon Instagram</sub>
@@ -682,7 +688,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.
 
 <div align="center">
 <sub>Figura x - Icon Lista</sub>
@@ -690,7 +696,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site.
 
 <div align="center">
 <sub>Figura x - Icon Perfil</sub>
@@ -698,7 +704,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje.
 
 <div align="center">
 <sub>Figura x - Icon Search</sub>
@@ -706,7 +712,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados.
 
 <div align="center">
 <sub>Figura x - Icon Share</sub>
@@ -714,7 +720,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães.
 
 <div align="center">
 <sub>Figura x - Icon Contatos</sub>
@@ -722,7 +728,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação.
 
 <div align="center">
 <sub>Figura x - Icon Delete Account</sub>
@@ -730,7 +736,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal.
 
 <div align="center">
 <sub>Figura x - Icon Whatsapp</sub>
@@ -738,7 +744,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Bootstrap (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp.
+&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp.
 
 ## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
 
@@ -814,17 +820,17 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 [7] Wireframe: O Que É e Como Criar Um Para Seus Projetos De UX Design? - Aela School. Disponível em: <https://aelaschool.com/pt/designdeinteracao/wireframe-o-que-e-como-desenhar/>. Acesso em: 24 abr. 2024
 
-‌[8] Comportamento Animal - FAMESP - Faculdade Método de SP. Disponível em: <https://ead.famesp.net/curso/comportamento-animal>. Acesso em: 26 abr. 2024..
+‌[8] Comportamento Animal - FAMESP - Faculdade Método de SP. Disponível em: <https://ead.famesp.net/curso/comportamento-animal>. Acesso em: 26 abr. 2024.
 
 [9] Comportamento Animal. Disponível em: <https://www.pucminas.br/Pos-Graduacao/IEC/Cursos/Paginas/Comportamento%20Animal_Pos%20Online_Especializacao%20e%20Master.aspx?pageID=4069&moda=5&situ=1>. Acesso em: 26 abr. 2024.
 
-[10‌] CRMV-PR. Disponível em: <https://www.crmv-pr.org.br/artigosView/103_A-demografia-medico-veterinaria-necessita-ser-controlada.html>.
+[10‌] CRMV-PR. Disponível em: <https://www.crmv-pr.org.br/artigosView/103_A-demografia-medico-veterinaria-necessita-ser-controlada.html> Acesso em: 26 abr. 2024.
 
+[11] Fonts Google. Disponível em: <https://fonts.google.com/specimen/Roboto>. Acesso em: 07 mai. 2024.
 ‌
-
+[12] Fonts Google. Disponível em: <https://fonts.google.com/specimen/Cabin>. Acesso em: 07 mai. 2024.
 ‌
-
-
+[13] Fonts Google. Disponível em: <https://fonts.google.com/specimen/Poppins>. Acesso em: 07 mai. 2024.
 
 # <a name="c8"></a>Anexos
 
