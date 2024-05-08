@@ -97,53 +97,53 @@
 
 ### FORÇAS:
 
-#### Reputação e pioneirismo
-&nbsp;&nbsp;&nbsp;&nbsp; O INSPA é reconhecido como pioneiro na área de saúde e psicologia animal, estabelecendo uma sólida reputação ao longo dos anos.
+1. Reputação e pioneirismo.
+    - O INSPA é reconhecido como pioneiro na área de saúde e psicologia animal, estabelecendo uma sólida reputação ao longo dos anos.
 
-#### Ampla oferta educacional
-&nbsp;&nbsp;&nbsp;&nbsp; A empresa oferece uma variedade de cursos e programas de pós-graduação, demonstrando sua experiência e capacidade de atender às demandas do mercado.
-
-#### Parcerias estratégicas
-&nbsp;&nbsp;&nbsp;&nbsp; A realização de parcerias com universidades renomadas para oferecer cursos de pós-graduação em Comportamento Animal amplia sua oferta educacional e credibilidade.
+2. Ampla oferta educacional.
+    - A empresa oferece uma variedade de cursos e programas de pós-graduação, demonstrando sua experiência e capacidade de atender às demandas do mercado.
+    
+2. Parcerias estratégicas.
+    - A realização de parcerias com universidades renomadas para oferecer cursos de pós-graduação em Comportamento Animal amplia sua oferta educacional e credibilidade.
 
 ### FRAQUEZAS:
 
-#### Limitação geográfica
-&nbsp;&nbsp;&nbsp;&nbsp; Embora tenha impacto nacional e internacional, o INSPA pode enfrentar desafios para alcançar regiões remotas ou menos desenvolvidas.
+1. Limitação geográfica.
+    - Embora tenha impacto nacional e internacional, o INSPA pode enfrentar desafios para alcançar regiões remotas ou menos desenvolvidas.
 
-#### Falta de diversificação de serviços
-&nbsp;&nbsp;&nbsp;&nbsp; A empresa pode se tornar vulnerável se sua oferta educacional não se diversificar o suficiente para acompanhar as mudanças nas demandas do mercado.
+2. Falta de diversificação de serviços.
+    - A empresa pode se tornar vulnerável se sua oferta educacional não se diversificar o suficiente para acompanhar as mudanças nas demandas do mercado.
 
-#### Carência de colaboradores qualificados
-&nbsp;&nbsp;&nbsp;&nbsp; A instituição pode enfrentar desafios na manutenção de um corpo docente de alto nível, o que pode impactar a qualidade do ensino oferecido.
+3. Carência de colaboradores qualificados
+    - A instituição pode enfrentar desafios na manutenção de um corpo docente de alto nível, o que pode impactar a qualidade do ensino oferecido.
 
 ### OPORTUNIDADES:
 
-#### Crescente interesse em bem-estar animal
-&nbsp;&nbsp;&nbsp;&nbsp; O aumento da conscientização sobre o bem-estar animal cria oportunidades para expandir a demanda por cursos e serviços oferecidos pelo INSPA.
+1. Crescente interesse em bem-estar animal
+    - O aumento da conscientização sobre o bem-estar animal cria oportunidades para expandir a demanda por cursos e serviços oferecidos pelo INSPA.
 
-#### Expansão internacional
-&nbsp;&nbsp;&nbsp;&nbsp; A reputação estabelecida da empresa e seu compromisso com o desenvolvimento do campo podem facilitar a expansão para novos mercados internacionais.
+2. Expansão internacional
+    - A reputação estabelecida da empresa e seu compromisso com o desenvolvimento do campo podem facilitar a expansão para novos mercados internacionais.
 
-#### Avanços tecnológicos
-&nbsp;&nbsp;&nbsp;&nbsp; A integração de tecnologias educacionais pode abrir novas formas de entrega de cursos e programas, alcançando um público mais amplo e diversificado.
+3. Avanços tecnológicos
+    - A integração de tecnologias educacionais pode abrir novas formas de entrega de cursos e programas, alcançando um público mais amplo e diversificado.
 
-#### Demanda por serviços de consultoria especializada
-&nbsp;&nbsp;&nbsp;&nbsp; A crescente conscientização sobre o bem-estar animal pode gerar uma demanda por serviços de consultoria especializada, como orientação comportamental e treinamento de tutores, oferecendo ao INSPA a oportunidade de expandir sua oferta além dos cursos tradicionais.
+4. Demanda por serviços de consultoria especializada
+    - A crescente conscientização sobre o bem-estar animal pode gerar uma demanda por serviços de consultoria especializada, como orientação comportamental e treinamento de tutores, oferecendo ao INSPA a oportunidade de expandir sua oferta além dos cursos tradicionais.
 
 ### AMEAÇAS:
 
-#### Concorrência crescente
-&nbsp;&nbsp;&nbsp;&nbsp; O aumento da concorrência de outras instituições educacionais e empresas no campo do bem-estar animal pode impactar a participação de mercado do INSPA.
+1. Concorrência crescente
+    - O aumento da concorrência de outras instituições educacionais e empresas no campo do bem-estar animal pode impactar a participação de mercado do INSPA.
 
-#### Regulamentação
-&nbsp;&nbsp;&nbsp;&nbsp; Mudanças nas regulamentações governamentais relacionadas ao ensino e prática em saúde animal podem afetar as operações da empresa.
+2. Regulamentação
+    - Mudanças nas regulamentações governamentais relacionadas ao ensino e prática em saúde animal podem afetar as operações da empresa.
 
-#### Flutuações econômicas
-&nbsp;&nbsp;&nbsp;&nbsp; Instabilidade econômica pode influenciar negativamente a capacidade dos clientes de investir em educação e serviços relacionados a animais.
+3. Flutuações econômicas
+    - Instabilidade econômica pode influenciar negativamente a capacidade dos clientes de investir em educação e serviços relacionados a animais.
 
-#### Riscos tecnológicos
-&nbsp;&nbsp;&nbsp;&nbsp; Dependência excessiva de plataformas tecnológicas pode expor a empresa a riscos relacionados à segurança de dados e interrupções no serviço.
+4. Riscos tecnológicos
+    - Dependência excessiva de plataformas tecnológicas pode expor a empresa a riscos relacionados à segurança de dados e interrupções no serviço.
 
 <div align="center">
 <sub>Figura 2 - Análise SWOT</sub>
@@ -590,9 +590,27 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
 
+<div align="center">
+<sub>Figura x - Roboto</sub>
+<img src="../assets/images/documentos/Roboto.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
+<div align="center">
+<sub>Figura x - Cabin</sub>
+<img src="../assets/images/documentos/Cabin.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
+
+<div align="center">
+<sub>Figura x - Poppins</sub>
+<img src="../assets/images/documentos/Poppins.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 ### 3.3.3 Iconografia e imagens 
 
@@ -602,149 +620,27 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp; Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
 
-<div align="center">
-<sub>Figura x - Icon</sub>
-<img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória.
-
-<div align="center">
-<sub>Figura x - Icon Entrar</sub>
-<img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.
-
-<div align="center">
-<sub>Figura x - Icon Infos</sub>
-<img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.
-
-<div align="center">
-<sub>Figura x - Icon Download</sub>
-<img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais "clean".
-
-<div align="center">
-<sub>Figura x - Icon Facebook</sub>
-<img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.
-
-<div align="center">
-<sub>Figura x - Icon Filtro</sub>
-<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados.
-
-<div align="center">
-<sub>Figura x - Icon Localização</sub>
-<img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.
-
-<div align="center">
-<sub>Figura x - Icon Change Language</sub>
-<img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto.
-
-<div align="center">
-<sub>Figura x - Icon Home</sub>
-<img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home".
-
-<div align="center">
-<sub>Figura x - Icon Infos</sub>
-<img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto.
-
-<div align="center">
-<sub>Figura x - Icon Instagram</sub>
-<img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.
-
-<div align="center">
-<sub>Figura x - Icon Lista</sub>
-<img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site.
-
-<div align="center">
-<sub>Figura x - Icon Perfil</sub>
-<img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje.
-
-<div align="center">
-<sub>Figura x - Icon Search</sub>
-<img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados.
-
-<div align="center">
-<sub>Figura x - Icon Share</sub>
-<img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães.
-
-<div align="center">
-<sub>Figura x - Icon Contatos</sub>
-<img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação.
-
-<div align="center">
-<sub>Figura x - Icon Delete Account</sub>
-<img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal.
-
-<div align="center">
-<sub>Figura x - Icon Whatsapp</sub>
-<img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto">
-<sup>Fonte: Bootstrap (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp.
+| Ícones | Descrição |
+| ------- | -------- |
+| <img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">   | A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória. |
+| <img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">   | A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.   | 
+| <img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">   | A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.   | 
+| <img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">   |  A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais _clean_.   | 
+| <img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">   | A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.   | 
+|<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">  | A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">   | A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.| 
+|  <img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">  | A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto. | 
+|  <img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">  | A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home". | 
+| <img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto. | 
+| <img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto"> |  A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.| 
+| <img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto"> | A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site. | 
+| <img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto"> | A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje. | 
+| <img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto"> | A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto"> |  A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães. | 
+| <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
+| <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
+| <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
+|<img src="../assets/images/documentos/logoInspa.png" width="100%" height="auto">| Logo do Inspa que está sendo reutilizada como logo do projeto da equipe.|
 
 ## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
 
