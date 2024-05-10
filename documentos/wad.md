@@ -281,6 +281,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; O _User Stories_ é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
+<div align="center">
+
+<sub>Quadro 1 - User Stories 1</sub>
+
 Identificação | US01
 --- | ---
 Persona | Nathalia Freitas
@@ -289,12 +293,28 @@ Critério de aceite 1 | CR1: O site deve permitir que o usuário insira suas res
 Critério de aceite 2 | CR1: O site deve permitir que o usuário passe ou volte uma pergunta. <br> Validação: O site apresenta a pergunta correspondente.
 Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou = O site apresenta a próxima pergunta <br> Recusou = O usuário não clicou no botão correto.
 
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 2 - User stories 2</sub>
+
 Identificação | US02
 --- | ---
 Persona | José Freitas
 User Story | "Como um idoso, quero criar minha conta facilmente para ter acesso ao formulário"
 Critério de aceite 1 | CR1: O site deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O site deve fornecer uma tela de cadastro de dados.
 Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O site cria uma conta para o usuário <br> Recusou = O usuário não preencheu todas as informações necessárias.
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 3 - User Stories 3</sub>
 
 Identificação | US03
 --- | ---
@@ -303,12 +323,28 @@ User Story | "Como pesquisadora em comportamento animal, quero acessar estatíst
 Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve verificar se o usuário tem conta de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
 Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
 
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 4 - User stories 4</sub>
+
 |Identificação|US04|
 |---|---|
 |Persona| José Oliveira |
 |User Story|Eu como idoso quero preencher um formulário intuitivo e de fácil utilização para conseguir respondê-lo sem ajuda.|
 |Critério de aceite 1|CR1: A aplicação deve possuir telas com as perguntas a serem respondidas.<br>Validação: A transição entre as perguntas deve possuir uma estrutura clara e lógica, com campos intuitivos.|
 |Teste de aceitação|CR1: Apertou o botão para alterar a pergunta. <br>Aceitou = A aplicação mostrou a próxima pergunta e salvou a resposta anterior.<br>Recusou = A resposta anterior não foi preenchida.|
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 5 - User Stories 5</sub>
 
 |Identificação|US05|
 |---|---|
@@ -317,6 +353,14 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Critério de aceite 1|CR1: A aplicação deve fornecer informações claras sobre as parcerias e os propósitos para os quais os dados serão utilizados.<br> Validação: A aplicação possui uma tela com a descrição sobre o Inspa e o Alexandre Rossi.
 |Teste de aceitação| CR1: Tentou acessar a tela “sobre” na barra de navegação.<br> Aceitou = A tela com a explicação dos idealizadores foi aberta. <br> Recusou = Clicou-se no lugar errado.|
 
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 6 - User stories 6</sub>
+
 |Identificação|US06|
 |---|---|
 |Persona| Nathália Freitas|
@@ -324,12 +368,24 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Critério de aceite 1|CR1: A aplicação deve fornecer uma explicação clara e concisa sobre o propósito da coleta de dados, informando por que preenchê-lo. <br> Validação: A aplicação possui uma tela com a descrição sobre o projeto Abandono Zero.|
 |Teste de aceitação| CR1: Tentou acessar a “home” na barra de navegação. <br>Aceitou = A tela com a explicação do projeto foi aberta. <br> Recusou = Clicou-se no lugar errado.|
 
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
+
+<div align="center">
+
+<sub>Quadro 7 - User stories 7</sub>
+
 |Identificação|US07|
 |---|---|
 |Persona| Nathália Freitas|
 |User Story| Eu como profissional e mãe quero poder preencher cada parte do formulário em um momento diferente para não ter que deixá-lo por falta de tempo com a rotina corrida.|
 |Critério de aceite 1|CR1: Deve haver a opção de salvar o progresso e continuar posteriormente, permitindo que o profissional divida o preenchimento ao longo do tempo, conforme sua conveniência.<br> Validação: A cada transição de pergunta ocorre o salvamento da resposta.|
 |Teste de aceitação| CR1: Clica-se no botão para avançar no formulário.<br>Aceitou = Avança-se para a próxima pergunta e a resposta da anterior é salva no banco de dados.<br>Recusou = A resposta anterior não foi preenchida.|
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+
+</div>
 
 
 # <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
@@ -372,7 +428,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 - ### Modelos (Models):
 <div align="center">
-<sub>Quadro 01 - Entidades</sub>
+<sub>Quadro 08 - Entidades</sub>
 </div>
 <div align="center">
 
@@ -404,7 +460,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 - ### Views (Views):
 
 <div align="center">
-<sub>Quadro 2 - Views</sub>
+<sub>Quadro 9 - Views</sub>
 </div>
 
 <div align="center">
@@ -561,7 +617,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.1 Cores
 
-&nbsp;&nbsp;&nbsp;&nbsp; No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir, é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
+&nbsp;&nbsp;&nbsp;&nbsp; No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores (Figura 28), como as que foram selecionadas a seguir, é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
 
 #### Alice Blue | #D9F0FF | rgb(217, 240, 255)
 &nbsp;&nbsp;&nbsp;&nbsp; Essa cor foi escolhida, pois é uma cor suave e refrescante, frequentemente associada à tranquilidade e à pureza. Pode transmitir uma sensação de calma e serenidade aos visitantes do seu site, criando uma atmosfera acolhedora e relaxante. Sendo também, parecida com o branco.
@@ -579,7 +635,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu site, criando um espaço intrigante e cativante para os visitantes.
 
 <div align="center">
-<sub>Figura x - Paleta de cores</sub>
+<sub>Figura 28 - Paleta de cores</sub>
 <img src="../assets/images/documentos/Colors.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -588,26 +644,26 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp; A tipografia desempenha um papel fundamental na experiência do usuário em um site. Ela não apenas comunica o conteúdo textual, mas também influencia a legibilidade, a acessibilidade e a estética geral da página. A escolha da fonte certa pode transmitir a personalidade da marca, estabelecer a hierarquia visual do conteúdo e até mesmo influenciar as emoções dos visitantes.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
+&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências) (Figura 29). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
 
 <div align="center">
-<sub>Figura x - Roboto</sub>
+<sub>Figura 29 - Roboto</sub>
 <img src="../assets/images/documentos/Roboto.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
+&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 30). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
 <div align="center">
-<sub>Figura x - Cabin</sub>
-<img src="../assets/images/documentos/Cabin.png" width="100%" height="auto">
+<sub>Figura 30 - Cabin</sub>
+<img src="../assets/images/documentos/Cabin.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b> [[13]](#7-referências).(Figura 31). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 <div align="center">
-<sub>Figura x - Poppins</sub>
+<sub>Figura 31 - Poppins</sub>
 <img src="../assets/images/documentos/Poppins.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -619,6 +675,9 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp; Os ícones têm várias funções em uma interface, como agregar e facilitar a compreensão. Eles ajudam os usuários a entender a função de um elemento em uma interface, sem ter que ler textos. Isso também agrega na otimização do espaço, já que eles são simples e pequenos, assim ocupam menos espaço e fazem com que alguns textos (que também ocupam espaço) sejam dispensáveis. Isso permite uma melhor utilização da interface, por exemplo.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
+
+<div align="center">
+<sub>Quadro 10 - Views</sub>
 
 | Ícones | Descrição |
 | ------- | -------- |
@@ -640,11 +699,144 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 | <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
 | <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
 | <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
-|<img src="../assets/images/documentos/logoInspa.png" width="100%" height="auto">| Logo do Inspa que está sendo reutilizada como logo do projeto da equipe.|
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
+
+A figura 32 representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
+
+<div align="center">
+<sub>Figura 32 - Logo</sub>
+<img src="../assets/images/documentos/logoInspa.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelo INSPA (2024)</sup>
+</div>
+
+As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura 33) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
+
+<div align="center">
+<sub>Figura 33 - Imagem que ilustra o INSPA</sub>
+<img src="../assets/images/documentos/mulherCachorro.png" width="100%" height="auto">
+<sup> Fonte: Material produzido por CRMVMS (2020)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 34 - Alexandre Rossi</sub>
+<img src="../assets/images/documentos/alexandre_cachorro.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelo INSPA (2024) </sup>
+</div>
+
+<div align="center">
+<sub>Figura 35 - Ceres Berger</sub>
+<img src="../assets/images/documentos/ceres.png" width="100%" height="auto">
+<sup>Fonte: Material produzido por Portal Clinica Veterinária (2023)</sup>
+</div>
+
 
 ## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
 
-*posicione aqui algumas imagens demonstrativas de seu protótipo de alta fidelidade e o link para acesso ao protótipo completo (mantenha o link sempre público para visualização)*
+ &nbsp;&nbsp;&nbsp;&nbsp;Ao contrário do protótipo de baixa fidelidade, que busca apenas mostrar posicionamento e informações gerais, o protótipo de alta fidelidade procura detalhar o máximo possível do produto final, representando fielmente o que vai ser entregue. Com isso, o parceiro de projeto darão um feedback mais preciso sobre os estilos, cores e fontes.
+
+ <div align="center">
+<sub>Figura 36 - Tela inicial</sub>
+<img src="../assets/images/documentos/home_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+A tela inicial (Figura 36) possui uma breve descrição do projeto, buscando engajar o usuário e motivá-lo a participar dessa iniciativa. Abaixo temos descrições breves de parceiros do projeto, para aqueles que gostam de entender todo o objetivo, mas para aqueles que não gostam, o botão de responder formulário foi posicionado logo no inicio, assim, qualquer pessoa poderá ir direto ao ponto.
+
+ <div align="center">
+<sub>Figura 37 - Caminho curto para pontos do site</sub>
+<img src="../assets/images/documentos/help_navibar_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto superior da tela, os ícones de todos os atalhos aparecem (Figura 37), permitindo o cliente final a se direcionar onde ele desejar.
+
+ <div align="center">
+<sub>Figura 38 - Tela de cadastro</sub>
+<img src="../assets/images/documentos/cadastro_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Visando melhorar a estética do site, a tela de cadastro (Figura 38) passou por algumas mudanças visuais. Após as alterações, ela se tornou visualmente agradável e prática, mostrando apenas informações realmente necessárias, evitando a poluição.
+
+ <div align="center">
+<sub>Figura 39 - Tela de login</sub>
+<img src="../assets/images/documentos/entrar_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito
+
+ <div align="center">
+<sub>Figura 40 - Exemplo de tela de formulário</sub>
+<img src="../assets/images/documentos/forms_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+ <div align="center">
+<sub>Figura 41 - Exemplo de tela de formulário</sub>
+<img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo"
+
+ <div align="center">
+<sub>Figura 42 - Tela de relátorio</sub>
+<img src="../assets/images/documentos/relatorio_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa
+
+<div align="center">
+<sub>Figura 43 - Tela de dashboard</sub>
+<img src="../assets/images/documentos/dashboard_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Ao clicar em estatisticas o pesquisador tem acesso a um dashboard (Figura 43)com várias curiosidades sobre as respostas obtidas, essa tela também foi pensada para esclarecer da melhor maneira possível o que está sendo proposto.
+
+Por fim, segue as mesmas telas mas na versão de computador.
+
+<div align="center">
+<sub>Figura 44 - Tela inicial PC</sub>
+<img src="../assets/images/documentos/home_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 45 - Tela de login PC</sub>
+<img src="../assets/images/documentos/entrar_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 46 - Tela de cadastro PC</sub>
+<img src="../assets/images/documentos/cadastro_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 47 - Tela de formulário PC</sub>
+<img src="../assets/images/documentos/forms_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 48 - Tela de relátorio PC</sub>
+<img src="../assets/images/documentos/relatorio_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 49 - Tela de dashboard PC</sub>
+<img src="../assets/images/documentos/dashboard_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
 
 ## 3.5. Modelagem do banco de dados (sprints 2 e 3)
 
@@ -708,11 +900,11 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 [3]  [Guia completo] O que é análise de dados? Para que serve? Disponível em: https://www.cortex-intelligence.com/blog/inteligencia-de-mercado/o-que-e-analise-de-dados. Acesso em: 23 abr. 2024
 
-[4] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: <https://www.youtube.com/watch?v=ReM1uqmVfP0>
+[4] STRATEGYZER. Strategyzer’s Value Proposition Canvas Explained. YouTube, 7 mar. 2017. Disponível em: <https://www.youtube.com/watch?v=ReM1uqmVfP0> Acesso em: 23 abr. 2024.
 
-‌[5] Canvas de proposta de valor: para que serve e como preencher. Disponível em: <https://blog.somostera.com/product-management/canvas-de-proposta-de-valor>.
+‌[5] Canvas de proposta de valor: para que serve e como preencher. Disponível em: <https://blog.somostera.com/product-management/canvas-de-proposta-de-valor>. Acesso em: 23 abr. 2024.
 
-[6] STRATEGYZER AG. Strategyzer | Trusted by over 5 million business practitioners. Disponível em: <https://www.strategyzer.com/>.
+[6] STRATEGYZER AG. Strategyzer | Trusted by over 5 million business practitioners. Disponível em: <https://www.strategyzer.com/>. Acesso em: 23 abr. 2024.
 
 [7] Wireframe: O Que É e Como Criar Um Para Seus Projetos De UX Design? - Aela School. Disponível em: <https://aelaschool.com/pt/designdeinteracao/wireframe-o-que-e-como-desenhar/>. Acesso em: 24 abr. 2024
 
@@ -727,6 +919,14 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 [12] Fonts Google. Disponível em: <https://fonts.google.com/specimen/Cabin>. Acesso em: 07 mai. 2024.
 ‌
 [13] Fonts Google. Disponível em: <https://fonts.google.com/specimen/Poppins>. Acesso em: 07 mai. 2024.
+
+[14] SOLUÇÕES, A.; COMUNICACAO. Alexandre Rossi, Dr Pet, convida para participar do 2° Prêmio Cidade Amiga dos Animais. Disponível em: <https://crmvms.org.br/cfmv/alexandre-rossi-dr-pet-convida-para-participar-do-2-premio-cidade-amiga-dos-animais/>. Acesso em: 9 mai. 2024.
+
+[15]FESSEL, M. A. S. Instituto de Saúde e Psicologia Animal. Disponível em: <https://www.revistaclinicaveterinaria.com.br/noticias/entidades/instituto-de-saude-e-psicologia-animal-inspa/instituto-de-saude-e-psicologia-animal/>. Acesso em: 09 mai. 2024.
+
+[16] Inspa – Psicologia Animal. Disponível em: <https://inspa.com.br/>. Acesso em: 9 mai. 2024.
+
+‌
 
 # <a name="c8"></a>Anexos
 
