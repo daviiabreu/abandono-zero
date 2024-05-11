@@ -305,8 +305,8 @@ Identificação | US02
 --- | ---
 Persona | José Freitas
 User Story | "Como um idoso, quero criar minha conta facilmente para ter acesso ao formulário"
-Critério de aceite 1 | CR1: O site deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O site deve fornecer uma tela de cadastro de dados.
-Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O site cria uma conta para o usuário <br> Recusou = O usuário não preencheu todas as informações necessárias.
+Critério de aceite 1 | CR1: O site deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O site deve fornecer uma tela de cadastro de dados e verificar se o usuário é um usuário comum.
+Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O site cria uma conta para o usuário, com acesso apenas ao site comum <br> Recusou = O usuário não preencheu todas as informações necessárias.
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -320,8 +320,8 @@ Identificação | US03
 --- | ---
 Persona | Catarina Oliveira
 User Story | "Como pesquisadora em comportamento animal, quero acessar estatísticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
-Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve verificar se o usuário tem conta de administrador e, se sim, mostrar um relátorio sobre os dados coletados.
-Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias.
+Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve mostrar um relátorio sobre os dados coletados.
+Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias ou clicou no lugar errado..
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -703,9 +703,9 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
+&nbsp;&nbsp;&nbsp;&nbsp;Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
 
-A figura 32 representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
+&nbsp;&nbsp;&nbsp;&nbsp;A figura 32 representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
 
 <div align="center">
 <sub>Figura 32 - Logo</sub>
@@ -713,7 +713,7 @@ A figura 32 representa a logo do Inspa, ela está sendo reutilizada como logo do
 <sup>Fonte: Material produzido pelo INSPA (2024)</sup>
 </div>
 
-As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura 33) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
+&nbsp;&nbsp;&nbsp;&nbsp;As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura 33) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
 
 <div align="center">
 <sub>Figura 33 - Imagem que ilustra o INSPA</sub>
@@ -744,7 +744,7 @@ As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-A tela inicial (Figura 36) possui uma breve descrição do projeto, buscando engajar o usuário e motivá-lo a participar dessa iniciativa. Abaixo temos descrições breves de parceiros do projeto, para aqueles que gostam de entender todo o objetivo, mas para aqueles que não gostam, o botão de responder formulário foi posicionado logo no inicio, assim, qualquer pessoa poderá ir direto ao ponto.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela inicial (Figura 36) possui uma breve descrição do projeto, buscando engajar o usuário e motivá-lo a participar dessa iniciativa. Abaixo temos descrições breves de parceiros do projeto, para aqueles que gostam de entender todo o objetivo, mas para aqueles que não gostam, o botão de responder formulário foi posicionado logo no inicio, assim, qualquer pessoa poderá ir direto ao ponto.
 
  <div align="center">
 <sub>Figura 37 - Caminho curto para pontos do site</sub>
@@ -752,7 +752,7 @@ A tela inicial (Figura 36) possui uma breve descrição do projeto, buscando eng
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto superior da tela, os ícones de todos os atalhos aparecem (Figura 37), permitindo o cliente final a se direcionar onde ele desejar.
+&nbsp;&nbsp;&nbsp;&nbsp;Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto superior da tela, os ícones de todos os atalhos aparecem (Figura 37), permitindo o cliente final a se direcionar onde ele desejar.
 
  <div align="center">
 <sub>Figura 38 - Tela de cadastro</sub>
@@ -760,7 +760,7 @@ Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-Visando melhorar a estética do site, a tela de cadastro (Figura 38) passou por algumas mudanças visuais. Após as alterações, ela se tornou visualmente agradável e prática, mostrando apenas informações realmente necessárias, evitando a poluição.
+&nbsp;&nbsp;&nbsp;&nbsp;Visando melhorar a estética do site, a tela de cadastro (Figura 38) passou por algumas mudanças visuais. Após as alterações, ela se tornou visualmente agradável e prática, mostrando apenas informações realmente necessárias, evitando a poluição.
 
  <div align="center">
 <sub>Figura 39 - Tela de login</sub>
@@ -768,7 +768,7 @@ Visando melhorar a estética do site, a tela de cadastro (Figura 38) passou por 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito
 
  <div align="center">
 <sub>Figura 40 - Exemplo de tela de formulário</sub>
@@ -782,7 +782,7 @@ A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo"
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo"
 
  <div align="center">
 <sub>Figura 42 - Tela de relátorio</sub>
@@ -790,7 +790,7 @@ Todos os formulários vão acumular muitas informações, por esse motivo, fizem
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa
 
 <div align="center">
 <sub>Figura 43 - Tela de dashboard</sub>
@@ -798,9 +798,9 @@ A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é f
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-Ao clicar em estatisticas o pesquisador tem acesso a um dashboard (Figura 43)com várias curiosidades sobre as respostas obtidas, essa tela também foi pensada para esclarecer da melhor maneira possível o que está sendo proposto.
+&nbsp;&nbsp;&nbsp;&nbsp;Ao clicar em estatisticas o pesquisador tem acesso a um dashboard (Figura 43)com várias curiosidades sobre as respostas obtidas, essa tela também foi pensada para esclarecer da melhor maneira possível o que está sendo proposto.
 
-Por fim, segue as mesmas telas mas na versão de computador.
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, segue as mesmas telas mas na versão de computador.
 
 <div align="center">
 <sub>Figura 44 - Tela inicial PC</sub>
@@ -835,6 +835,15 @@ Por fim, segue as mesmas telas mas na versão de computador.
 <div align="center">
 <sub>Figura 49 - Tela de dashboard PC</sub>
 <img src="../assets/images/documentos/dashboard_pc.jpg" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;O fluxo entre as telas (Figura 50) é importante para entender onde cada página vai levar o usuário. A partir dela, é possível determinar o quão ágil a aplicação pode se tornar.
+Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com isso, é possível ter uma navegação muito fluída e fácil, evitando possíveis abandonos da pesquisa por parte de pessoas com poucas habilidades com a tecnologia.
+
+<div align="center">
+<sub>Figura 50 - Fluxo entre telas</sub>
+<img src="../assets/images/documentos/fluxo_telas.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
