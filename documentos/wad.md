@@ -245,11 +245,11 @@
 
 ## 2.2. Personas
 
-&nbsp;&nbsp;&nbsp;&nbsp; "Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e insights sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
+&nbsp;&nbsp;&nbsp;&nbsp; "Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e _insights_ sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que têm a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que têm um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que tem a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que tem um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
 
 <div align="center">
 <sub>Figura 5 - Persona Catarina</sub>
@@ -269,11 +269,11 @@
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda têm muitas motivações que a incentivem à fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
+&nbsp;&nbsp;&nbsp;&nbsp; De maneira resumida, falando um pouco mais desses "usuários" de nossa aplicação: Catarina é uma pesquisadora dedicada, liderando o projeto de análise de dados sobre a relação de cão-humano, ela ainda tem muitas motivações que a incentivem a fazer e seguir com tal pesquisa e objetivos claros que coincidem com os intuitos do projeto "abandono zero", sendo assim, um exemplo de pesquisador(a) ideal.
 
-&nbsp;&nbsp;&nbsp;&nbsp; José, homem idoso, é um dos principais interesses do projeto, já que podemos analisar pela sua persona que ele já abandonou cães e têm características que explicitam isso. Assim, ele é uma persona ideal para traçar o perfil das pessoas que praticam esse tipo de atitude, o objetivo final e central de tal projeto.
+&nbsp;&nbsp;&nbsp;&nbsp; José, homem idoso, é um dos principais interesses do projeto, já que podemos analisar pela sua persona que ele já abandonou cães e tem características que explicitam isso. Assim, ele é uma persona ideal para traçar o perfil das pessoas que praticam esse tipo de atitude, o objetivo final e central de tal projeto.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Nathalia, com seu perfil praticamente "ideal", trará um bom norte ao projeto do oposto do que o José traz, que é o perfil de pessoas que são extremamente amigáveis e adoram animaiszinhos, nesse caso, especialmente cães. Sendo assim, as métricas que ela trouxer para a pesquisa servirão de norte e exemplo de como uma pessoa com o perfil como o dela é, sendo importantíssima para se chegar à uma conclusão no final das pesquisas.
+&nbsp;&nbsp;&nbsp;&nbsp; Nathalia, com seu perfil praticamente "ideal", trará um bom norte ao projeto do oposto do que o José traz, que é o perfil de pessoas que são extremamente amigáveis e adoram animais, nesse caso, especialmente cães. Sendo assim, as métricas que ela trouxer para a pesquisa servirão de norte e exemplo de como uma pessoa com o perfil como o dela é, sendo importantíssima para se chegar à uma conclusão no final das pesquisas.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
 
@@ -288,7 +288,7 @@
 Identificação | US01
 --- | ---
 Persona | Nathalia Freitas
-User Story | "Como uma psicologa e mãe pet, quero fornecer minhas informações no formulário para contribuir com a pesquisa realizada"
+User Story | "Como uma psicóloga e mãe pet, quero fornecer minhas informações no formulário para contribuir com a pesquisa realizada"
 Critério de aceite 1 | CR1: O site deve permitir que o usuário insira suas respostas para as questões do formulário. <br> Validação: O site deve coletar essas informações e armazená-las no banco de dados.
 Critério de aceite 2 | CR1: O site deve permitir que o usuário passe ou volte uma pergunta. <br> Validação: O site apresenta a pergunta correspondente.
 Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou = O site apresenta a próxima pergunta <br> Recusou = O usuário não clicou no botão correto.
@@ -548,8 +548,11 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (Figuras 16 a 19) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
-Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (Figuras 16 a 19) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site.
+
+ &nbsp;&nbsp;&nbsp;&nbsp;Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
 <sub>Figura 20 - Wireframe da tela visível ao administrador</sub>
@@ -643,25 +646,30 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ## 3.3. Guia de estilos (sprints 2 e 3)
 
-&nbsp;&nbsp;&nbsp;&nbsp;Um guia de estilos, segundo [[15]](#7-referências-sprints-1-a-5), é um conjunto de diretrizes de design que definem como um determinado produto, projeto ou marca deve ser apresentado. Ele é usado para garantir consistência e coesão em projetos, comunicações e produtos. Assim, o guia não é apenas um conjunto de diretrizes estáticas, mas sim um recurso dinâmico que orienta o processo de design em todas as etapas do projeto. Portanto, deve-se usar os elementos do Guia de Estilos para todo o desenvolvimento do projeto, a fim de garantir a consistência entre as diversas interfaces. Dessa forma, deve-se utilizar cores, fontes, ícones e imagens presentes nesta seção de acordo com a inteção na construção de cada interface e com a descrição aqui documentada.
+&nbsp;&nbsp;&nbsp;&nbsp;Um guia de estilos, segundo [[18]](#7-referências-sprints-1-a-5), é um conjunto de diretrizes de design que definem como um determinado produto, projeto ou marca deve ser apresentado. Ele é usado para garantir consistência e coesão em projetos, comunicações e produtos. Assim, o guia não é apenas um conjunto de diretrizes estáticas, mas sim um recurso dinâmico que orienta o processo de design em todas as etapas do projeto. Portanto, deve-se usar os elementos do Guia de Estilos para todo o desenvolvimento do projeto, a fim de garantir a consistência entre as diversas interfaces. Dessa forma, deve-se utilizar cores, fontes, ícones e imagens presentes nesta seção de acordo com a inteção na construção de cada interface e com a descrição aqui documentada.
 
 ### 3.3.1 Cores
 
 &nbsp;&nbsp;&nbsp;&nbsp;No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir (Figura 33), é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
 
-#### Alice Blue | #D9F0FF | rgb(217, 240, 255)
+**Alice Blue | #D9F0FF | rgb(217, 240, 255)**
+
 &nbsp;&nbsp;&nbsp;&nbsp; Essa cor foi escolhida, pois é uma cor suave e refrescante, frequentemente associada à tranquilidade e à pureza. Pode transmitir uma sensação de calma e serenidade aos visitantes do seu site, criando uma atmosfera acolhedora e relaxante. Sendo também, parecida com o branco.
 
-#### Light Sky Blue | #A3D5FF | rgb(163, 213, 255)
+**Light Sky Blue | #A3D5FF | rgb(163, 213, 255)**
+
 &nbsp;&nbsp;&nbsp;&nbsp; O azul claro do céu é frequentemente relacionado à paz e à serenidade. Essa cor pode prococar uma sensação de espaço aberto e liberdade, criando uma atmosfera agradável no site.
 
-#### Light Sky Blue | #83C9F4 | rgb(131, 201, 244)
+**Light Sky Blue | #83C9F4 | rgb(131, 201, 244)**
+
 &nbsp;&nbsp;&nbsp;&nbsp; Essa cor também está relacionada com o céu, sendo usada para criar uma sensação de expansão e claridade, proporcionando uma experiência visual agradável aos usuários.
 
-#### Medium slate blue | #6F73D2 | rgb(111, 115, 210)
+**Medium slate blue | #6F73D2 | rgb(111, 115, 210)**
+
 &nbsp;&nbsp;&nbsp;&nbsp; Este tom de azul é mais profundo e sólido, transmitindo uma sensação de estabilidade e confiança. Sendo utilizado para fornecer contraste ou como cor de destaque em nosso site, adicionando uma sensação de solidez e profundidade ao design.
 
-#### Glaucous | #7681B3 | rgb(118, 129, 179)
+**Glaucous | #7681B3 | rgb(118, 129, 179)**
+
 &nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu site, criando um espaço intrigante e cativante para os visitantes.
 
 <div align="center">
@@ -708,7 +716,6 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Quadro 10 - Iconografia</sub>
-</div>
 
 | Ícones | Descrição |
 | ------- | -------- |
@@ -731,7 +738,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 | <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
 | <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
 
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
@@ -748,7 +755,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Figura 33 - Imagem que ilustra o INSPA</sub>
-<img src="../assets/images/documentos/mulherCachorro.png" width="100%" height="auto">
+<img src="../assets/images/documentos/MulherCachorro.png" width="100%" height="auto">
 <sup> Fonte: Material produzido por CRMVMS (2020)</sup>
 </div>
 
@@ -762,13 +769,6 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sub>Figura 35 - Ceres Berger</sub>
 <img src="../assets/images/documentos/ceres.png" width="100%" height="auto">
 <sup>Fonte: Material produzido por Portal Clinica Veterinária (2023)</sup>
-</div>
-
-
-</div>
-
-<div align="center">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 ## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
@@ -805,7 +805,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
 
  <div align="center">
 <sub>Figura 40 - Exemplo de tela de formulário</sub>
@@ -819,7 +819,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo"
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo".
 
  <div align="center">
 <sub>Figura 42 - Tela de relátorio</sub>
@@ -827,7 +827,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa.
 
 <div align="center">
 <sub>Figura 43 - Tela de dashboard</sub>
@@ -887,7 +887,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 ## 3.5. Modelagem do banco de dados (sprints 2 e 3)
 
 ### 3.5.1. Modelo relacional
-&nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[14]](#7-referências-sprints-1-a-5).
+&nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[17]](#7-referências-sprints-1-a-5).
 
 <div align="center">
 <sub>Figura x - Modelo Relacional</sub>
