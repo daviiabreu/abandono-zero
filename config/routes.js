@@ -10,16 +10,12 @@
 
 module.exports.routes = {
 
-  /***************************************************************************
-  *                                                                          *
-  * Make the view located at `views/homepage.ejs` your home page.            *
-  *                                                                          *
-  * (Alternatively, remove this and add an `index.html` file in your         *
-  * `assets` directory)                                                      *
-  *                                                                          *
-  ***************************************************************************/
-
   '/': { view: 'pages/homepage' },
+  "POST /tasks": "TasksController.create",
+  "GET /tasks": "TasksController.getAll",
+  "GET /tasks/id:": "TasksController.getById",
+  "PUT /tasks/id:": "TasksController.update",
+  "DELETE /tasks/id:": "TasksController.delete",
 
 
   /***************************************************************************

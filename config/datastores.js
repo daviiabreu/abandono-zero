@@ -48,8 +48,9 @@ module.exports.datastores = {
     *    (See https://sailsjs.com/config/datastores for help.)                 *
     *                                                                          *
     ***************************************************************************/
-    // adapter: 'sails-mysql',
-    // url: 'mysql://user:password@host:port/database',
+    adapter: 'sails-postgresql',
+    url: 'postgres://grupo4_user:oe46Ro2SvZfi4R8bW7SQPCzJUDENnk9c@dpg-cp1sfmvsc6pc738v1jng-a.oregon-postgres.render.com/grupo4',
+    ssl: true
 
   },
 
