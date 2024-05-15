@@ -8,8 +8,8 @@
 module.exports = {
     create: async (req, res) => {
       try {
-        const hero = await WhyHaveDog.create(req.body).fetch();
-        return res.json(WhyHaveDog);
+        const whyHaveDog = await WhyHaveDog.create(req.body).fetch();
+        return res.json(whyHaveDog);
       } catch (err) {
         return res.serverError(err);
       }

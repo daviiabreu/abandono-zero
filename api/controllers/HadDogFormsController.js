@@ -4,14 +4,11 @@
  * @description :: Server-side actions for handling incoming requests.
  * @help        :: See https://sailsjs.com/docs/concepts/actions
  */
-
-const HadDogForm = require("../models/HadDogForm");
-
 module.exports = {
     create: async (req, res) => {
         try {
-          const hero = await HadDogForm.create(req.body).fetch();
-          return res.json(HadDogForm);
+          const hadDogForm = await HadDogForm.create(req.body).fetch();
+          return res.json(hadDogForm);
         } catch (err) {
           return res.serverError(err);
         }
