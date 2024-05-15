@@ -34,7 +34,6 @@ module.exports = {
     how_long: {
       type: 'number',
       required: true,
-      maxLength: 2,
     },
     is_first: {
       type: 'boolean',
@@ -47,7 +46,6 @@ module.exports = {
     dog_age: {
       type: 'number',
       required: true,
-      maxLength: 2,
     },
     breed: {
       type: 'string',
@@ -66,7 +64,6 @@ module.exports = {
     age_got: {
       type: 'number',
       required: true,
-      maxLength: 3,
     },
     dog_personality: {
       type: 'string',
@@ -99,7 +96,6 @@ module.exports = {
     veterinary_last_years: {
       type: 'number',
       required: true,
-      maxLength: 4,
     },
     about: {
       type: 'string',
