@@ -28,9 +28,9 @@ module.exports = {
     },
 
     getAll: async function(req, res){
-      HadDogForm.find().exec(function(err, tasks){
+      HadDogForm.find().exec(function(err, tables){
           if (err) return res.serverError(err);
-          return res.json(tasks);
+          return res.json(tables);
       })
     },
 };
