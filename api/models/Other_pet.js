@@ -11,17 +11,14 @@ module.exports = {
     cats: {
       type: 'number',
       required: true,
-      maxLength: 5,
     },
     dogs: {
       type: 'number',
       required: true,
-      maxLength: 5,
     },
     other: {
       type: 'number',
       required: true,
-      maxLength: 4,
     },
 
     //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗

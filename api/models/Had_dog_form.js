@@ -25,7 +25,6 @@ module.exports = {
     how_long_with: {
       type: 'number',
       required: true,
-      maxLength: 2,
     },
     is_first: {
       type: 'boolean',
@@ -38,7 +37,6 @@ module.exports = {
     age_got: {
       type: 'number',
       required: true,
-      maxLength: 3,
     },
     neutered: {
       type: 'boolean',
@@ -47,7 +45,6 @@ module.exports = {
     months_neutered: {
       type: 'number',
       required: true,
-      maxLength: 2,
     },
     breed: {
       type: 'string',
@@ -62,7 +59,6 @@ module.exports = {
     price: {
       type: 'number',
       required: true,
-      maxLength: 10,
     },
     id_why_dog: {
       model: 'Why_dog',
@@ -91,7 +87,6 @@ module.exports = {
     vet: {
       type: 'number',
       required: true,
-      maxLength: 3,
     },
     vet_reasons: {
       type: 'string',
@@ -101,12 +96,10 @@ module.exports = {
     stop_living_with: {
       type: 'number',
       required: true,
-      maxLength: 500,
     },
     age_at_time: {
       type: 'number',
       required: true,
-      maxLength: 3,
     },
     why_stopped: {
       type: 'string',
