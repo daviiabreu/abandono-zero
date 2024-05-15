@@ -21,10 +21,17 @@ module.exports = {
         try{
             const query = "SELECT * FROM had_dog_forms WHERE id_user.id = user.id ;"
             const questions = await HadDogForm.getDatastore().sendNativeQuery(query);
-            return questions;
+            return res.json(questions);
         } catch(err){
             return res.serverError(err);
         }
-    }
+    },
+
+    getAll: async function(req, res){
+      HadDogForm.find().exec(function(err, tasks){
+          if (err) return res.serverError(err);
+          return res.json(tasks);
+      })
+    },
 };
 
