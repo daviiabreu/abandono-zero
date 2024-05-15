@@ -11,11 +11,13 @@
 module.exports.routes = {
 
   '/': { view: 'pages/homepage' },
-  "POST /tasks": "TasksController.create",
-  "GET /tasks": "TasksController.getAll",
-  "GET /tasks/id:": "TasksController.getById",
-  "PUT /tasks/id:": "TasksController.update",
-  "DELETE /tasks/id:": "TasksController.delete",
+
+  //HasDogFormsController
+  'POST /has_dog_form/create': 'HasDogFormController.create',
+  'GET /has_dog_form/getAll': 'HasDogFormController.getAll',
+  'GET /has_dog_form/getById/:id': 'HasDogFormController.getById',
+  'PUT /has_dog_form/update/:id': 'HasDogFormController.update',
+
 
 
   /***************************************************************************
