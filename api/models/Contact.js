@@ -25,7 +25,6 @@ module.exports = {
     phone: {
       type: 'number',
       required: true,
-      maxLength: 20,
       unique: true,
     },
 
