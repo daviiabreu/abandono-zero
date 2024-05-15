@@ -17,6 +17,17 @@ module.exports.routes = {
   "PUT /tasks/id:": "TasksController.update",
   "DELETE /tasks/id:": "TasksController.delete",
 
+  "POST /users": "UsersController.create",
+  "GET /users": "UsersController.list",
+  "GET /users/:id": "UsersController.getById",
+  "PUT /users/:password": "UsersController.updatePassword",
+  "PUT /users/:email": "UsersController.updateEmail",
+
+  "POST /contact": "UsersController.create",
+  "GET /contact": "UsersController.list",
+  "GET /contact/:id": "UsersController.getById",
+  "PUT /contact/:id": "UsersController.update",
+
 
   /***************************************************************************
   *                                                                          *
