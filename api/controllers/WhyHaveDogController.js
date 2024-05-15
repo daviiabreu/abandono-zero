@@ -16,9 +16,9 @@ module.exports = {
     },
 
     getAll: async function(req, res){
-      WhyHaveDog.find().exec(function(err, tables){
+      WhyHaveDog.find().exec(function(err, whyHaveDog){
         if (err) return res.serverError(err);
-        return res.json(tables);
+        return res.json(whyHaveDog);
       })
     },
 };

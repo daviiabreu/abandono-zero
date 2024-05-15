@@ -14,20 +14,24 @@ module.exports = {
         }
       },
 
-    getUserForm: async (req, res) => {
-        try{
-            const query = "SELECT * FROM had_dog_forms WHERE id_user.id = user.id ;"
-            const questions = await HadDogForm.getDatastore().sendNativeQuery(query);
-            return res.json(questions);
-        } catch(err){
-            return res.serverError(err);
-        }
+      getById: async function (req, res) {
+        HadDogForm.findOne({id: req.paramns.id}).exec(function (err, hadDogForm){
+            if (err) return res.serverError(err);
+            if (!hadDogForm) return res.notFound();
+            return res.json(hadDogForm)
+        })
+    },
+    update: async function (req, res) {
+        HadDogForm.update({ id: re.params.id}, req.body).exec(function (err){
+            if(err) return res.serverError(err);
+            return res.json({message: "HadDogForm updated successufully"})
+        })
     },
 
     getAll: async function(req, res){
-      HadDogForm.find().exec(function(err, tables){
+      HadDogForm.find().exec(function(err, hadDogForm){
           if (err) return res.serverError(err);
-          return res.json(tables);
+          return res.json(hadDorgForm);
       })
     },
 };

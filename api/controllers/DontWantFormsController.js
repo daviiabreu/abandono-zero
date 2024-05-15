@@ -13,14 +13,21 @@ module.exports = {
         } catch (err) {
           return res.serverError(err);
         }
-      },
+    },
   
-      getAll: async function(req, res){
-        WhyHaveDog.find().exec(function(err, tables){
+    getAll: async function(req, res){
+        await DontWantForm.find().exec(function(err, dontWantForm){
           if (err) return res.serverError(err);
-          return res.json(tables);
+          return res.json(dontWantForm);
         })
-      },
+    },
+
+    update: async function (req, res) {
+        DontWantForm.update({ id: re.params.id}, req.body).exec(function (err){
+            if(err) return res.serverError(err);
+            return res.json({message: "DontWantForm updated successufully"})
+        })
+    },
 
 };
 
