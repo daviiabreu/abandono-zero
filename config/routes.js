@@ -9,13 +9,25 @@
  */
 
 module.exports.routes = {
-
   '/': { view: 'pages/homepage' },
-  "POST /tasks": "TasksController.create",
-  "GET /tasks": "TasksController.getAll",
-  "GET /tasks/id:": "TasksController.getById",
-  "PUT /tasks/id:": "TasksController.update",
-  "DELETE /tasks/id:": "TasksController.delete",
+  '/signup': { view: 'pages/sign_up' },
+
+  "POST /users": "UsersController.create",
+  "GET /users": "UsersController.list",
+  "GET /users/:id": "UsersController.getById",
+  "PUT /users/password/:id/:password": "UsersController.updatePassword",
+  "PUT /users/email/:id": "UsersController.updateEmail",
+
+  "POST /contact/:id_users": "ContactsController.create",
+  "GET /contact": "ContactsController.list",
+  "GET /contact/id/:id": "ContactsController.getById",
+  "PUT /contact/:id_users": "ContactsController.updatePhone",
+
+  'POST /has_dog_form/create': 'HasDogFormController.create',
+  'GET /has_dog_form/getAll': 'HasDogFormController.getAll',
+  'GET /has_dog_form/getById/:id': 'HasDogFormController.getById',
+  'PUT /has_dog_form/update/:id': 'HasDogFormController.update',
+
 
   "POST /users": "UsersController.create",
   "GET /users": "UsersController.list",
