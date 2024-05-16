@@ -11,11 +11,11 @@
 module.exports.routes = {
 
   '/': { view: 'pages/homepage' },
-  "POST /tasks": "TasksController.create",
-  "GET /tasks": "TasksController.getAll",
-  "GET /tasks/id:": "TasksController.getById",
-  "PUT /tasks/id:": "TasksController.update",
-  "DELETE /tasks/id:": "TasksController.delete",
+  'POST /userForms': 'UserFormsController.create',
+  'GET /userForms': 'UserFormsController.getAll',
+  'GET /userForms/:id': 'UserFormsController.getById',
+  'DELETE /userForms/:id': 'UserFormsController.delete',
+  'PUT /userForms/:id': 'UserFormsController.update',
 
 
   /***************************************************************************
