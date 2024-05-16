@@ -48,7 +48,7 @@ module.exports = {
           }
     },
 
-    updateEmail: async function(req, res) {
+    /*updateEmail: async function(req, res) {
       try {
         // Pega o ID do usuário e o novo email a partir dos parâmetros da requisição
         const userId = req.param('id');
@@ -74,7 +74,7 @@ module.exports = {
       } catch (error) {
         return res.serverError(error);
       }
-    },
+    },*/
   
   };
 
