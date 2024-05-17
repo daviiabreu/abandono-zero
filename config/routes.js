@@ -10,24 +10,33 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  
+  //UserFormsController
+  'POST /userForms': 'UserFormsController.create',
+  'GET /userForms': 'UserFormsController.getAll',
+  'GET /userForms/:id': 'UserFormsController.getById',
+  'DELETE /userForms/:id': 'UserFormsController.delete',
+  'PUT /userForms/:id': 'UserFormsController.update',
   '/signup': { view: 'pages/sign_up' },
 
+  //UsersController
   "POST /users": "UsersController.create",
   "GET /users": "UsersController.list",
   "GET /users/:id": "UsersController.getById",
   "PUT /users/password/:id/:password": "UsersController.updatePassword",
   "PUT /users/email/:id": "UsersController.updateEmail",
 
+  //ContactsController
   "POST /contact/:id_users": "ContactsController.create",
   "GET /contact": "ContactsController.list",
   "GET /contact/id/:id": "ContactsController.getById",
   "PUT /contact/:id_users": "ContactsController.updatePhone",
 
+  //HasDogFormsController
   'POST /has_dog_form/create': 'HasDogFormController.create',
   'GET /has_dog_form/getAll': 'HasDogFormController.getAll',
   'GET /has_dog_form/getById/:id': 'HasDogFormController.getById',
   'PUT /has_dog_form/update/:id': 'HasDogFormController.update',
-
 
 
   /***************************************************************************
