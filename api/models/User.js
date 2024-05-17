@@ -1,7 +1,7 @@
 
 
 module.exports = {
-  tableName : "users",
+  tableName : 'users',
   attributes: {
     emailAddress: {
       type: 'string',
