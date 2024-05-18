@@ -33,11 +33,25 @@ module.exports.routes = {
   "PUT /contact/:id_users": "ContactsController.updatePhone",
 
   //HasDogFormsController
-  'POST /has_dog_form/create': 'HasDogFormController.create',
-  'GET /has_dog_form/getAll': 'HasDogFormController.getAll',
-  'GET /has_dog_form/getById/:id': 'HasDogFormController.getById',
-  'PUT /has_dog_form/update/:id': 'HasDogFormController.update',
+  'POST /has_dog_form/create': 'HasDogFormsController.create',
+  'GET /has_dog_form/getAll': 'HasDogFormsController.getAll',
+  'GET /has_dog_form/getById/:id': 'HasDogFormsController.getById',
+  'PUT /has_dog_form/update/:id': 'HasDogFormsController.update',
 
+  //HadDogFormsConstroller
+  'POST /had_dog_form/create': 'HadDogFormsController.create',
+  'GET /had_dog_form/getAll': 'HadDogFormsController.getAll',
+  'GET /had_dog_form/getByIf/:id': 'HadDogFormsController.getById',
+  'PUT /had_dog_form/update/:id': 'HadDogFormsController.update',
+
+  //DontWantFormsController
+  'POST /dontWantForm/create': 'DontWantFormController.create',
+  'GET /dontWantForm/getAll': 'DontWantFormController.getAll',
+  'PUT /dontWantForm/update/:id': 'DontWantFormController.update',
+
+  //WhyHaveDogController
+  'POST /whyHaveDog/create': 'WhyHaveDogController.create',
+  'GET /whyHaveDog/getAll': 'WhyHaveDogController.getAll',
 
   /***************************************************************************
   *                                                                          *
