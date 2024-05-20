@@ -7,22 +7,22 @@ module.exports = {
     dog_size: {
       type: 'string',
       required: true,
-      maxlength: 10,
+      maxLength: 10,
     },
     fur: {
       type: 'string',
       required: true,
-      maxlength: 10,
+      maxLength: 10,
     },
     color_preference: {
       type: 'string',
       required: true,
-      maxlength: 20,
+      maxLength: 20,
     },
     gender: {
       type: 'string',
       required: true,
-      maxlength: 10,
+      maxLength: 10,
     },
     age: {
       type: 'number',
@@ -31,21 +31,21 @@ module.exports = {
     breed: {
       type: 'string',
       required: true,
-      maxlength: 100,
+      maxLength: 100,
     },
     id_why_have_dog: {
-      model: 'Why_have_dog',
+      model: 'WhyHavedog',
       required: true,
     },
     name: {
       type: 'string',
       required: true,
-      maxlength: 50,
+      maxLength: 50,
     },
     why_name: {
       type: 'string',
       required: true,
-      maxlength: 50,
+      maxLength: 50,
     },
     buy: {
       type: 'boolean',
@@ -62,7 +62,7 @@ module.exports = {
     expected_personality: {
       type: 'string',
       required: true,
-      maxlength: 100, 
+      maxLength: 100, 
     },
     dog_expenses: {
       type: 'boolean',
