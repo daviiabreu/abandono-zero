@@ -8,6 +8,10 @@
 module.exports = {
 
   attributes: {
+    id_other_pets: {
+      model: 'OtherPet',
+      required: true,
+    },
     cats: {
       type: 'number',
       required: true,

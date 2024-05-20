@@ -31,7 +31,7 @@ module.exports = {
       required: true,
     },
     id_other_pets: {
-      model: 'Other_pet',
+      model: 'OtherPet',
       required: true,
     },
     age_got: {
@@ -61,7 +61,7 @@ module.exports = {
       required: true,
     },
     id_why_dog: {
-      model: 'Why_dog',
+      model: 'WhyDog',
       required: true,
     },
     characteristics_keep: {
