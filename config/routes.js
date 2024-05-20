@@ -10,6 +10,8 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/formsresenha': { view: 'pages/forms_resenha.ejs' },
+  '/signup': { view: 'pages/sign_up.ejs' },
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
