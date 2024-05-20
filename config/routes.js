@@ -10,6 +10,7 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/login': { view: 'pages/login' },
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',

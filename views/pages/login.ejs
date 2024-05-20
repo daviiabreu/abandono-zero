@@ -1,0 +1,121 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title>Login Page</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .cabecalho {
+            background-color: #6F73D2;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .cabecalho .navbar-nav .nav-link {
+            color: #fff;
+            font-size: 1.5rem;
+            margin: 10px;
+        }
+        .cabecalho .navbar-nav .nav-link:hover {
+            text-decoration: underline;
+            color: #fff;
+        }
+        .cabecalho .btn-entrar {
+            background-color: #fff;
+            color: #000;
+            border: 2px solid blue;
+            box-shadow: 3px 5px 5px rgba(10, 32, 54, 0.25);
+            border-radius: 16px;
+            padding: 5px 10px;
+            font-size: 2rem;
+            font-weight: 800;
+            margin-left: 75px;
+            margin-right: 10px;
+            text-decoration: none;
+
+        }
+        .mb-3 {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 1rem;
+        }
+        .form-label {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        .form-control {
+            border-radius: 8px;
+            padding: 7px;
+        }
+        .btn-btn-secondary {
+            background-color: #6F73D2;
+            color: #fff;
+            font-size: 1.5rem;
+            font-weight: 800;
+            border-radius: 16px;
+            padding: 5px 10px;
+            box-shadow: 3px 5px 4px rgba(10, 32, 54, 0.25);
+            border-radius: 16px;
+        }
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #6F73D2;
+        }
+        .img {
+            display: flex;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand" href="#">
+                <img src="assets\images\cachorrinho.jpg" alt="Logo Abandono Zero" class="d-inline-block align-top" width="110" height="110">
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Cadastre-se</a>
+                    </li>
+                </ul>
+                <a class="btn-entrar" href="#">Entrar</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container pt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <img src="#" alt="Descrição da imagem" class="img" width="70%">
+                <form>
+                    <div class="mb-3">
+                        <h1>Abandono Zero</h1>
+                        <br>
+                        <label for="email" class="form-label">E-mail</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="Digite seu email:">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Senha</label>
+                        <input type="password" class="form-control" id="password" name="password" placeholder="Digite sua senha:">
+                    </div>
+                    <button type="submit" class="btn-btn-secondary">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
