@@ -31,7 +31,7 @@ module.exports.routes = {
   "GET /users": "UsersController.list",
   "GET /users/:id": "UsersController.getById",
   "PUT /users/password/:id/:password": "UsersController.updatePassword",
-  "PUT /users/email/:id": "UsersController.updateEmail",
+  //"PUT /users/email/:id": "UsersController.updateEmail",
 
   //ContactsController
   "POST /contact/:id_users": "ContactsController.create",
