@@ -10,26 +10,55 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/formspastone': {view: 'pages/past_form/past_form_part_one'},
+  '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
+  '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
+  '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
+  '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
+  '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
+  '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  
+  //UserFormsController
+  'POST /userForms': 'UserFormsController.create',
+  'GET /userForms': 'UserFormsController.getAll',
+  'GET /userForms/:id': 'UserFormsController.getById',
+  'DELETE /userForms/:id': 'UserFormsController.delete',
+  'PUT /userForms/:id': 'UserFormsController.update',
   '/signup': { view: 'pages/sign_up' },
 
-  "POST /createuser": "UsersController.create",
+  //UsersController
+  "POST /users": "UsersController.create",
   "GET /users": "UsersController.list",
   "GET /users/:id": "UsersController.getById",
   "PUT /users/password/:id/:password": "UsersController.updatePassword",
   //"PUT /users/email/:id": "UsersController.updateEmail",
 
+  //ContactsController
   "POST /contact/:id_users": "ContactsController.create",
   "GET /contact": "ContactsController.list",
   "GET /contact/id/:id": "ContactsController.getById",
   "PUT /contact/:id_users": "ContactsController.updatePhone",
 
-  /*'POST /has_dog_form/create': 'HasDogFormController.create',
-  'GET /has_dog_form/getAll': 'HasDogFormController.getAll',
-  'GET /has_dog_form/getById/:id': 'HasDogFormController.getById',
-  'PUT /has_dog_form/update/:id': 'HasDogFormController.update',*/
+  //HasDogFormsController
+  'POST /has_dog_form/create': 'HasDogFormsController.create',
+  'GET /has_dog_form/getAll': 'HasDogFormsController.getAll',
+  'GET /has_dog_form/getById/:id': 'HasDogFormsController.getById',
+  'PUT /has_dog_form/update/:id': 'HasDogFormsController.update',
 
+  //HadDogFormsConstroller
+  'POST /had_dog_form/create': 'HadDogFormsController.create',
+  'GET /had_dog_form/getAll': 'HadDogFormsController.getAll',
+  'GET /had_dog_form/getByIf/:id': 'HadDogFormsController.getById',
+  'PUT /had_dog_form/update/:id': 'HadDogFormsController.update',
 
+  //DontWantFormsController
+  'POST /dontWantForm/create': 'DontWantFormController.create',
+  'GET /dontWantForm/getAll': 'DontWantFormController.getAll',
+  'PUT /dontWantForm/update/:id': 'DontWantFormController.update',
 
+  //WhyHaveDogController
+  'POST /whyHaveDog/create': 'WhyHaveDogController.create',
+  'GET /whyHaveDog/getAll': 'WhyHaveDogController.getAll',
 
   /***************************************************************************
   *                                                                          *

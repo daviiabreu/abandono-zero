@@ -1,6 +1,6 @@
 module.exports = {
 
-  tableName: 'user_forms',
+  tableName: 'userForms',
   attributes: {
     id_users: {
       model: 'User',
