@@ -10,6 +10,7 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/login': { view: 'pages/login' },
   '/formspastone': {view: 'pages/past_form/past_form_part_one'},
   '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
   '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
@@ -59,6 +60,27 @@ module.exports.routes = {
   //WhyHaveDogController
   'POST /whyHaveDog/create': 'WhyHaveDogController.create',
   'GET /whyHaveDog/getAll': 'WhyHaveDogController.getAll',
+
+  //WhyDogController
+  'POST /whyDog': 'WhyDogController.create',
+  'GET /whyDog': 'WhyDogController.list',
+  'GET /whyDog/:id': 'WhyDogController.getById',
+  'PUT /whyDog/:id': 'WhyDogController.update',
+  'DELETE /whyDog/:id': 'WhyDogController.delete',
+
+  //OtherPetController
+  'POST /otherPet': 'WhyDogController.create',
+  'GET /otherPet': 'WhyDogController.list',
+  'GET /otherPet/:id': 'WhyDogController.getById',
+  'PUT /otherPet/:id': 'WhyDogController.update',
+  'DELETE /otherPet/:id': 'WhyDogController.delete',
+
+  //NeverHadFormController
+  'POST /neverHadForm': 'WhyDogController.create',
+  'GET /neverHadForm': 'WhyDogController.list',
+  'GET /neverHadForm': 'WhyDogController.getById',
+  'PUT /neverHadForm/:id': 'WhyDogController.update',
+  'DELETE /neverHadForm/:id': 'WhyDogController.delete',
 
   /***************************************************************************
   *                                                                          *

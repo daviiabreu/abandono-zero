@@ -7,6 +7,7 @@ module.exports = {
     dog_size: {
       type: 'string',
       required: true,
+      maxLength: 10,
     },
     fur: {
       type: 'string',
