@@ -34,7 +34,7 @@ module.exports = {
       maxLength: 100,
     },
     id_why_have_dog: {
-      model: 'WhyHavedog',
+      model: 'WhyHaveDog',
       required: true,
     },
     name: {
