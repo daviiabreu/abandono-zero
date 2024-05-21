@@ -4,7 +4,7 @@
   <h1>Abandono Zero</h1>
   <h2>Cadastre-se</h2>
 
-  <img width=200 src="/assets/images/cachorrinho.jpg" alt="Cachorro fofo"><br>
+  <img width=200 src="/images/cachorrinho.jpg" alt="Cachorro fofo"><br>
 
   <br>
   <form id="add-user-form">
@@ -50,19 +50,46 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 
 <script>
+
   // Adiciona um evento de envio ao formulário
   document.getElementById('add-user-form').addEventListener('submit', function (event) {
     event.preventDefault(); // Evita que o formulário seja enviado
 
     // Obtém os valores do formulário
-    const email = document.getElementById('email').value;
+    const emailAddress = document.getElementById('email').value;
     const password = document.getElementById('password').value;
     const passwordConfirmation = document.getElementById('passwordConfirmation').value;
 
-    if (password !== passwordConfirmation) {
-
-      
+// Valida se o email tem um formato válido
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(emailAddress)) {
+      alert('Formato de email inválido.');
+      return;
     }
+
+    if (password !== passwordConfirmation) {
+      alert('Senhas diferentes');
+      return;
+    }
+
+    // Envia uma solicitação POST para adicionar um novo usuário
+    fetch('/createuser', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        emailAddress: emailAddress,
+        password: password
+      })
+    })
+      .then(response => response.json())
+      .then(data => {
+        alert('Usuário criado com sucesso!');
+        // Redireciona para a página de listagem de armas
+        window.location.href = '/';
+      })
+      .catch(error => console.error('Error adding user:', error));
   });
 
 </script>
