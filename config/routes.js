@@ -18,6 +18,8 @@ module.exports.routes = {
   '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
   '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
   '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  '/formsresenha': { view: 'pages/forms_resenha.ejs' },
+  '/signup': { view: 'pages/sign_up.ejs' },
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
