@@ -1,25 +1,21 @@
 module.exports = {
-
   tableName: 'userForms',
   attributes: {
-    id_users: {
+    idUsers: {
       model: 'User',
-      //tableName: 'users',
     },
     age: {
       type: 'number',
     },
-    male: {
-      type: 'boolean',
-    },
-    female: {
-      type: 'boolean',
+    sex: {
+      type: 'string',
+      maxLength: 10
     },
     education: {
       type: 'string',
       maxLength: 100,
     },
-    home_type: {
+    homeType: {
       type: 'string',
       maxLength: 100,
     },
@@ -27,24 +23,13 @@ module.exports = {
       type: 'string',
       maxLength: 100,
     },
-    family_income: {
-      type: 'string',
-      maxLength: 30,
-    },
-    home_members: {
-      type: 'number',
-    },
-    full_name: {
-      type: 'string',
-      maxLength: 255,
-    },
-    social_name: {
+    familyIncome: {
       type: 'string',
       maxLength: 100,
     },
-    phone_number: {
+    homeMembers: {
       type: 'string',
-      maxLength: 40,
+      maxLength: 30,
     },
     country: {
       type: 'string',
@@ -62,11 +47,5 @@ module.exports = {
       type: 'string',
       maxLength: 255,
     },
-    choice: {
-      type: 'string',
-      maxLength: 50,
-    },
-
   },
-
 };

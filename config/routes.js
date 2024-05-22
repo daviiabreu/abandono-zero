@@ -28,6 +28,8 @@ module.exports.routes = {
   'GET /userForms/:id': 'UserFormsController.getById',
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
+  '/signup': { view: 'pages/sign_up' },
+  '/formsresenha': { view: 'pages/formsResenha' },
 
   //UsersController
   "POST /users": "UsersController.create",
