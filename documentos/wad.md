@@ -917,15 +917,23 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 
 ```sql
 CREATE TABLE users (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     email VARCHAR(255) NOT NULL,
     password VARCHAR(255) NOT NULL,
-    researcher BINARY DEFAULT '0',
-    PRIMARY KEY (id)
+    researcher BOOLEAN NOT NULL DEFAULT 0
+);
+
+CREATE TABLE contact_user_forms (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    full_name VARCHAR(255),
+    social_name VARCHAR(150),
+    phone INTEGER,
+    FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
 CREATE TABLE user_forms (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     id_users INTEGER,
     age INTEGER(5),
     gender VARCHAR(10),
@@ -934,103 +942,98 @@ CREATE TABLE user_forms (
     family VARCHAR(100),
     family_income VARCHAR(100),
     home_members INTEGER,
-    coutry VARCHAR(30),
+    country VARCHAR(30),
     state VARCHAR(255),
     city VARCHAR(255),
     neighborhood VARCHAR(255),
-    PRIMARY KEY (id),
     FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
 CREATE TABLE other_pets (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     cats INTEGER,
     dogs INTEGER,
-    other INTEGER,
-    PRIMARY KEY (id)
+    other INTEGER
 );
 
 CREATE TABLE why_dog (
-    id INTEGER AUTO_INCREMENT,
-    child_company BINARY DEFAULT 'NULL',
-    adult_company BINARY DEFAULT 'NULL',
-    appearance BINARY DEFAULT 'NULL',
-    dog_company BINARY DEFAULT 'NULL',
-    teach_responsibility BINARY DEFAULT 'NULL',
-    friends BINARY DEFAULT 'NULL',
-    protection BINARY DEFAULT 'NULL',
-    help_old_owner BINARY DEFAULT 'NULL',
-    save_life BINARY DEFAULT 'NULL',
-    cuteness BINARY DEFAULT 'NULL',
-    he_chose_me BINARY DEFAULT 'NULL',
-    gift BINARY DEFAULT 'NULL',
-    other MEDIUMTEXT,
-    PRIMARY KEY (id)
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    appearance BOOLEAN DEFAULT NULL,
+    dog_company BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    help_old_owner BOOLEAN DEFAULT NULL,
+    save_life BOOLEAN DEFAULT NULL,
+    cuteness BOOLEAN DEFAULT NULL,
+    he_chose_me BOOLEAN DEFAULT NULL,
+    gift BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
 );
 
 CREATE TABLE has_dog_forms (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     id_user INTEGER,
     name VARCHAR(50),
     gender VARCHAR(50),
     owner VARCHAR(50),
-    neutered BINARY,
+    neutered BOOLEAN,
     how_long INTEGER COMMENT 'How long you have the dog',
-    is_first BINARY COMMENT 'Is it your first dog',
+    is_first BOOLEAN COMMENT 'Is it your first dog',
     id_other_pets INTEGER,
     dog_age INTEGER,
     breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
     where_got VARCHAR(150),
-    payed BINARY,
+    payed BOOLEAN,
     age_got INTEGER COMMENT 'What age was it when you got it? Months',
-    dog_personality MEDIUMTEXT,
+    dog_personality VARCHAR(255),
     id_why_dog INTEGER,
-    good_characteristics MEDIUMTEXT,
+    good_characteristics VARCHAR(255),
     involved_people VARCHAR(255),
-    have_dog_cant_keep BINARY,
+    have_dog_cant_keep BOOLEAN,
     cant_keep_description VARCHAR(255),
     veterinary_last_years INTEGER,
-    about MEDIUMTEXT COMMENT 'If someone would adopt your dog, how would you describe it',
-    PRIMARY KEY (id),
+    about VARCHAR(255) COMMENT 'If someone would adopt your dog, how would you describe it',
     FOREIGN KEY (id_user) REFERENCES users(id),
     FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
     FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
 CREATE TABLE had_dog_forms (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     id_users INTEGER,
     name VARCHAR(50),
     owner VARCHAR(50),
     how_long_with INTEGER COMMENT 'years',
-    is_first BINARY,
+    is_first BOOLEAN,
     id_other_pets INTEGER,
     age_got INTEGER,
-    neutered BINARY,
+    neutered BOOLEAN,
     months_neutered INTEGER,
     breed VARCHAR(50),
     where_got VARCHAR(150),
     price DECIMAL,
     id_why_dog INTEGER,
-    characteristics_keep MEDIUMTEXT,
+    characteristics_keep VARCHAR(255),
     who_chose_name VARCHAR(50),
-    what_liked_most MEDIUMTEXT COMMENT 'first weeks',
-    didnt_like MEDIUMTEXT,
+    what_liked_most VARCHAR(255) COMMENT 'first weeks',
+    didnt_like VARCHAR(255),
     vet INTEGER,
-    vet_reasons MEDIUMTEXT,
+    vet_reasons VARCHAR(255),
     stop_living_with DATE,
     age_at_time INTEGER COMMENT 'years',
-    why_stopped MEDIUMTEXT,
-    another_dog BINARY,
-    why MEDIUMTEXT,
-    PRIMARY KEY (id),
+    why_stopped VARCHAR(255),
+    another_dog BOOLEAN,
+    why VARCHAR(255),
     FOREIGN KEY (id_users) REFERENCES users(id),
     FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
     FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
 CREATE TABLE never_had_forms (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     id_users INTEGER,
     dog_size VARCHAR(10),
     fur VARCHAR(10),
@@ -1041,47 +1044,35 @@ CREATE TABLE never_had_forms (
     id_why_have_dog INTEGER,
     name VARCHAR(50),
     why_name VARCHAR(50),
-    buy BINARY DEFAULT '0',
-    adopt BINARY DEFAULT '0',
+    buy BOOLEAN DEFAULT 0,
+    adopt BOOLEAN DEFAULT 0,
     when_include DATE,
-    expected_personality MEDIUMTEXT,
-    dog_expenses BINARY,
+    expected_personality VARCHAR(255),
+    dog_expenses BOOLEAN,
     dog_expenses_value DECIMAL,
-    PRIMARY KEY (id),
     FOREIGN KEY (id_users) REFERENCES users(id),
     FOREIGN KEY (id_why_have_dog) REFERENCES why_have_dog(id)
 );
 
 CREATE TABLE why_have_dog (
-    id INTEGER AUTO_INCREMENT,
-    child_company BINARY DEFAULT 'NULL',
-    adult_company BINARY DEFAULT 'NULL',
-    parents_had BINARY DEFAULT 'NULL',
-    teach_responsibility BINARY DEFAULT 'NULL',
-    friends_have BINARY DEFAULT 'NULL',
-    protection BINARY DEFAULT 'NULL',
-    tv BINARY DEFAULT 'NULL',
-    other MEDIUMTEXT,
-    PRIMARY KEY (id)
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    parents_had BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends_have BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    tv BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
 );
 
 CREATE TABLE dont_want_forms (
-    id INTEGER AUTO_INCREMENT,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     id_users INTEGER,
-    why MEDIUMTEXT,
-    PRIMARY KEY (id),
+    why VARCHAR(255),
     FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
-CREATE TABLE contact_user_forms (
-    id INTEGER AUTO_INCREMENT,
-    id_users INTEGER,
-    full_name VARCHAR(255),
-    social_name VARCHAR(150),
-    phone INTEGER,
-    PRIMARY KEY (id),
-    FOREIGN KEY (id_users) REFERENCES users(id)
-);
 
 ```
 
