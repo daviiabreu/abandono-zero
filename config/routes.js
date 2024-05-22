@@ -10,6 +10,17 @@
 
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/login': { view: 'pages/login' },
+  '/formspastone': {view: 'pages/past_form/past_form_part_one'},
+  '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
+  '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
+  '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
+  '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
+  '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
+  '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  '/formsresenha': { view: 'pages/forms_resenha.ejs' },
+  '/signup': { view: 'pages/sign_up.ejs' },
+  '/nullforms' : { view: 'pages/null_forms' },
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
@@ -25,7 +36,7 @@ module.exports.routes = {
   "GET /users": "UsersController.list",
   "GET /users/:id": "UsersController.getById",
   "PUT /users/password/:id/:password": "UsersController.updatePassword",
-  "PUT /users/email/:id": "UsersController.updateEmail",
+  //"PUT /users/email/:id": "UsersController.updateEmail",
 
   //ContactsController
   "POST /contact/:id_users": "ContactsController.create",
