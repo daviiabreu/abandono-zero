@@ -20,6 +20,10 @@ module.exports.routes = {
   '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
   '/formsresenha': { view: 'pages/forms_resenha.ejs' },
   '/signup': { view: 'pages/sign_up.ejs' },
+
+  //Firebase
+  'POST /authLogin': 'AuthController.emailLogin',
+  'POST /authCadastro': 'AuthController.emailCadastro',
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',

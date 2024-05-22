@@ -1,6 +1,6 @@
 
 module.exports = {
-    sanitizeInput: function(input) {
+    fn: function(input) {
         //Ajuda a prevenir Injections
         const sanitizedInput = input.replace(/<\/?[^>]+(>|$)/g, "");
         return sanitizedInput;
