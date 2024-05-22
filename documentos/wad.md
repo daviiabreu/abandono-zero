@@ -916,166 +916,164 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 &nbsp;&nbsp;&nbsp;&nbsp;A linguagem SQL (Structured Query Language) é usada para interagir com bancos de dados relacionais. Esses comandos podem incluir consultas para recuperar informações de um banco de dados, instruções para inserir, atualizar ou excluir dados de uma tabela, além de comandos para definir a estrutura do banco de dados, como criar tabelas, índices e restrições. Segue o código () usado para criação das tabelas do projeto:
 
 ```sql
--- Tabela: users
 CREATE TABLE users (
-    id SERIAL PRIMARY KEY,
-    email VARCHAR(255),
-    password VARCHAR(255),
-    researcher BOOLEAN DEFAULT FALSE
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    researcher BOOLEAN NOT NULL DEFAULT 0
 );
 
--- Tabela: user_forms
-CREATE TABLE user_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    age INTEGER,
-    gender VARCHAR,
-    education VARCHAR,
-    home_type VARCHAR,
-    family VARCHAR,
-    family_income VARCHAR,
-    home_members INTEGER,
+CREATE TABLE contact_user_forms (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
     full_name VARCHAR(255),
-    social_name INTEGER,
-    phone_number VARCHAR(40),
+    social_name VARCHAR(150),
+    phone INTEGER,
+    FOREIGN KEY (id_users) REFERENCES users(id)
+);
+
+CREATE TABLE user_forms (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    age INTEGER(5),
+    gender VARCHAR(10),
+    education VARCHAR(100),
+    home_type VARCHAR(100) COMMENT 'Casa, apartamento ou rural',
+    family VARCHAR(100),
+    family_income VARCHAR(100),
+    home_members INTEGER,
     country VARCHAR(30),
     state VARCHAR(255),
     city VARCHAR(255),
     neighborhood VARCHAR(255),
-    choice VARCHAR(50)
+    FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
--- Tabela: why_dog
-CREATE TABLE why_dog (
-    id SERIAL PRIMARY KEY,
-    child_company BOOLEAN DEFAULT FALSE,
-    adult_company BOOLEAN DEFAULT FALSE,
-    appearance BOOLEAN DEFAULT FALSE,
-    dog_company BOOLEAN DEFAULT FALSE,
-    teach_responsibility BOOLEAN DEFAULT FALSE,
-    friends BOOLEAN DEFAULT FALSE,
-    protection BOOLEAN DEFAULT FALSE,
-    help_old_owner BOOLEAN DEFAULT FALSE,
-    save_life BOOLEAN DEFAULT FALSE,
-    cuteness BOOLEAN DEFAULT FALSE,
-    he_chose_me BOOLEAN DEFAULT FALSE,
-    gift BOOLEAN DEFAULT FALSE,
-    other TEXT
-);
-
--- Tabela: other_pets
 CREATE TABLE other_pets (
-    id SERIAL PRIMARY KEY,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     cats INTEGER,
     dogs INTEGER,
     other INTEGER
 );
 
--- Tabela: has_dog_forms
+CREATE TABLE why_dog (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    appearance BOOLEAN DEFAULT NULL,
+    dog_company BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    help_old_owner BOOLEAN DEFAULT NULL,
+    save_life BOOLEAN DEFAULT NULL,
+    cuteness BOOLEAN DEFAULT NULL,
+    he_chose_me BOOLEAN DEFAULT NULL,
+    gift BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
+);
+
 CREATE TABLE has_dog_forms (
-    id SERIAL PRIMARY KEY,
-    id_user INTEGER REFERENCES users(id),
-    name VARCHAR(20),
-    gender VARCHAR(10),
-    owner VARCHAR(20),
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_user INTEGER,
+    name VARCHAR(50),
+    gender VARCHAR(50),
+    owner VARCHAR(50),
     neutered BOOLEAN,
-    how_long INTEGER,
-    is_first BOOLEAN,
-    id_other_pets INTEGER REFERENCES other_pets(id),
+    how_long INTEGER COMMENT 'How long you have the dog',
+    is_first BOOLEAN COMMENT 'Is it your first dog',
+    id_other_pets INTEGER,
     dog_age INTEGER,
-    breed VARCHAR(255),
-    where_got VARCHAR(20),
+    breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
+    where_got VARCHAR(150),
     payed BOOLEAN,
-    age_got INTEGER,
-    dog_personality TEXT,
-    id_why_dog INTEGER REFERENCES why_dog(id),
+    age_got INTEGER COMMENT 'What age was it when you got it? Months',
+    dog_personality VARCHAR(255),
+    id_why_dog INTEGER,
     good_characteristics VARCHAR(255),
     involved_people VARCHAR(255),
     have_dog_cant_keep BOOLEAN,
     cant_keep_description VARCHAR(255),
     veterinary_last_years INTEGER,
-    about TEXT
+    about VARCHAR(255) COMMENT 'If someone would adopt your dog, how would you describe it',
+    FOREIGN KEY (id_user) REFERENCES users(id),
+    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
+    FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
--- Tabela: had_dog_forms
 CREATE TABLE had_dog_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    name VARCHAR(20),
-    yours VARCHAR(30),
-    how_long_with INTEGER,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    name VARCHAR(50),
+    owner VARCHAR(50),
+    how_long_with INTEGER COMMENT 'years',
     is_first BOOLEAN,
-    other_pets INTEGER,
-    id_other_pets INTEGER REFERENCES other_pets(id),
+    id_other_pets INTEGER,
     age_got INTEGER,
     neutered BOOLEAN,
     months_neutered INTEGER,
-    breed VARCHAR(255),
-    where_got VARCHAR(30),
-    price VARCHAR(60),
-    id_why_dog INTEGER REFERENCES why_dog(id),
-    characteristics_keep TEXT,
+    breed VARCHAR(50),
+    where_got VARCHAR(150),
+    price DECIMAL,
+    id_why_dog INTEGER,
+    characteristics_keep VARCHAR(255),
     who_chose_name VARCHAR(50),
-    what_liked_most TEXT,
-    didnt_like TEXT,
+    what_liked_most VARCHAR(255) COMMENT 'first weeks',
+    didnt_like VARCHAR(255),
     vet INTEGER,
-    vet_reasons TEXT,
+    vet_reasons VARCHAR(255),
     stop_living_with DATE,
-    age_at_time INTEGER,
-    why_stopped TEXT,
+    age_at_time INTEGER COMMENT 'years',
+    why_stopped VARCHAR(255),
     another_dog BOOLEAN,
-    why TEXT
+    why VARCHAR(255),
+    FOREIGN KEY (id_users) REFERENCES users(id),
+    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
+    FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
--- Tabela: why_have_dog
-CREATE TABLE why_have_dog (
-    id SERIAL PRIMARY KEY,
-    child_company BOOLEAN DEFAULT FALSE,
-    adult_company BOOLEAN DEFAULT FALSE,
-    parents_had BOOLEAN DEFAULT FALSE,
-    teach_responsibility BOOLEAN DEFAULT FALSE,
-    friends_have BOOLEAN DEFAULT FALSE,
-    protection BOOLEAN DEFAULT FALSE,
-    tv BOOLEAN DEFAULT FALSE,
-    other TEXT
-);
-
--- Tabela: never_had_forms
 CREATE TABLE never_had_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
     dog_size VARCHAR(10),
     fur VARCHAR(10),
     color_preference VARCHAR(20),
     gender VARCHAR(10),
     age INTEGER,
-    breed VARCHAR,
-    id_why_have_dog INTEGER REFERENCES why_have_dog(id),
+    breed VARCHAR(100),
+    id_why_have_dog INTEGER,
     name VARCHAR(50),
     why_name VARCHAR(50),
-    buy BOOLEAN DEFAULT FALSE,
-    adopt BOOLEAN DEFAULT FALSE,
+    buy BOOLEAN DEFAULT 0,
+    adopt BOOLEAN DEFAULT 0,
     when_include DATE,
-    expected_personality TEXT,
+    expected_personality VARCHAR(255),
     dog_expenses BOOLEAN,
-    dog_expenses_value DECIMAL
+    dog_expenses_value DECIMAL,
+    FOREIGN KEY (id_users) REFERENCES users(id),
+    FOREIGN KEY (id_why_have_dog) REFERENCES why_have_dog(id)
 );
 
--- Tabela: dont_want_forms
+CREATE TABLE why_have_dog (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    parents_had BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends_have BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    tv BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
+);
+
 CREATE TABLE dont_want_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    why TEXT
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    why VARCHAR(255),
+    FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
--- Tabela: contact_user_forms
-CREATE TABLE contact_user_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    full_name VARCHAR(255),
-    social_name VARCHAR(30),
-    phone VARCHAR(30)
-);
+
 ```
 
 ### 3.5.2. Consultas SQL e lógica proposicional (sprint 3)

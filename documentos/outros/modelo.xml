@@ -49,32 +49,23 @@
 <datatype>INTEGER(5)</datatype>
 <default>NULL</default></row>
 <row name="gender" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(10)</datatype>
 <default>NULL</default></row>
 <row name="education" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(100)</datatype>
 <default>NULL</default></row>
 <row name="home_type" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(100)</datatype>
 <default>NULL</default><comment>Casa, apartamento ou rural</comment>
 </row>
 <row name="family" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(100)</datatype>
 <default>NULL</default></row>
 <row name="family_income" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(100)</datatype>
 <default>NULL</default></row>
 <row name="home_members" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="full_name" null="1" autoincrement="0">
-<datatype>VARCHAR(255)</datatype>
-<default>NULL</default></row>
-<row name="social_name" null="1" autoincrement="0">
-<datatype>INTEGER(255)</datatype>
-<default>NULL</default></row>
-<row name="phone_number" null="1" autoincrement="0">
-<datatype>VARCHAR(40)</datatype>
 <default>NULL</default></row>
 <row name="coutry" null="1" autoincrement="0">
 <datatype>VARCHAR(30)</datatype>
@@ -88,10 +79,6 @@
 <row name="neighborhood" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
-<row name="choice" null="1" autoincrement="0">
-<datatype>VARCHAR(50)</datatype>
-<default>NULL</default><comment>has_dog, had_dog, want_to, dont_want</comment>
-</row>
 <key type="PRIMARY" name="">
 <part>id</part>
 </key>
@@ -105,23 +92,23 @@
 <default>NULL</default><relation table="users" row="id" />
 </row>
 <row name="name" null="1" autoincrement="0">
-<datatype>VARCHAR(20)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="gender" null="1" autoincrement="0">
-<datatype>VARCHAR(10)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="owner" null="1" autoincrement="0">
-<datatype>VARCHAR(20)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="neutered" null="1" autoincrement="0">
 <datatype>BINARY</datatype>
 <default>NULL</default></row>
 <row name="how_long" null="1" autoincrement="0">
-<datatype>INTEGER(2)</datatype>
+<datatype>INTEGER</datatype>
 <default>NULL</default><comment>How long you have the dog</comment>
 </row>
 <row name="is_first" null="1" autoincrement="0">
-<datatype>bit</datatype>
+<datatype>BINARY</datatype>
 <default>NULL</default><comment>Is it your first dog</comment>
 </row>
 <row name="id_other_pets" null="1" autoincrement="0">
@@ -132,17 +119,17 @@
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="breed" null="1" autoincrement="0">
-<datatype>VARCHAR(255)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default><comment>defined, mixed or undefined</comment>
 </row>
 <row name="where_got" null="1" autoincrement="0">
-<datatype>VARCHAR(20)</datatype>
+<datatype>VARCHAR(150)</datatype>
 <default>NULL</default></row>
 <row name="payed" null="1" autoincrement="0">
 <datatype>BINARY</datatype>
 <default>NULL</default></row>
 <row name="age_got" null="1" autoincrement="0">
-<datatype>INTEGER(2)</datatype>
+<datatype>INTEGER</datatype>
 <default>NULL</default><comment>What age was it when you got it? Months</comment>
 </row>
 <row name="dog_personality" null="1" autoincrement="0">
@@ -153,7 +140,7 @@
 <default>NULL</default><relation table="why_dog" row="id" />
 </row>
 <row name="good_characteristics" null="1" autoincrement="0">
-<datatype>VARCHAR(255)</datatype>
+<datatype>MEDIUMTEXT</datatype>
 <default>NULL</default></row>
 <row name="involved_people" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
@@ -175,46 +162,46 @@
 <part>id</part>
 </key>
 </table>
-<table x="316" y="1246" name="why_dog">
+<table x="316" y="1245" name="why_dog">
 <row name="id" null="1" autoincrement="1">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="child_company" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="adult_company" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="appearance" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="dog_company" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="teach_responsibility" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="friends" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="protection" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="help_old_owner" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="save_life" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="cuteness" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="he_chose_me" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="gift" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="other" null="1" autoincrement="0">
 <datatype>MEDIUMTEXT</datatype>
 <default>NULL</default></row>
@@ -231,10 +218,10 @@
 <default>NULL</default><relation table="users" row="id" />
 </row>
 <row name="name" null="1" autoincrement="0">
-<datatype>VARCHAR(20)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
-<row name="yours" null="1" autoincrement="0">
-<datatype>VARCHAR(30)</datatype>
+<row name="owner" null="1" autoincrement="0">
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="how_long_with" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -242,9 +229,6 @@
 </row>
 <row name="is_first" null="1" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>NULL</default></row>
-<row name="other_pets" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="id_other_pets" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -260,13 +244,13 @@
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="breed" null="1" autoincrement="0">
-<datatype>VARCHAR(255)</datatype>
+<datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="where_got" null="1" autoincrement="0">
-<datatype>VARCHAR(30)</datatype>
+<datatype>VARCHAR(150)</datatype>
 <default>NULL</default></row>
 <row name="price" null="1" autoincrement="0">
-<datatype>VARCHAR(60)</datatype>
+<datatype>DECIMAL</datatype>
 <default>NULL</default></row>
 <row name="id_why_dog" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -352,7 +336,7 @@
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="breed" null="1" autoincrement="0">
-<datatype>VARCHAR</datatype>
+<datatype>VARCHAR(100)</datatype>
 <default>NULL</default></row>
 <row name="id_why_have_dog" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -386,31 +370,31 @@
 <part>id</part>
 </key>
 </table>
-<table x="1357" y="811" name="why_have_dog">
+<table x="1382" y="801" name="why_have_dog">
 <row name="id" null="1" autoincrement="1">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="child_company" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="adult_company" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="parents_had" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="teach_responsibility" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="friends_have" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="protection" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="tv" null="0" autoincrement="0">
 <datatype>BINARY</datatype>
-<default>'0'</default></row>
+<default>'NULL'</default></row>
 <row name="other" null="1" autoincrement="0">
 <datatype>MEDIUMTEXT</datatype>
 <default>NULL</default></row>
@@ -450,7 +434,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="1026" y="1364" name="contact_user_forms">
+<table x="1008" y="1363" name="contact_user_forms">
 <row name="id" null="1" autoincrement="1">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
@@ -462,10 +446,10 @@
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="social_name" null="1" autoincrement="0">
-<datatype>VARCHAR(30)</datatype>
+<datatype>VARCHAR(150)</datatype>
 <default>NULL</default></row>
 <row name="phone" null="1" autoincrement="0">
-<datatype>VARCHAR(30)</datatype>
+<datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <key type="PRIMARY" name="">
 <part>id</part>
