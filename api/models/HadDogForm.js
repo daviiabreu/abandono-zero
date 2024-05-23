@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /**
  * HadDogForm.js
  *
@@ -6,8 +5,6 @@
  * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
  */
 
-=======
->>>>>>> 9586ef24fb7cfc69eae3db7e04f2e083ca10c986
 module.exports = {
 
   attributes: {
@@ -18,6 +15,11 @@ module.exports = {
     name: {
       type: 'string',
       maxLength: 50,
+    },
+    personality: {
+      type: 'string',
+      //required: true,
+      maxLength: 2000,
     },
     owner: {
       type: 'string',
@@ -44,6 +46,11 @@ module.exports = {
     breed: {
       type: 'string',
       maxLength: 50,
+    },
+    which_breed: {
+      type: 'string',
+      //required:true,
+      maxLength: 100,
     },
     where_got: {
       type: 'string',
