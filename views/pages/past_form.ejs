@@ -159,6 +159,26 @@
         ],
         [
             {
+                text: "Por que você comprou, adotou ou incluiu?",
+                type: "checkbox",
+                options: [
+                    { id: 'child_company', label: 'Companhia para crianças' },
+                    { id: 'adult_company', label: 'Acompanhamento para adulto(s)' },
+                    { id: 'appearance', label: 'Por sua aparência' },
+                    { id: 'dog_company', label: 'Companhia para um cachorro que já morava na casa'},
+                    { id: 'teach_responsibility', label: 'Ensinar responsabilidade às crianças' },
+                    { id: 'friends', label: 'Porque amigos já tinham' },
+                    { id: 'protection', label: 'Para proteção da residência, de pessoas.' },
+                    { id: 'help_old_owner', label: 'Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro' },
+                    { id: 'save_life', label: 'Para salvar sua vida' },
+                    { id: 'cuteness', label: 'Ele/ela era fofo e estava disponível ou foi um encantamento imediato.' },
+                    { id: 'gift', label: 'Ele/ela foi um presente' },
+                    { id: 'other', label: 'Outros' }
+                ]
+            }
+        ],
+        [
+            {
                 text: "Quais características que o Pet tinha que o levaram a selecioná-lo ou concordar em mantê-lo",
                 type: "text",
                 id: "characteristics_keep"
@@ -266,6 +286,30 @@
                 inputElement.value = answers[currentPage][index];
                 inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
                 questionContainer.appendChild(inputElement);
+            } else if (question.type === 'checkbox'){
+                question.options.forEach(option => {
+                    const container = document.createElement('div');
+                    const inputElement = document.createElement('input');
+                    inputElement.type = 'checkbox';
+                    inputElement.id = option.id;
+                    inputElement.checked = answers[currentPage][index].includes(option.id);
+                    inputElement.onchange = (e) => {
+                        if (e.target.checked) {
+                            answers[currentPage][index].push(option.id);
+                        } else {
+                            const idx = answers[currentPage][index].indexOf(option.id);
+                            if (idx > -1) {
+                                answers[currentPage][index].splice(idx, 1);
+                            }
+                        }
+                    };
+                    const label = document.createElement('label');
+                    label.htmlFor = option.id;
+                    label.appendChild(document.createTextNode(option.label));
+                    container.appendChild(inputElement);
+                    container.appendChild(label);
+                    questionContainer.appendChild(container);
+                });
             }
         });
 
@@ -287,7 +331,18 @@
         }
     }
 
+    function transformBoolean(answer) {
+        if (answer === "Sim") {
+            answer = true
+        } 
+        else {
+            answer = false
+        }
+        return answer;
+    }
+
     function submitAnswers() {
+
         fetch('/had_dog_form/create', {
             method: 'POST',
             headers: {
@@ -296,31 +351,31 @@
             body: JSON.stringify({
                 name: answers[0][0],
                 who_chose_name: answers[0][1],
-                is_first: answers[0][2],
+                is_first: transformBoolean(answers[0][2]),
                 owner: answers[1][0],
                 personality: answers[1][1],
                 how_long_with: answers[1][2],
-                other_pets: answers[1][3],
+                other_pets: transformBoolean(answers[1][3]),
                 dogs: answers[1][4],
                 cats: answers[1][5],
                 age_got: answers[2][0],
-                neutered: answers[2][1],
+                neutered: transformBoolean(answers[2][1]),
                 months_neutered: answers[2][2],
                 breed: answers[2][3],
                 which_breed: answers[2][4],
                 where_got: answers[3][0],
                 price: answers[3][1],
-                characteristics_keep: answers[4][0],
-                what_liked_most: answers[4][1],
-                didnt_like: answers[4][2],
-                vet: answers[4][3],
-                vet_times: answers[4][4],
-                vet_reasons: answers[4][5],
-                stop_living_with: answers[5][0],
-                age_at_time: answers[5][1],
-                why_stopped: answers[5][2],
-                another_dog: answers[5][3],
-                another_dog_why: answers[5][4]
+                characteristics_keep: answers[5][0],
+                what_liked_most: answers[5][1],
+                didnt_like: answers[5][2],
+                vet: transformBoolean(answers[5][3]),
+                vet_times: answers[5][4],
+                vet_reasons: answers[5][5],
+                stop_living_with: answers[6][0],
+                age_at_time: answers[6][1],
+                why_stopped: answers[6][2],
+                another_dog: transformBoolean(answers[6][3]),
+                another_dog_why: answers[6][4]
             })
         })
         .then(response => response.json())
@@ -334,6 +389,38 @@
         });
     }
 
+    // Enviar selectedValues para o backend para salvar no banco de dados
+    fetch('/whyDog', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            child_company: transformBoolean(answers[4][0]),
+            adult_company: transformBoolean(answers[4][1]),
+            appearance: transformBoolean(answers[4][2]),
+            dog_company: transformBoolean(answers[4][3]),
+            teach_responsibility: transformBoolean(answers[4][4]),
+            friends: transformBoolean(answers[4][5]),
+            protection: transformBoolean(answers[4][6]),
+            help_old_owner: transformBoolean(answers[4][7]),
+            save_life: transformBoolean(answers[4][8]),
+            cuteness: transformBoolean(answers[4][9]),
+            gift: transformBoolean(answers[4][10]),
+            other: transformBoolean(answers[4][11])
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('Resposta do servidor:', data);
+    })
+    .catch(error => {
+        console.error('Erro ao enviar dados:', error);
+    });
+
     renderQuestions();
+
+
+
 </script>
 

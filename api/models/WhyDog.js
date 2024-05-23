@@ -38,14 +38,14 @@ module.exports = {
     cuteness: {
       type: 'boolean',
     },
-    /*he_chose_me: {
+    he_chose_me: {
       type: 'boolean',
     },
     gift: {
       type: 'boolean',
     },
     other: {
-      type: 'string',
+      type: 'boolean',
     },
 
   },
