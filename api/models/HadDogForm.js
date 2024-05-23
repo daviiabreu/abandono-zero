@@ -1,3 +1,13 @@
+<<<<<<< HEAD
+/**
+ * HadDogForm.js
+ *
+ * @description :: A model definition represents a database table/collection.
+ * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
+ */
+
+=======
+>>>>>>> 9586ef24fb7cfc69eae3db7e04f2e083ca10c986
 module.exports = {
 
   attributes: {

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Presente</title>
+</head>
+
+<body>
+
+    <div id="container">
+        <h1 id="Titulo">Formulario Presente</h1>
+        <div id="question-container"></div>
+        <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+        <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+    </div>
+
+    <script>
+
+        const questions = [
+            [
+                { text: "Qual o nome do seu cachorro?", type: "number", min: 1, max: 100 },
+                { text: "Qual o gênero do cachorro?", type: "radio", options: ["Macho", "Fêmea"] },
+                { text: "Pertence a você ou outro membro da família?", type: "number", min: 1, max: 100},
+                { text: "O cachorro é castrado?", type: "radio", options: ["Sim", "Não", "Não sei"] }
+            ],
+            [
+                { text: "O cachorro está com você a quanto tempo?", type: "number", min: 1, max: 100 },
+                { text: "É o seu primeiro cão?", type: "number", min: 1, max: 100 },
+                { text: "Quantos outros pets vivem na casa?", type: "radio", options: ["1", "2", "3", "4", "5 ou mais"] },
+                { text: "Qual a idade do cachorro?", type: "radio", options: ["menor que 3 meses", "de 3 a 6 meses", "de 6 a 9 meses", "de 9 a 12 meses", "de 1 a 2 anos", "2 anos ou mais", "Não sei"] }
+
+            ],
+            [
+                { text: "Qual a raça?", type: "radio", options: ["Definida", "Não definida", "Mistura de raças"] },
+                { text: "Conte sobre onde você conseguiu o cachorro (Abrigo, conhecido, loja de animais, etc).", type: "number", min: 1, max: 400 },
+                { text: "Você pagou para adquirir o cachorro?", type: "radio", options: ["Sim", "Não"] },
+                { text: "Qual idade o cachorro tinha quando você o pegou?", type: "number", min: 1, max: 100 }
+            ],
+            [
+                { text: "Como você descreveria a personalidade do seu cachorro?",  type: "number", min: 1, max: 100 },
+                { text: "Porque você tem esse cachorro?", type: "radio", options: ["Companhia para crianças", "Acompanhamento para adulto(s)", "Por sua aparência", "Companhia para um cachorro que já mora na casa", "Ensinar responsabilidade às crianças", "Porque amigos já tinham", "Para proteção da residência, de pessoas", "Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro", "Para salvar sua vida", "Ele/ela era fofo e estava disponível ou foi um encantamento imediato", "Ele me escolheu", "Ele/ela foi um presente"] },
+                { text: "Caso você tenha outros motivos, descreva:", type: "number", min: 1, max: 100 },
+                { text: "Quem esteve presente na decisão de pegar o cachorro", type: "number", min: 1, max: 100 }
+            ],
+            [
+                { text: "Você teve um cão que não conseguiu manter em casa? Descreva a situação", type: "number", min: 1, max: 100 },
+                { text: "Você levou o cachorro ao veterinário no último ano?", type: "radio", options: ["Sim", "Não"] },
+                { text: "Quantas vezes já levou o cão ao veterinário?", type: "number", min: 1, max: 100 },
+                { text: "Se outra pessoa fosse adotar o seu cachorro, o que você diria sobre ele?", type: "number", min: 1, max: 100 }
+            ],
+
+        ];
+
+        let currentPage = 0;
+
+        function renderQuestions() {
+
+        const questionContainer = document.getElementById('question-container');
+        questionContainer.innerHTML = '';
+
+        questions[currentPage].forEach((question, index) => {
+        const questionElement = document.createElement('p');
+        questionElement.className = 'pergunta';
+        questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+        questionContainer.appendChild(questionElement);
+})
+
+            if (question.type === "text") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'text';
+                questionContainer.appendChild(inputElement);
+
+            } else if (question.type === "radio") {
+                const optionContainer = document.createElement('div');
+                question.options.forEach(option => {
+                const label = document.createElement('label');
+                const inputElement = document.createElement('input');
+                inputElement.type = 'radio';
+                inputElement.name = `question${currentPage}${index}`;
+                inputElement.value = option;
+                label.appendChild(inputElement);
+                label.appendChild(document.createTextNode(option));
+                optionContainer.appendChild(label);
+                optionContainer.appendChild(document.createElement('br'));
+
+                });
+                
+                questionContainer.appendChild(optionContainer);
+
+            } else if (question.type === "number") {
+
+                const selectElement = document.createElement('select');
+                for (let i = question.min; i <= question.max; i++) {
+                    const optionElement = document.createElement('option');
+                    optionElement.value = i;
+                    optionElement.textContent = i;
+                    selectElement.appendChild(optionElement);
+
+                }
+
+                questionContainer.appendChild(selectElement);
+            }
+        };
+
+            document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+            document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+
+        function navigateQuestions(direction) {
+
+            if (direction === 'next' && currentPage < questions.length - 1) {
+                currentPage++;
+            } else if (direction === 'back' && currentPage > 0) {
+                currentPage--;
+            }
+            renderQuestions();
+        }
+
+        renderQuestions();
+
+    </script>
+    
+</body>
+
+</html>
