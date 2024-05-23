@@ -18,7 +18,7 @@ module.exports.routes = {
   '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
   '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
   '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
-  '/formsresenha': { view: 'pages/forms_resenha.ejs' },
+  '/formsresenha': { view: 'pages/forms_resenha' },
   '/signup': { view: 'pages/sign_up.ejs' },
   '/nullforms' : { view: 'pages/null-forms' },
   
@@ -28,8 +28,6 @@ module.exports.routes = {
   'GET /userForms/:id': 'UserFormsController.getById',
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
-  '/signup': { view: 'pages/sign_up' },
-  '/formsresenha': { view: 'pages/formsResenha' },
 
   //UsersController
   "POST /users": "UsersController.create",
