@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /**
  * UsersController.js
  *
@@ -6,8 +5,7 @@
  * @help        :: See https://sailsjs.com/docs/concepts/actions
  */
 
-=======
->>>>>>> 9586ef24fb7cfc69eae3db7e04f2e083ca10c986
+
 module.exports = {
   create: async function (req, res) {
     try {
