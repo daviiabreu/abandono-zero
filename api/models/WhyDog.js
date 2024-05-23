@@ -48,10 +48,10 @@ module.exports = {
       type: 'boolean',
       required: true,
     },
-    he_chose_me: {
+    /*he_chose_me: {
       type: 'boolean',
       required: true,
-    },
+    },*/
     gift: {
       type: 'boolean',
       required: true,

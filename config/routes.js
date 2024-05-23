@@ -11,13 +11,8 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
   '/login': { view: 'pages/login' },
-  '/formspastone': {view: 'pages/past_form/past_form_part_one'},
-  '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
-  '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
-  '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
-  '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
-  '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
-  '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  '/formspast': {view: 'pages/past_form'},
+  '/formspasttwo': {view: 'pages/past_form_two'},
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
