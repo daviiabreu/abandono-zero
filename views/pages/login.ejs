@@ -72,6 +72,12 @@
     font-weight: 800;
     color: #6f73d2;
   }
+  #login-sub {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4246a2;
+    padding-bottom: 16px;
+  }
   .left-side {
     display: flex;
     flex-direction: column;
@@ -124,7 +130,7 @@
   <nav class="navbar navbar-expand-lg navbar-light">
     <a class="navbar-brand" href="#">
       <img
-        src="\images\cachorrinho.png"
+        src="\images\logoInspa.png"
         alt="Logo Abandono Zero"
         class="d-inline-block align-top"
         width="110"
@@ -147,26 +153,6 @@
       <ul class="navbar-nav">
         <li class="nav-item">
           <img
-            src="\images\house.svg"
-            alt="home"
-            class="nav-icon-home"
-            width="24px"
-            height="24px"
-          />
-          <a class="nav-link" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <img
-            src="\images\card-text.svg"
-            alt="about"
-            class="nav-icon-card-text"
-            width="24px"
-            height="24px"
-          />
-          <a class="nav-link" href="#">Sobre</a>
-        </li>
-        <li class="nav-item">
-          <img
             src="\images\telephone.svg"
             alt="contact"
             class="nav-icon-telephone"
@@ -176,7 +162,9 @@
           <a class="nav-link" href="#">Contato</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" id="cadastro" href="#">Cadastre-se</a>
+          <a class="nav-link" id="cadastro" href="http://localhost:1337/signup"
+            >Cadastre-se</a
+          >
         </li>
       </ul>
     </div>
@@ -187,6 +175,7 @@
   <div class="row">
     <div class="col-md-6 left-side">
       <h1 id="login-title">Abandono Zero</h1>
+      <h2 id="login-sub">Entre em sua conta</h2>
       <form>
         <div class="mb-3">
           <label for="email" class="form-label">E-mail</label>
@@ -208,7 +197,7 @@
             placeholder="Digite sua senha"
           />
         </div>
-        <button type="submit" class="btn-btn-secondary">Enviar</button>
+        <button type="submit" class="btn-btn-secondary">Entrar</button>
         <button type="link" href="#" class="btn-forget">
           Esqueceu sua senha?
         </button>
