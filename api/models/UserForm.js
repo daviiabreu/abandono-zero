@@ -3,11 +3,12 @@ module.exports = {
   attributes: {
     idUsers: {
       model: 'User',
+      required: true
     },
     age: {
       type: 'number',
     },
-    sex: {
+    gender: {
       type: 'string',
       maxLength: 10
     },
@@ -17,23 +18,21 @@ module.exports = {
     },
     homeType: {
       type: 'string',
-      maxLength: 100,
+      maxLength: 20,
     },
     family: {
       type: 'string',
       maxLength: 100,
     },
     familyIncome: {
-      type: 'string',
-      maxLength: 100,
+      type: 'number'
     },
     homeMembers: {
-      type: 'string',
-      maxLength: 30,
+      type: 'number'
     },
     country: {
       type: 'string',
-      maxLength: 30,
+      maxLength: 50,
     },
     state: {
       type: 'string',

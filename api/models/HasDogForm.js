@@ -10,97 +10,73 @@ module.exports = {
   attributes: {
     id_user: {
       model: 'User',
-      required: true,
+      required: true
     },
     name: {
       type: 'string',
-      required: true,
       maxLength: 50,
     },
     gender: {
       type: 'string',
-      required: true,
       maxLength: 50,
     },
     owner: {
       type: 'string',
-      required: true,
-      maxLength: 150,
+      maxLength: 50,
     },
     neutered: {
       type: 'boolean',
-      required: true,
     },
     how_long: {
       type: 'number',
-      required: true,
     },
     is_first: {
       type: 'boolean',
-      required: true,
     },
     id_other_pets: {
       model: 'OtherPet',
-      required: true,
+      required: true
     },
     dog_age: {
       type: 'number',
-      required: true,
     },
     breed: {
       type: 'string',
-      required: true,
       maxLength: 50,
     },
     where_got: {
       type: 'string',
-      required: true,
-      maxLength: 150,
+      maxLength: 150
     },
     payed: {
-      type: 'boolean',
-      required: true,
+      type: 'boolean'
     },
     age_got: {
-      type: 'number',
-      required: true,
+      type: 'number'
     },
     dog_personality: {
-      type: 'string',
-      required: true,
-      maxLength: 300,
+      type: 'string'
     },
     id_why_dog: {
       model: 'WhyDog',
-      required: true,
     },
     good_caracteristics: {
       type: 'string',
-      required: true,
-      maxLength: 300,
     },
     involved_people: {
       type: 'string',
-      required: true,
-      maxLength: 300,
     },
     have_dog_cant_keep: {
       type: 'boolean',
-      required: true,
     },
     cant_keep_description: {
       type: 'string',
-      required: true,
-      maxLength: 300,
     },
     veterinary_last_years: {
       type: 'number',
-      required: true,
     },
     about: {
-      type: 'string',
-      required: true,
-      maxLength: 255,
+      type: 'string'
     },
 
     //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗

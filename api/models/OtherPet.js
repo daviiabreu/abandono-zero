@@ -10,19 +10,16 @@ module.exports = {
   attributes: {
     id_other_pets: {
       model: 'OtherPet',
-      required: true,
+      required: true
     },
     cats: {
       type: 'number',
-      required: true,
     },
     dogs: {
       type: 'number',
-      required: true,
     },
     other: {
       type: 'number',
-      required: true,
     },
 
     //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗
