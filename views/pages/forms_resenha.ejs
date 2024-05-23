@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Resenha</title>
+    <link rel="stylesheet" href="formsResenha.css">
+</head>
+<body>
+    <div id="container">
+        <h1 id="Titulo">Formulario Resenha</h1>
+        <div id="question-container"></div>
+        <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+        <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+    </div>
+
+    <script>
+        const questions = [
+            [
+                { text: "Qual a sua idade?", type: "text", id: "idade"},
+                { text: "Qual o seu sexo?", type: "radio", options: ["Masculino", "Feminino", "Outro"] },
+                { text: "Qual a sua escolaridade?", type: "radio", options: ["Fundamental", "Médio", "Superior", "Pós-graduação"] },
+                { text: "Tipo de moradia?", type: "radio", options: ["Casa", "Apartamento", "Imóvel rural"] }
+            ],
+            [
+                { text: "Constituição familiar", type: "radio", options: ["Solteiro", "Solteiros que vivem com amigos", "Casal sem filhos humanos (Hetero ou Homo)", "Casal com filhos pequenos (Hetero ou Homo)", "Casal com filhos Adolescentes (Hetero ou Homo)", "Casal com filhos adultos (Hetero ou Homo)", "Casal idoso (70+)", "Casal Idoso (70+) com filhos adultos", "Idoso sozinho", "Idoso com filhos"] },
+                { text: "Renda familiar mensal", type: "radio", options: ["Até R$ 1.412", "De 1.412 até 4.236", "De 4.236 até 8.472", "De 8.472 até 12.708", "Acima de 12.708"] },
+                { text: "Quantas pessoas vivem na casa?", type: "radio", options: ["1", "2", "3", "4", "5 ou mais"] }
+            ],
+            [
+                { text: "País", type: "text" },
+                { text: "Estado", type: "text" },
+                { text: "Cidade", type: "text" },
+                { text: "Bairro", type: "text" }
+            ],
+        ];
+
+        let currentPage = 0;
+        const answers = questions.map(page => page.map(() => ''));
+
+        function renderQuestions() {
+            const questionContainer = document.getElementById('question-container');
+            questionContainer.innerHTML = '';
+
+            questions[currentPage].forEach((question, index) => {
+                const questionElement = document.createElement('p');
+                questionElement.className = 'pergunta';
+                questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+                questionContainer.appendChild(questionElement);
+
+                if (question.type === "text") {
+                    const inputElement = document.createElement('input');
+                    inputElement.type = 'text';
+                    inputElement.value = answers[currentPage][index];
+                    inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                    questionContainer.appendChild(inputElement);
+                } else if (question.type === "radio") {
+                    const optionContainer = document.createElement('div');
+                    question.options.forEach(option => {
+                        const label = document.createElement('label');
+                        const inputElement = document.createElement('input');
+                        inputElement.type = 'radio';
+                        inputElement.name = `question${currentPage}${index}`;
+                        inputElement.value = option;
+                        if (answers[currentPage][index] === option) {
+                            inputElement.checked = true;
+                        }
+                        inputElement.onclick = () => answers[currentPage][index] = option;
+                        label.appendChild(inputElement);
+                        label.appendChild(document.createTextNode(option));
+                        optionContainer.appendChild(label);
+                        optionContainer.appendChild(document.createElement('br'));
+                    });
+                    questionContainer.appendChild(optionContainer);
+                } else if (question.type === "number") {
+                    const selectElement = document.createElement('select');
+                    for (let i = question.min; i <= question.max; i++) {
+                        const optionElement = document.createElement('option');
+                        optionElement.value = i;
+                        optionElement.textContent = i;
+                        if (answers[currentPage][index] == i) {
+                            optionElement.selected = true;
+                        }
+                        selectElement.appendChild(optionElement);
+                    }
+                    selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
+                    questionContainer.appendChild(selectElement);
+                }
+            });
+
+            document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+            document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+        }
+
+        function navigateQuestions(direction) {
+            if (direction === 'next') {
+                if (currentPage < questions.length - 1) {
+                    currentPage++;
+                    renderQuestions();
+                } else {
+                    submitAnswers();
+                }
+            } else if (direction === 'back' && currentPage > 0) {
+                currentPage--;
+                renderQuestions();
+            }
+        }
+
+        function submitAnswers() {
+            const idade = answers[0][0];
+            const sexo = answers[0][1];
+            const escolaridade = answers[0][2];
+            const moradia = answers[0][3];
+            const constituicaoFamiliar = answers[0][4]
+            const rendaFamiliar = answers[1][1];
+            const pessoasNaCasa = answers[1][2];
+            const pais = answers[2][0];
+            const estado = answers[2][1];
+            const cidade = answers[2][2];
+            const bairro = answers[2][3];
+
+            const formData = {
+                age: answers[0][0],
+                sex: answers[0][1],
+                education: answers[0][2],
+                home_type: answers[0][3],
+                family: answers[1][0],
+                family_income: answers[1][1],
+                home_members: answers[1][2],
+                country: answers[2][0],
+                state: answers[2][1],
+                city: answers[2][2],
+                neighborhood: answers[2][3],
+            };
+
+            fetch('/userForms', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                age: idade,
+                sex: sexo,
+                education: escolaridade,
+                homeType: moradia,
+                family: constituicaoFamiliar,
+                familyIncome: rendaFamiliar,
+                homeMembers: pessoasNaCasa,
+                country: pais,
+                state: estado,
+                city: cidade,
+                neighborhood: bairro,
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Success:', data);
+                
+            })
+            .catch((error) => {
+                console.error('Error:', error);
+            });
+        }
+
+        renderQuestions();
+    </script>
+</body>
+</html>

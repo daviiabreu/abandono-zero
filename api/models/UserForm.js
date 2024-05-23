@@ -1,54 +1,45 @@
-module.exports = {
+/**
+ * UserForm.js
+ *
+ * @description :: A model definition represents a database table/collection.
+ * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
+ */
 
+module.exports = {
   tableName: 'userForms',
   attributes: {
-    id_users: {
+    idUsers: {
       model: 'User',
-      //tableName: 'users',
+      required: true
     },
     age: {
       type: 'number',
     },
-    male: {
-      type: 'boolean',
-    },
-    female: {
-      type: 'boolean',
+    gender: {
+      type: 'string',
+      maxLength: 10
     },
     education: {
       type: 'string',
       maxLength: 100,
     },
-    home_type: {
+    homeType: {
       type: 'string',
-      maxLength: 100,
+      maxLength: 20,
     },
     family: {
       type: 'string',
       maxLength: 100,
     },
-    family_income: {
-      type: 'string',
-      maxLength: 30,
+    familyIncome: {
+      type: 'number'
     },
-    home_members: {
-      type: 'number',
-    },
-    full_name: {
-      type: 'string',
-      maxLength: 255,
-    },
-    social_name: {
-      type: 'string',
-      maxLength: 100,
-    },
-    phone_number: {
-      type: 'string',
-      maxLength: 40,
+    homeMembers: {
+      type: 'number'
     },
     country: {
       type: 'string',
-      maxLength: 30,
+      maxLength: 50,
     },
     state: {
       type: 'string',
@@ -62,11 +53,5 @@ module.exports = {
       type: 'string',
       maxLength: 255,
     },
-    choice: {
-      type: 'string',
-      maxLength: 50,
-    },
-
   },
-
 };

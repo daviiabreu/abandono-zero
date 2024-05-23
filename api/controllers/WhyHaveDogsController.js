@@ -6,6 +6,7 @@
  */
 
 module.exports = {
+  
     create: async (req, res) => {
       try {
         const whyHaveDog = await WhyHaveDog.create(req.body).fetch();
