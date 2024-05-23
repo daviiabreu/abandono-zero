@@ -1,112 +1,100 @@
+/**
+ * HadDogForm.js
+ *
+ * @description :: A model definition represents a database table/collection.
+ * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
+ */
+
 module.exports = {
 
   attributes: {
     id_user: {
       model: 'User',
-      required: true,
+      required: true
     },
     name: {
       type: 'string',
-      required: true,
       maxLength: 50,
+    },
+    personality: {
+      type: 'string',
+      //required: true,
+      maxLength: 2000,
     },
     owner: {
       type: 'string',
-      required: true,
       maxLength: 50,
     },
     how_long_with: {
       type: 'number',
-      required: true,
     },
     is_first: {
       type: 'boolean',
-      required: true,
     },
     id_other_pets: {
-      model: 'OtherPet',
-      required: true,
+      model: 'OtherPet'
     },
     age_got: {
-      type: 'number',
-      required: true,
+      type: 'number'
     },
     neutered: {
-      type: 'boolean',
-      required: true,
+      type: 'boolean'
     },
     months_neutered: {
       type: 'number',
-      required: true,
     },
     breed: {
       type: 'string',
-      required: true,
       maxLength: 50,
+    },
+    which_breed: {
+      type: 'string',
+      //required:true,
+      maxLength: 100,
     },
     where_got: {
       type: 'string',
-      required: true,
-      maxLength: 150,
+      maxLength: 150
     },
     price: {
-      type: 'number',
-      required: true,
+      type: 'number'
     },
     id_why_dog: {
-      model: 'WhyDog',
-      required: true,
+      model: 'WhyDog'
     },
     characteristics_keep: {
       type: 'string',
-      required: true,
-      maxLength: 150,
     },
     who_chose_name: {
       type: 'string',
-      required: true,
-      maxLength: 50,
+      maxLength: 50
     },
     what_liked_most: {
-      type: 'string',
-      required: true,
-      maxLength: 500,
+      type: 'string'
     },
     didnt_like: {
-      type: 'string',
-      required: true,
-      maxLength: 500,
+      type: 'string'
     },
     vet: {
-      type: 'number',
-      required: true,
+      type: 'number'
     },
     vet_reasons: {
-      type: 'string',
-      required: true,
-      maxLength: 500,
+      type: 'string'
     },
     stop_living_with: {
-      type: 'number',
-      required: true,
+      type: 'number'
     },
     age_at_time: {
       type: 'number',
-      required: true,
     },
     why_stopped: {
-      type: 'string',
-      required: true,
-      maxLength: 500,
+      type: 'string'
     },
     another_dog: {  
-      type: 'boolean',
-      required: true,
+      type: 'boolean'
     },
     why: {
-      type: 'string',
-      required: true,
-      maxLength: 500,
+      type: 'string'
     },
 
     //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗

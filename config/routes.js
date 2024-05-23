@@ -11,8 +11,10 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
   '/login': { view: 'pages/login' },
-  '/formspastone': {view: 'pages/past_form/past_form_part_one'},
-  '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
+  
+  '/formspast': {view: 'pages/past_form'},
+  '/formspasttwo': {view: 'pages/past_form_two'},
+  
   '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
   '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
   '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
@@ -24,6 +26,8 @@ module.exports.routes = {
   //Firebase
   'POST /authLogin': 'AuthController.emailLogin',
   'POST /authCadastro': 'AuthController.emailCadastro',
+  '/nullforms' : { view: 'pages/null_forms' },
+  '/forms-future' : { view: 'pages/forms-future' },
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
@@ -32,6 +36,7 @@ module.exports.routes = {
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
   '/signup': { view: 'pages/sign_up' },
+  '/formsresenha': { view: 'pages/formsResenha' },
 
   //UsersController
   "POST /users": "UsersController.create",
