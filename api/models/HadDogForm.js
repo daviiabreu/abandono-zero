@@ -16,6 +16,11 @@ module.exports = {
       type: 'string',
       maxLength: 50,
     },
+    personality: {
+      type: 'string',
+      //required: true,
+      maxLength: 2000,
+    },
     owner: {
       type: 'string',
       maxLength: 50,
@@ -41,6 +46,11 @@ module.exports = {
     breed: {
       type: 'string',
       maxLength: 50,
+    },
+    which_breed: {
+      type: 'string',
+      //required:true,
+      maxLength: 100,
     },
     where_got: {
       type: 'string',

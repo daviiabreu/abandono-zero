@@ -9,7 +9,7 @@
 const HasDogForm = require("../models/HasDogForm");
 
 module.exports = {
-    
+
     create: async function(req, res) {
         try {
             // Usar await com a função create() retorna uma Promise que pode ser aguardada
@@ -19,6 +19,7 @@ module.exports = {
             // Se houver um erro, retornar uma resposta de erro
             return res.serverError(err);
         }
+
     },
 
     getAll: async function(req, res) {

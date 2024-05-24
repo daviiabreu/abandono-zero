@@ -1,4 +1,5 @@
 module.exports = {
+
     friendlyName: 'Sanitize input',
 
     description: 'Sanitize input to prevent injections.',

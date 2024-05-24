@@ -9,7 +9,7 @@
   <br>
   <form id="add-user-form">
   <div class="form-group">
-      <input type="text" class="form-control" id="email" name="email" required placeholder="Email">
+      <input type="email" class="form-control" id="email" name="email" required placeholder="Email">
   </div>
   <br>
   <div class="form-group">
@@ -52,8 +52,9 @@
 <script>
 
   // Adiciona um evento de envio ao formulário
-  document.getElementById('add-user-form').addEventListener('submit', function (event) {
-    event.preventDefault(); // Evita que o formulário seja enviado
+  const formSignup = document.getElementById('add-user-form');
+  formSignup.addEventListener('submit', async (event) => {
+    event.preventDefault();
 
     // Obtém os valores do formulário
     const emailAddress = document.getElementById('email').value;
@@ -72,12 +73,15 @@
       return;
     }
 
+    if (password.length < 6){
+      alert('A senha deve conter no mínimo 6 caracteres');
+      return;
+    }
+
     // Envia uma solicitação POST para adicionar um novo usuário
-    fetch('/createuser', {
+    fetch('/authCadastro', {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
+      headers: {'Content-Type': 'application/json',},
       body: JSON.stringify({
         emailAddress: emailAddress,
         password: password
@@ -85,9 +89,10 @@
     })
       .then(response => response.json())
       .then(data => {
-        alert('Usuário criado com sucesso!');
-        // Redireciona para a página de listagem de armas
-        window.location.href = '/';
+        if(data.user){
+          // Redireciona para a página
+          window.location.href = '/formspastone';
+        }
       })
       .catch(error => console.error('Error adding user:', error));
   });
