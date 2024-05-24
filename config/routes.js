@@ -14,7 +14,7 @@ module.exports.routes = {
   '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
   '/signup': { view: 'pages/sign_up' },
-  '/nullforms' : { view: 'pages/null-forms' },
+  '/dontWantForm' : { view: 'pages/dontWantForm' },
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
   
@@ -55,7 +55,7 @@ module.exports.routes = {
   'PUT /had_dog_form/update/:id': 'HadDogFormsController.update',
 
   //DontWantFormsController
-  'POST /dontWantForm/create': 'DontWantFormController.create',
+  'POST /dontWantForm': 'DontWantFormController.create',
   'GET /dontWantForm/getAll': 'DontWantFormController.getAll',
   'PUT /dontWantForm/update/:id': 'DontWantFormController.update',
 

@@ -5,12 +5,18 @@ module.exports = {
         input: {
             type: 'string',
             required: true,
-            description: 'A string a ser colocada para ir para lower case'
-        }
+            description: 'A string a ser colocada para ir para lower case',
+        },
     },
+    exits: {
+        success: {
+            description: 'Retorna a string em lower case',
+        },
+    },
+
     fn: function (inputs) {
         // Convert the input to lower case
         const lowerCaseInput = inputs.input.toLowerCase();
-        return lowerCaseInput;
-    }
-}
+        return this.exits.success(lowerCaseInput);
+    },
+};

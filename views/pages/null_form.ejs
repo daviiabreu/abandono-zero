@@ -16,29 +16,32 @@
 
 
   <br>
-  <div class="main_answer_box">
-    <div class="wave-group">
-      <input required="" type="text" class="input">
-      <span class="bar"></span>
-      <label class="label">
-        <span class="label-char0" style="--index: 0">R</span>
-        <span class="label-char1" style="--index: 1">e</span>
-        <span class="label-char2" style="--index: 2">s</span>
-        <span class="label-char3" style="--index: 3">p</span>
-        <span class="label-char4" style="--index: 4">o</span>
-        <span class="label-char5" style="--index: 5">s</span>
-        <span class="label-char6" style="--index: 6">t</span>
-        <span class="label-char7" style="--index: 7">a</span>
-      </label>
+  <form action="/dontwantforms/create" method="POST">
+    <label for="reason"></label>
+    <div class="main_answer_box">
+      <div class="wave-group">
+        <input required id="reason" name="reason" type="text" class="input">
+        <span class="bar"></span>
+        <label class="label">
+          <span class="label-char0" style="--index: 0">R</span>
+          <span class="label-char1" style="--index: 1">e</span>
+          <span class="label-char2" style="--index: 2">s</span>
+          <span class="label-char3" style="--index: 3">p</span>
+          <span class="label-char4" style="--index: 4">o</span>
+          <span class="label-char5" style="--index: 5">s</span>
+          <span class="label-char6" style="--index: 6">t</span>
+          <span class="label-char7" style="--index: 7">a</span>
+        </label>
+      </div>
     </div>
-  </div>
 
-  <br>
+    <br>
 
-  <div class="button_style">
-    <button> ok
-    </button>
-  </div>
+    <div class="button_style">
+      <button type="submit"> ok
+      </button>
+    </div>
+  </form>
 
   <div class="main_navigation">
     <nav aria-label="Page navigation">
