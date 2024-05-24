@@ -1099,7 +1099,33 @@ CREATE TABLE dont_want_forms (
 
 ### 3.5.2. Consultas SQL e lógica proposicional (sprint 3)
 
-*posicione aqui uma lista de consultas SQL realizadas pelo back-end da aplicação web com sua respectiva lógica proposicional, descrita conforme template oferecido pelos professores de Matemática*
+&nbsp;&nbsp;&nbsp;&nbsp;A lógica proposicional é uma área da lógica que lida com proposições, que são sentenças declarativas que podem ser verdadeiras ou falsas. Ela utiliza operadores lógicos (como AND, OR, NOT) para combinar ou modificar proposições, formando novas proposições mais complexas. Esses operadores permitem construir expressões lógicas que podem ser avaliadas quanto à sua veracidade [[19]](#7-referências-sprints-1-a-5).
+
+&nbsp;&nbsp;&nbsp;&nbsp;Consultas SQL compostas se relacionam com a lógica proposicional na maneira como elas utilizam operadores lógicos para filtrar e manipular dados. Em SQL, operadores como AND, OR e NOT são usados para combinar condições em cláusulas WHERE, HAVING e JOIN, permitindo a construção de consultas que retornam conjuntos de dados específicos com base em múltiplos critérios.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, propusemos algumas consultas em SQL a serem feitas em nossa aplicação:
+
+#1 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM WhyDog <br> WHERE (child_company = true) <br> AND teach_responsibility = true) <br> OR save_life = true; 
+**Proposições lógicas** | $A$: O motivo é pela companhia para crianças  (child_company = true)  <br> $B$: O motivo é para ensinar responsabilidade  (teach_responsibility = true) <br> $C$: O motivo é para salvar sua vida (save_life = true)
+**Expressão lógica proposicional** | $(A \land B) \lor C$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+
+#2 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM suppliers <br>WHERE (state = 'California') <br>AND supplier_id <> 900) <br>OR (supplier_id = 100); 
+**Proposições lógicas** | $A$: O estado é 'California' (state = 'California') <br> $B$: O ID do fornecedor não é 900 (supplier_id ≠ 900) <br> $C$: O ID do fornecedor é 100 (supplier_id = 100)
+**Expressão lógica proposicional** | $(A \land B) \lor C$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>T</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+
+#3 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM user_forms u <br> JOIN has_dog_forms h <br> ON u.id = h.id_user <br> JOIN why_dog wd <br> ON u.id = wd.id <br> LEFT JOIN other_pets op ON u.id = op.id <br> WHERE u.age > 30 <br> AND wd.child_company = TRUE <br> AND op.cats IS NULL;
+**Proposições lógicas** | $A$: A idade do usuário é maior que 30 (u.age > 30) <br> $B$: O respondente tem/teve cachorro(s) (JOIN why_dog wd) <br> $C$: O respondente teve cachorro(s) por conta de companhia para uma criança (wd.child_company = TRUE) <br> $D$: O usuário não têm gatos (op.cats IS NULL)
+**Expressão lógica proposicional** | $A \Rightarrow (B \land C \land \neg D)$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$ <th> $\neg D$</th> <th>$B \land C \land \neg D$</th> <th>$A \Rightarrow (B \land C \land \neg D)$</th> </tr> </thead> <tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> </tbody> </table>
+
 
 ## 3.6. WebAPI e endpoints (sprint 3)
 
@@ -1175,13 +1201,15 @@ CREATE TABLE dont_want_forms (
 
 [14] SOLUÇÕES, A.; COMUNICACAO. Alexandre Rossi, Dr Pet, convida para participar do 2° Prêmio Cidade Amiga dos Animais. Disponível em: <https://crmvms.org.br/cfmv/alexandre-rossi-dr-pet-convida-para-participar-do-2-premio-cidade-amiga-dos-animais/>. Acesso em: 9 mai. 2024.
 
-[15]FESSEL, M. A. S. Instituto de Saúde e Psicologia Animal. Disponível em: <https://www.revistaclinicaveterinaria.com.br/noticias/entidades/instituto-de-saude-e-psicologia-animal-inspa/instituto-de-saude-e-psicologia-animal/>. Acesso em: 09 mai. 2024.
+[15] FESSEL, M. A. S. Instituto de Saúde e Psicologia Animal. Disponível em: <https://www.revistaclinicaveterinaria.com.br/noticias/entidades/instituto-de-saude-e-psicologia-animal-inspa/instituto-de-saude-e-psicologia-animal/>. Acesso em: 09 mai. 2024.
 
 [16] Inspa – Psicologia Animal. Disponível em: <https://inspa.com.br/>. Acesso em: 9 mai. 2024.
 
 [17] ORACLE. O que é um banco de dados relacional? Disponível em: <https://www.oracle.com/br/database/what-is-a-relational-database/>. Acesso em: 10 mai. 2024.
 
-[18] Style Guide: Como Desenvolver o Guia de Estilo da Sua Interface? - Aela School. Disponível em: <https://aelaschool.com/pt/designvisual/style-guide-como-desenvolver-o-guia-de-estilo-da-sua-interface/>.
+[18] Style Guide: Como Desenvolver o Guia de Estilo da Sua Interface? - Aela School. Disponível em: <https://aelaschool.com/pt/designvisual/style-guide-como-desenvolver-o-guia-de-estilo-da-sua-interface/>. Acesso em: 10 mai. 2024.
+
+[19] KLEMENT, Kevin - Internet Encyclopedia of Philosophy and its Authors: Propositional Logic. Disponível em: <https://iep.utm.edu/propositional-logic-sentential-logic/>. Acesso em: 24 mai. 2024.
 
 # <a name="c8"></a>Anexos
 
