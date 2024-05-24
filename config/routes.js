@@ -16,6 +16,7 @@ module.exports.routes = {
   '/signup': { view: 'pages/sign_up' },
   '/nullforms': { view: 'pages/null-forms' },
   '/forms-future': { view: 'pages/forms-future' },
+  '/end': {view: 'pages/end'},
   
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',

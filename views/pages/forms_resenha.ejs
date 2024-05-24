@@ -124,6 +124,18 @@
             neighborhood: answers[2][3],
         };
 
+        function goToForm (answers) {
+            if (answers ===){
+                return window.location.href = '/formspast';
+            } else if (answers ===){
+                return window.location.href = '/forms-future';
+            } else if (answers ===){
+                return window.location.href = '/nullforms';
+            } else {
+                return window.location.href = '/';
+            }
+        }
+
         fetch('/userForms', {
             method: 'POST',
             headers: {
@@ -146,7 +158,7 @@
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
-            
+            //goToForm(answer[][]);
         })
         .catch((error) => {
             console.error('Error:', error);
