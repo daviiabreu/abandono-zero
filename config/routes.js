@@ -11,13 +11,17 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
   '/login': { view: 'pages/login' },
-  '/formspast': {view: 'pages/past_form'},
+  '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
-  '/signup': { view: 'pages/sign_up' },
-  '/nullforms': { view: 'pages/null-forms' },
-  '/forms-future': { view: 'pages/forms-future' },
-  '/end': {view: 'pages/end'},
+  '/signup': { view: 'pages/sign_up.ejs' },
+  '/nullforms' : { view: 'pages/null-forms' },
+  '/forms-future' : { view: 'pages/forms-future' },
+  '/forms-presente' : { view: 'pages/formsPresente' },
   
+  //login
+  'POST /authLogin': 'AuthController.emailLogin',
+  'POST /authCadastro': 'AuthController.emailCadastro',
+
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
   'GET /userForms': 'UserFormsController.getAll',
@@ -39,7 +43,7 @@ module.exports.routes = {
   "PUT /contact/:id_users": "ContactsController.updatePhone",
 
   //HasDogFormsController
-  'POST /has_dog_form/create': 'HasDogFormsController.create',
+  'POST /has_dog_form': 'HasDogFormController.create',
   'GET /has_dog_form/getAll': 'HasDogFormsController.getAll',
   'GET /has_dog_form/getById/:id': 'HasDogFormsController.getById',
   'PUT /has_dog_form/update/:id': 'HasDogFormsController.update',

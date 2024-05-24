@@ -5,26 +5,29 @@
     <button id="next" onclick="navigateQuestions('next')">Próxima</button>
 </div>
 
-<script>
-    const questions = [
-        [
-            { text: "Qual a sua idade?", type: "text", id: "idade"},
-            { text: "Qual o seu sexo?", type: "radio", options: ["Masculino", "Feminino", "Outro"] },
-            { text: "Qual a sua escolaridade?", type: "radio", options: ["Fundamental", "Médio", "Superior", "Pós-graduação"] },
-            { text: "Tipo de moradia?", type: "radio", options: ["Casa", "Apartamento", "Imóvel rural"] }
-        ],
-        [
-            { text: "Constituição familiar", type: "radio", options: ["Solteiro", "Solteiros que vivem com amigos", "Casal sem filhos humanos (Hetero ou Homo)", "Casal com filhos pequenos (Hetero ou Homo)", "Casal com filhos Adolescentes (Hetero ou Homo)", "Casal com filhos adultos (Hetero ou Homo)", "Casal idoso (70+)", "Casal Idoso (70+) com filhos adultos", "Idoso sozinho", "Idoso com filhos"] },
-            { text: "Renda familiar mensal", type: "radio", options: ["Até R$ 1.412", "De 1.412 até 4.236", "De 4.236 até 8.472", "De 8.472 até 12.708", "Acima de 12.708"] },
-            { text: "Quantas pessoas vivem na casa?", type: "radio", options: ["1", "2", "3", "4", "5 ou mais"] }
-        ],
-        [
-            { text: "País", type: "text" },
-            { text: "Estado", type: "text" },
-            { text: "Cidade", type: "text" },
-            { text: "Bairro", type: "text" }
-        ],
-    ];
+    <script>
+        const questions = [
+            [
+                { text: "Qual a sua idade?", type: "text", id: "idade"},
+                { text: "Qual o seu sexo?", type: "radio", options: ["Masculino", "Feminino", "Outro"] },
+                { text: "Qual a sua escolaridade?", type: "radio", options: ["Fundamental", "Médio", "Superior", "Pós-graduação"] },
+                { text: "Tipo de moradia?", type: "radio", options: ["Casa", "Apartamento", "Imóvel rural"] }
+            ],
+            [
+                { text: "Constituição familiar", type: "radio", options: ["Solteiro", "Solteiros que vivem com amigos", "Casal sem filhos humanos (Hetero ou Homo)", "Casal com filhos pequenos (Hetero ou Homo)", "Casal com filhos Adolescentes (Hetero ou Homo)", "Casal com filhos adultos (Hetero ou Homo)", "Casal idoso (70+)", "Casal Idoso (70+) com filhos adultos", "Idoso sozinho", "Idoso com filhos"] },
+                { text: "Renda familiar mensal", type: "radio", options: ["Até R$ 1.412", "De 1.412 até 4.236", "De 4.236 até 8.472", "De 8.472 até 12.708", "Acima de 12.708"] },
+                { text: "Quantas pessoas vivem na casa?", type: "radio", options: ["1", "2", "3", "4", "5 ou mais"] }
+            ],
+            [
+                { text: "País", type: "text" },
+                { text: "Estado", type: "text" },
+                { text: "Cidade", type: "text" },
+                { text: "Bairro", type: "text" }
+            ],
+            [
+            { text: "Qual a sua relação com cachorros?", type: "radio", options: ["Tenho cachorro", "Já tive cachorro", "Quero ter cachorro", "Não quero"] }
+            ]
+        ];
 
     let currentPage = 0;
     const answers = questions.map(page => page.map(() => ''));
@@ -97,73 +100,64 @@
         }
     }
 
-    function submitAnswers() {
-        const idade = answers[0][0];
-        const sexo = answers[0][1];
-        const escolaridade = answers[0][2];
-        const moradia = answers[0][3];
-        const constituicaoFamiliar = answers[0][4]
-        const rendaFamiliar = answers[1][1];
-        const pessoasNaCasa = answers[1][2];
-        const pais = answers[2][0];
-        const estado = answers[2][1];
-        const cidade = answers[2][2];
-        const bairro = answers[2][3];
+        function submitAnswers() {
+            const idade = answers[0][0];
+            const sexo = answers[0][1];
+            const escolaridade = answers[0][2];
+            const moradia = answers[0][3];
+            const constituicaoFamiliar = answers[1][0]
+            const rendaFamiliar = answers[1][1];
+            const pessoasNaCasa = answers[1][2];
+            const pais = answers[2][0];
+            const estado = answers[2][1];
+            const cidade = answers[2][2];
+            const bairro = answers[2][3];
+            const dogRelate = answers[3][0]
 
-        const formData = {
-            age: answers[0][0],
-            sex: answers[0][1],
-            education: answers[0][2],
-            home_type: answers[0][3],
-            family: answers[1][0],
-            family_income: answers[1][1],
-            home_members: answers[1][2],
-            country: answers[2][0],
-            state: answers[2][1],
-            city: answers[2][2],
-            neighborhood: answers[2][3],
-        };
+            const formData = {
+                age: answers[0][0],
+                gender: answers[0][1],
+                education: answers[0][2],
+                home_type: answers[0][3],
+                family: answers[1][0],
+                family_income: answers[1][1],
+                home_members: answers[1][2],
+                country: answers[2][0],
+                state: answers[2][1],
+                city: answers[2][2],
+                neighborhood: answers[2][3],
+                dogRelate: answers[3][0]
+            };
 
-        /*function goToForm (answers) {
-            if (answers ===){
-                return window.location.href = '/formspast';
-            } else if (answers ===){
-                return window.location.href = '/forms-future';
-            } else if (answers ===){
-                return window.location.href = '/nullforms';
-            } else {
-                return window.location.href = '/';
-            }
-        }*/
-
-        fetch('/userForms', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-            age: idade,
-            sex: sexo,
-            education: escolaridade,
-            homeType: moradia,
-            family: constituicaoFamiliar,
-            familyIncome: rendaFamiliar,
-            homeMembers: pessoasNaCasa,
-            country: pais,
-            state: estado,
-            city: cidade,
-            neighborhood: bairro,
+            fetch('/userForms', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                age: idade,
+                gender: sexo,
+                education: escolaridade,
+                homeType: moradia,
+                family: constituicaoFamiliar,
+                familyIncome: rendaFamiliar,
+                homeMembers: pessoasNaCasa,
+                country: pais,
+                state: estado,
+                city: cidade,
+                neighborhood: bairro,
+                dogRelate: dogRelate
+                })
             })
-        })
-        .then(response => response.json())
-        .then(data => {
-            console.log('Success:', data);
-            //goToForm(answer[][]);
-        })
-        .catch((error) => {
-            console.error('Error:', error);
-        });
-    }
+            .then(response => response.json())
+            .then(data => {
+                console.log('Success:', data);
+                
+            })
+            .catch((error) => {
+                console.error('Error:', error);
+            });
+        }
 
     renderQuestions();
 </script>
