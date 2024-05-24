@@ -176,7 +176,7 @@
     <div class="col-md-6 left-side">
       <h1 id="login-title">Abandono Zero</h1>
       <h2 id="login-sub">Entre em sua conta</h2>
-      <form>
+      <form id="form-login">
         <div class="mb-3">
           <label for="email" class="form-label">E-mail</label>
           <input
@@ -221,3 +221,37 @@
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+
+<script>
+  const formLogin = document.getElementById('form-login');
+  formLogin.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const emailAddress = document.getElementById('email').value;
+    const password = document.getElementById('password').value;
+
+    fetch('/authLogin', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        emailAddress: emailAddress,
+        password: password
+      })
+    }).then(response => response.json())
+      .then(data => {
+        console.log(data);
+        
+        if (data.user){
+          // Store user information in localStorage
+          localStorage.setItem('user', JSON.stringify(data.user));
+          // Redireciona para a página
+          window.location.href = '/formsresenha';
+
+        } else {
+          alert('Email ou senha incorretos!')
+        }
+      })
+      .catch(error => console.error('Error adding user:', error));
+  })
+</script>

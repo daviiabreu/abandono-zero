@@ -223,12 +223,11 @@
     .addEventListener("submit", function (event) {
       event.preventDefault(); // Evita que o formulário seja enviado
 
-      // Obtém os valores do formulário
-      const emailAddress = document.getElementById("email").value;
-      const password = document.getElementById("password").value;
-      const passwordConfirmation = document.getElementById(
-        "passwordConfirmation"
-      ).value;
+
+  // Adiciona um evento de envio ao formulário
+  const formSignup = document.getElementById('add-user-form');
+  formSignup.addEventListener('submit', async (event) => {
+    event.preventDefault();
 
       // Valida se o email tem um formato válido
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -248,16 +247,26 @@
         return;
       }
 
-      // Envia uma solicitação POST para adicionar um novo usuário
-      fetch("/createuser", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          emailAddress: emailAddress,
-          password: password,
-        }),
+    if (password.length < 6){
+      alert('A senha deve conter no mínimo 6 caracteres');
+      return;
+    }
+
+    // Envia uma solicitação POST para adicionar um novo usuário
+    fetch('/authCadastro', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json',},
+      body: JSON.stringify({
+        emailAddress: emailAddress,
+        password: password
+      })
+    })
+      .then(response => response.json())
+      .then(data => {
+        if(data.user){
+          // Redireciona para a página
+          window.location.href = '/formspastone';
+        }
       })
         .then((response) => response.json())
         .then((data) => {
