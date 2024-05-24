@@ -8,10 +8,6 @@
 module.exports = {
   tableName: 'userForms',
   attributes: {
-    idUsers: {
-      model: 'User',
-      required: true
-    },
     age: {
       type: 'number',
     },
@@ -32,10 +28,12 @@ module.exports = {
       maxLength: 100,
     },
     familyIncome: {
-      type: 'number'
+      type: 'string',
+      maxLength: 100,
     },
     homeMembers: {
-      type: 'number'
+      type: 'string',
+      maxLength: 100,
     },
     country: {
       type: 'string',
@@ -53,5 +51,9 @@ module.exports = {
       type: 'string',
       maxLength: 255,
     },
+    dogRelate: {
+      type: 'string',
+      maxLength: 50,
+    }
   },
 };
