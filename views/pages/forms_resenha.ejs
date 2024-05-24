@@ -1,18 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario Resenha</title>
-    <link rel="stylesheet" href="formsResenha.css">
-</head>
-<body>
-    <div id="container">
-        <h1 id="Titulo">Formulario Resenha</h1>
-        <div id="question-container"></div>
-        <button id="back" onclick="navigateQuestions('back')">Anterior</button>
-        <button id="next" onclick="navigateQuestions('next')">Próxima</button>
-    </div>
+<div id="container">
+    <h1 id="Titulo">Formulario Resenha</h1>
+    <div id="question-container"></div>
+    <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+    <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+</div>
 
     <script>
         const questions = [
@@ -38,76 +29,76 @@
             ]
         ];
 
-        let currentPage = 0;
-        const answers = questions.map(page => page.map(() => ''));
+    let currentPage = 0;
+    const answers = questions.map(page => page.map(() => ''));
 
-        function renderQuestions() {
-            const questionContainer = document.getElementById('question-container');
-            questionContainer.innerHTML = '';
+    function renderQuestions() {
+        const questionContainer = document.getElementById('question-container');
+        questionContainer.innerHTML = '';
 
-            questions[currentPage].forEach((question, index) => {
-                const questionElement = document.createElement('p');
-                questionElement.className = 'pergunta';
-                questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
-                questionContainer.appendChild(questionElement);
+        questions[currentPage].forEach((question, index) => {
+            const questionElement = document.createElement('p');
+            questionElement.className = 'pergunta';
+            questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+            questionContainer.appendChild(questionElement);
 
-                if (question.type === "text") {
+            if (question.type === "text") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'text';
+                inputElement.value = answers[currentPage][index];
+                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(inputElement);
+            } else if (question.type === "radio") {
+                const optionContainer = document.createElement('div');
+                question.options.forEach(option => {
+                    const label = document.createElement('label');
                     const inputElement = document.createElement('input');
-                    inputElement.type = 'text';
-                    inputElement.value = answers[currentPage][index];
-                    inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
-                    questionContainer.appendChild(inputElement);
-                } else if (question.type === "radio") {
-                    const optionContainer = document.createElement('div');
-                    question.options.forEach(option => {
-                        const label = document.createElement('label');
-                        const inputElement = document.createElement('input');
-                        inputElement.type = 'radio';
-                        inputElement.name = `question${currentPage}${index}`;
-                        inputElement.value = option;
-                        if (answers[currentPage][index] === option) {
-                            inputElement.checked = true;
-                        }
-                        inputElement.onclick = () => answers[currentPage][index] = option;
-                        label.appendChild(inputElement);
-                        label.appendChild(document.createTextNode(option));
-                        optionContainer.appendChild(label);
-                        optionContainer.appendChild(document.createElement('br'));
-                    });
-                    questionContainer.appendChild(optionContainer);
-                } else if (question.type === "number") {
-                    const selectElement = document.createElement('select');
-                    for (let i = question.min; i <= question.max; i++) {
-                        const optionElement = document.createElement('option');
-                        optionElement.value = i;
-                        optionElement.textContent = i;
-                        if (answers[currentPage][index] == i) {
-                            optionElement.selected = true;
-                        }
-                        selectElement.appendChild(optionElement);
+                    inputElement.type = 'radio';
+                    inputElement.name = `question${currentPage}${index}`;
+                    inputElement.value = option;
+                    if (answers[currentPage][index] === option) {
+                        inputElement.checked = true;
                     }
-                    selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
-                    questionContainer.appendChild(selectElement);
+                    inputElement.onclick = () => answers[currentPage][index] = option;
+                    label.appendChild(inputElement);
+                    label.appendChild(document.createTextNode(option));
+                    optionContainer.appendChild(label);
+                    optionContainer.appendChild(document.createElement('br'));
+                });
+                questionContainer.appendChild(optionContainer);
+            } else if (question.type === "number") {
+                const selectElement = document.createElement('select');
+                for (let i = question.min; i <= question.max; i++) {
+                    const optionElement = document.createElement('option');
+                    optionElement.value = i;
+                    optionElement.textContent = i;
+                    if (answers[currentPage][index] == i) {
+                        optionElement.selected = true;
+                    }
+                    selectElement.appendChild(optionElement);
                 }
-            });
-
-            document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
-            document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
-        }
-
-        function navigateQuestions(direction) {
-            if (direction === 'next') {
-                if (currentPage < questions.length - 1) {
-                    currentPage++;
-                    renderQuestions();
-                } else {
-                    submitAnswers();
-                }
-            } else if (direction === 'back' && currentPage > 0) {
-                currentPage--;
-                renderQuestions();
+                selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(selectElement);
             }
+        });
+
+        document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+        document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+    }
+
+    function navigateQuestions(direction) {
+        if (direction === 'next') {
+            if (currentPage < questions.length - 1) {
+                currentPage++;
+                renderQuestions();
+            } else {
+                submitAnswers();
+            }
+        } else if (direction === 'back' && currentPage > 0) {
+            currentPage--;
+            renderQuestions();
         }
+    }
 
         function submitAnswers() {
             const idade = answers[0][0];
@@ -168,7 +159,6 @@
             });
         }
 
-        renderQuestions();
-    </script>
-</body>
-</html>
+    renderQuestions();
+</script>
+

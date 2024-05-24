@@ -11,24 +11,16 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
   '/login': { view: 'pages/login' },
-  
-  '/formspast': {view: 'pages/past_form'},
-  '/formspasttwo': {view: 'pages/past_form_two'},
-  
-  '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
-  '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
-  '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
-  '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
-  '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
-  '/signup': { view: 'pages/sign_up.ejs' },
-
-  //Firebase
-  'POST /authLogin': 'AuthController.emailLogin',
-  'POST /authCadastro': 'AuthController.emailCadastro',
-  '/nullforms' : { view: 'pages/null_forms' },
+  '/signup': { view: 'pages/sign_up' },
+  '/nullforms' : { view: 'pages/null-forms' },
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
+  
+  //login
+  'POST /authLogin': 'AuthController.emailLogin',
+  'POST /authCadastro': 'AuthController.emailCadastro',
 
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
@@ -36,7 +28,6 @@ module.exports.routes = {
   'GET /userForms/:id': 'UserFormsController.getById',
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
-  '/signup': { view: 'pages/sign_up' },
 
   //UsersController
   "POST /users": "UsersController.create",

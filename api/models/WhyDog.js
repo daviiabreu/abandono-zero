@@ -45,7 +45,7 @@ module.exports = {
       type: 'boolean',
     },
     other: {
-      type: 'string',
+      type: 'boolean',
     },
 
   },

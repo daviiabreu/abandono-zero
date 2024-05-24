@@ -10,7 +10,7 @@ module.exports = {
   attributes: {
     id_user: {
       model: 'User',
-      required: true
+      //required: true
     },
     name: {
       type: 'string',
@@ -26,22 +26,28 @@ module.exports = {
       maxLength: 50,
     },
     how_long_with: {
-      type: 'number',
+      type: 'string',
     },
     is_first: {
       type: 'boolean',
     },
-    id_other_pets: {
-      model: 'OtherPet'
+    other_pets: {
+      type: 'boolean'
+    },
+    dogs: {
+      type: 'number'
+    },
+    cats: {
+      type: 'number'
     },
     age_got: {
-      type: 'number'
+      type: 'string'
     },
     neutered: {
       type: 'boolean'
     },
     months_neutered: {
-      type: 'number',
+      type: 'string',
     },
     breed: {
       type: 'string',
@@ -57,7 +63,7 @@ module.exports = {
       maxLength: 150
     },
     price: {
-      type: 'number'
+      type: 'string'
     },
     id_why_dog: {
       model: 'WhyDog'
@@ -76,13 +82,13 @@ module.exports = {
       type: 'string'
     },
     vet: {
-      type: 'number'
+      type: 'boolean'
     },
     vet_reasons: {
       type: 'string'
     },
     stop_living_with: {
-      type: 'number'
+      type: 'string'
     },
     age_at_time: {
       type: 'number',
