@@ -1,0 +1,426 @@
+<div id="container">
+    <h1 id="Titulo">Formulario</h1>
+    <div id="past-form"></div>
+    <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+    <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+</div>
+
+<script>
+    const questions = [
+        [
+            { 
+                text: "Qual o nome do cachorro?", 
+                type: "text", 
+                id: "name"
+            },
+            { 
+                text: "Quem esteve envolvido na decisão do nome do cachorro?", 
+                type: "radio", 
+                options: [
+                    "Só você estava", 
+                    "Seu companheiro (a)", 
+                    "Toda a família (incluindo crianças)", 
+                    "Seus pais", 
+                    "Seus pais em consulta com você",
+                    "Outro"
+                ],
+                id: "who_chose_name"
+            },
+            { 
+                text: "Foi seu primeiro cão?", 
+                type: "radio", 
+                options: [
+                    "Sim", 
+                    "Não"
+                ],
+                id: "is_first"
+            },
+        ],
+        [
+            { 
+                text: "Pertenceu a:", 
+                type: "radio", 
+                options: [
+                    "Você", 
+                    "Outro membro da família"
+                ],
+                id: "owner"
+            },
+            { 
+                text: "Como você descreve a personalidade desse cão?", 
+                type: "text",
+                id: "personality"
+            },
+            { 
+                text: "Ele esteve com você durante quanto tempo?", 
+                type: "text",
+                id: "how_long_with"
+            },
+            {
+                text: "Tinham outros pets na casa?",
+                type: "radio",
+                options: [
+                    "Não.", 
+                    "Sim. Quantos:"
+                ],
+                id: "other_pets"
+            },
+            {
+                text: "Cães",
+                type: "number",
+                id: "dogs"
+            },
+            {
+                text: "Gatos",
+                type: "number",
+                id: "cats"
+            }
+        ],
+        [
+            { 
+                text: "Quantos anos tinha seu Pet ao ser incluído na casa?", 
+                type: "radio",
+                options: [
+                    "Menos de 3 meses",
+                    "3 a 6 meses",
+                    "6 a 9 meses",
+                    "9 a 12 meses",
+                    "1 a 2 anos",
+                    "2 anos ou mais",
+                    "Não sei"
+                ],
+                id: "age_got"
+            },
+            { 
+                text: "Ele era castrado?", 
+                type: "radio",
+                options: [
+                    "Não",
+                    "Sim"
+                ],
+                id: "neutered"
+            },
+            { 
+                text: "Quantos meses/anos ele(a) tinha aproximadamente ao ser castrado?", 
+                type: "text",
+                id: "months_neutered"
+            },
+            { 
+                text: "Raça do pet", 
+                type: "radio",
+                options: [
+                    "Não sei",
+                    "Sem raça definida",
+                    "Mistura de raças",
+                    "Raça definida"
+                ],
+                id: "breed"
+            },
+            {
+                text: "Qual raça?",
+                type: "text",
+                id: "which_breed"
+            }
+        ],
+        [
+            {
+                text: "De onde veio o cachorro?",
+                type: "radio",
+                options: [
+                    "Criador",
+                    "Amigo",
+                    "Abrigo",
+                    "Vizinho",
+                    "Nascido em casa",
+                    "Encontrado como perdido",
+                    "Loja de animais",
+                    "On-line",
+                    "Outro"
+                ],
+                id: "where_got"
+            },
+            {
+                text: "Qual o valor pago pelo pet?",
+                type: "radio",
+                options: [
+                    "Sem custo",
+                    "R$ 50,00 a R$ 150,00",
+                    "R$ 150,00 a R$ 300,00",
+                    "R$ 300,00 a R$ 500,00",
+                    "R$ 500,00 a R$ 1000,00",
+                    "R$ 1000,00 a R$ 2000,00",
+                    "R$ 2000,00 a R$ 4000,00",
+                    "R$ 4000,00 a R$ 5000,00",
+                    "R$ 5000,00 ou mais",
+                    "Não sei"
+                ],
+                id: "price"
+            }
+        ],
+        [
+            {
+                text: "Por que você comprou, adotou ou incluiu?",
+                type: "checkbox",
+                options: [
+                    { id: 'child_company', label: 'Companhia para crianças' },
+                    { id: 'adult_company', label: 'Acompanhamento para adulto(s)' },
+                    { id: 'appearance', label: 'Por sua aparência' },
+                    { id: 'dog_company', label: 'Companhia para um cachorro que já morava na casa'},
+                    { id: 'teach_responsibility', label: 'Ensinar responsabilidade às crianças' },
+                    { id: 'friends', label: 'Porque amigos já tinham' },
+                    { id: 'protection', label: 'Para proteção da residência, de pessoas.' },
+                    { id: 'help_old_owner', label: 'Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro' },
+                    { id: 'save_life', label: 'Para salvar sua vida' },
+                    { id: 'cuteness', label: 'Ele/ela era fofo e estava disponível ou foi um encantamento imediato.' },
+                    { id: 'gift', label: 'Ele/ela foi um presente' },
+                    { id: 'other', label: 'Outros' }
+                ]
+            }
+        ],
+        [
+            {
+                text: "Quais características que o Pet tinha que o levaram a selecioná-lo ou concordar em mantê-lo",
+                type: "text",
+                id: "characteristics_keep"
+            },
+            {
+                text: "Pensando nas primeiras semanas depois da inclusão o que você gostava mais nele/ela?",
+                type: "text",
+                id: "what_liked_most"
+            },
+            {
+                text: "O que você não gostava nele (a)?",
+                type: "text",
+                id: "didnt_like"
+            },
+            {
+                text: "O Pet foi ao veterinário enquanto esteve com você?",
+                type: "radio",
+                options: ["Sim", "Não"],
+                id: "vet"
+            },
+            {
+                text: "Quantas vezes?",
+                type: "number",
+                id: "vet_times"
+            },
+            {
+                text: "Qual o motivo?",
+                type: "text",
+                id: "vet_reasons"
+            }
+        ],
+        [
+            {
+                text: "Qual a data em que você deixou de conviver com ele?",
+                type: "text",
+                id: "stop_living_with"
+            },
+            {
+                text: "Qual a idade dele na época?",
+                type: "number",
+                id: "age_at_time"
+            }, 
+            {
+                text: "Por quais motivos deixou de conviver com ele?",
+                type: "text",
+                id: "why_stopped"
+            },
+            {
+                text: "Você conviveria com um novo cão?",
+                type: "radio",
+                options: [
+                    "Sim",
+                    "Não"
+                ],
+                id: "another_dog"
+            },
+            {
+                text: "Por quê?",
+                type: "text",
+                id: "another_dog_why"
+            }
+        ]
+    ];
+
+    let currentPage = 0;
+    const answers = questions.map(page => page.map(() => ''));
+
+    function renderQuestions() {
+        const questionContainer = document.getElementById('past-form');
+        questionContainer.innerHTML = '';
+
+        questions[currentPage].forEach((question, index) => {
+            const questionElement = document.createElement('p');
+            questionElement.className = 'pergunta';
+            questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+            questionContainer.appendChild(questionElement);
+
+            if (question.type === "text") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'text';
+                inputElement.value = answers[currentPage][index];
+                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(inputElement);
+            } else if (question.type === "radio") {
+                const optionContainer = document.createElement('div');
+                question.options.forEach(option => {
+                    const label = document.createElement('label');
+                    const inputElement = document.createElement('input');
+                    inputElement.type = 'radio';
+                    inputElement.name = `question${currentPage}${index}`;
+                    inputElement.value = option;
+                    if (answers[currentPage][index] === option) {
+                        inputElement.checked = true;
+                    }
+                    inputElement.onclick = () => answers[currentPage][index] = option;
+                    label.appendChild(inputElement);
+                    label.appendChild(document.createTextNode(option));
+                    optionContainer.appendChild(label);
+                    optionContainer.appendChild(document.createElement('br'));
+                });
+                questionContainer.appendChild(optionContainer);
+            } else if (question.type === "number") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'number';
+                inputElement.value = answers[currentPage][index];
+                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(inputElement);
+            } else if (question.type === 'checkbox'){
+                question.options.forEach(option => {
+                    const container = document.createElement('div');
+                    const inputElement = document.createElement('input');
+                    inputElement.type = 'checkbox';
+                    inputElement.id = option.id;
+                    inputElement.checked = answers[currentPage][index].includes(option.id);
+                    inputElement.onchange = (e) => {
+                        if (e.target.checked) {
+                            answers[currentPage][index].push(option.id);
+                        } else {
+                            const idx = answers[currentPage][index].indexOf(option.id);
+                            if (idx > -1) {
+                                answers[currentPage][index].splice(idx, 1);
+                            }
+                        }
+                    };
+                    const label = document.createElement('label');
+                    label.htmlFor = option.id;
+                    label.appendChild(document.createTextNode(option.label));
+                    container.appendChild(inputElement);
+                    container.appendChild(label);
+                    questionContainer.appendChild(container);
+                });
+            }
+        });
+
+        document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+        document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+    }
+
+    function navigateQuestions(direction) {
+        if (direction === 'next') {
+            if (currentPage < questions.length - 1) {
+                currentPage++;
+                renderQuestions();
+            } else {
+                submitAnswers();
+            }
+        } else if (direction === 'back' && currentPage > 0) {
+            currentPage--;
+            renderQuestions();
+        }
+    }
+
+    function transformBoolean(answer) {
+        if (answer === "Sim") {
+            answer = true
+        } 
+        else {
+            answer = false
+        }
+        return answer;
+    }
+
+    function submitAnswers() {
+
+        fetch('/had_dog_form/create', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                name: answers[0][0],
+                who_chose_name: answers[0][1],
+                is_first: transformBoolean(answers[0][2]),
+                owner: answers[1][0],
+                personality: answers[1][1],
+                how_long_with: answers[1][2],
+                other_pets: transformBoolean(answers[1][3]),
+                dogs: answers[1][4],
+                cats: answers[1][5],
+                age_got: answers[2][0],
+                neutered: transformBoolean(answers[2][1]),
+                months_neutered: answers[2][2],
+                breed: answers[2][3],
+                which_breed: answers[2][4],
+                where_got: answers[3][0],
+                price: answers[3][1],
+                characteristics_keep: answers[5][0],
+                what_liked_most: answers[5][1],
+                didnt_like: answers[5][2],
+                vet: transformBoolean(answers[5][3]),
+                vet_times: answers[5][4],
+                vet_reasons: answers[5][5],
+                stop_living_with: answers[6][0],
+                age_at_time: answers[6][1],
+                why_stopped: answers[6][2],
+                another_dog: transformBoolean(answers[6][3]),
+                another_dog_why: answers[6][4]
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Success:', data);
+            window.location.href = '/end';
+            
+        })
+        .catch((error) => {
+            console.error('Error:', error);
+        });
+    }
+
+    // Enviar selectedValues para o backend para salvar no banco de dados
+    fetch('/whyDog', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({
+            child_company: transformBoolean(answers[4][0]),
+            adult_company: transformBoolean(answers[4][1]),
+            appearance: transformBoolean(answers[4][2]),
+            dog_company: transformBoolean(answers[4][3]),
+            teach_responsibility: transformBoolean(answers[4][4]),
+            friends: transformBoolean(answers[4][5]),
+            protection: transformBoolean(answers[4][6]),
+            help_old_owner: transformBoolean(answers[4][7]),
+            save_life: transformBoolean(answers[4][8]),
+            cuteness: transformBoolean(answers[4][9]),
+            gift: transformBoolean(answers[4][10]),
+            other: transformBoolean(answers[4][11])
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        console.log('Resposta do servidor:', data);
+    })
+    .catch(error => {
+        console.error('Erro ao enviar dados:', error);
+    });
+
+    renderQuestions();
+
+
+
+</script>
+

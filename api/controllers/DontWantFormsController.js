@@ -1,11 +1,12 @@
 /**
- * DontWantFormsController
+ * DontWantFormsController.js
  *
  * @description :: Server-side actions for handling incoming requests.
  * @help        :: See https://sailsjs.com/docs/concepts/actions
  */
 
 module.exports = {
+  
     create: async (req, res) => {
         try {
           const dontWantForm = await DontWantForm.create(req.body).fetch();

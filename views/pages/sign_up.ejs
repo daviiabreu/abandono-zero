@@ -1,83 +1,261 @@
+<link
+  href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+  rel="stylesheet"
+/>
+<title>Login Page</title>
+<style>
+  body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f1f6ff;
+  }
+  .cabecalho {
+    background-color: #6f73d2;
+    height: auto;
+  }
+  .cabecalho .navbar-nav .nav-link {
+    color: #fff;
+    font-size: 1.5rem;
+    margin: 10px;
+  }
+  .cabecalho .navbar-nav .nav-link:hover {
+    text-decoration: underline;
+    color: #fff;
+  }
+  #cadastro {
+    background-color: #cee2ff;
+    color: #000;
+    border: 2px solid blue;
+    box-shadow: 3px 5px 5px rgba(10, 32, 54, 0.25);
+    border-radius: 16px;
+    padding: 5px 10px;
+    font-size: 1.6 rem;
+    font-weight: 800;
+    margin-left: 48px;
+    margin-right: 16px;
+    text-decoration: none;
+  }
+  #nav-title {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #fff;
+  }
+  .mb-3 {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+  .form-label {
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+  .form-control {
+    border-radius: 8px;
+    padding: 7px;
+    width: 32rem;
+  }
+  .btn-btn-secondary {
+    background-color: #6f73d2;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 16px;
+    padding: 5px 10px;
+    box-shadow: 3px 5px 4px rgba(10, 32, 54, 0.25);
+    border-radius: 16px;
+  }
+  .img {
+    display: flex;
+    justify-content: center;
+  }
+  #login-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #6f73d2;
+  }
+  #login-sub {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4246a2;
+    padding-bottom: 16px;
+  }
+  .left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 24px;
+  }
+  .right-side {
+    background-color: #6f73d2;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16%;
+    margin-bottom: 10px;
+  }
+  .right-side-content {
+    text-align: center;
+  }
+  .right-side-content h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  .right-side-content p {
+    font-size: 1.2rem;
+  }
+  .nav-item {
+    display: flex;
+    align-items: center;
+  }
+  .nav-icon-home,
+  .nav-icon-card-text,
+  .nav-icon-telephone {
+    filter: invert(100%);
+    margin-left: 32px; /* Espaçamento entre o ícone e o texto */
+  }
+</style>
+<header class="cabecalho">
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <a class="navbar-brand" href="#">
+      <img
+        src="\images\logoInspa.png"
+        alt="Logo Abandono Zero"
+        class="d-inline-block align-top"
+        width="110"
+        height="110"
+      />
+    </a>
+    <h1 id="nav-title">Abandono Zero</h1>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <img
+            src="\images\telephone.svg"
+            alt="contact"
+            class="nav-icon-telephone"
+            width="24px"
+            height="24px"
+          />
+          <a class="nav-link" href="http://localhost:1337/#footer">Contato</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" id="cadastro" href="http://localhost:1337/login"
+            >Entrar</a
+          >
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
 
-<div class="container" align="center">
-
-  <h1>Abandono Zero</h1>
-  <h2>Cadastre-se</h2>
-
-  <img width=200 src="/images/cachorrinho.jpg" alt="Cachorro fofo"><br>
-
-  <br>
-  <form id="add-user-form">
-  <div class="form-group">
-      <input type="text" class="form-control" id="email" name="email" required placeholder="Email">
+<div class="container pt-5">
+  <div class="row">
+    <div class="col-md-6 left-side">
+      <h1 id="login-title">Abandono Zero</h1>
+      <h2 id="login-sub">Cadastre-se aqui</h2>
+      <form>
+        <div class="mb-3">
+          <label for="email" class="form-label">E-mail</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            name="email"
+            placeholder="Digite seu email"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Senha</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            name="password"
+            placeholder="Digite sua senha"
+          />
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Confirmar senha</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            name="password"
+            placeholder="Digite novamente sua senha"
+          />
+        </div>
+        <button type="submit" class="btn-btn-secondary">Cadastrar</button>
+      </form>
+    </div>
+    <div class="col-md-6 right-side">
+      <div class="right-side-content">
+        <a class="navbar-brand" href="#">
+          <img
+            src="\images\cachorrinho.png"
+            alt="Logo Abandono Zero"
+            class="d-inline-block align-top"
+            width="500"
+            height="500"
+          />
+        </a>
+      </div>
+    </div>
   </div>
-  <br>
-  <div class="form-group">
-      <input type="password" class="form-control" id="password" name="password" required placeholder="Senha">
-  </div>
-  <br>
-  <div class="form-group">
-      <input type="password" class="form-control" id="passwordConfirmation" name="passwordConfirmation" required placeholder="Confirmar senha">
-  </div>
-</div>
-<div align="center">
-<button class="btn">
-  Cadastre-se
-</button><br><br>
-<a href="">Já possui um cadastro?</a> <br><br>
 </div>
 
-<div class="social-account-container" align="center">
-<span class="title">Ou cadastre-se com</span>
-<div class="social-accounts">
-  <button class="social-button google">
-    <svg class="svg" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 488 512">
-      <path d="M488 261.8C488 403.3 391.1 504 248 504 110.8 504 0 393.2 0 256S110.8 8 248 8c66.8 0 123 24.5 166.3 64.9l-67.5 64.9C258.5 52.6 94.3 116.6 94.3 256c0 86.5 69.1 156.6 153.7 156.6 98.2 0 135-70.4 140.8-106.9H248v-85.3h236.1c2.3 12.7 3.9 24.9 3.9 41.4z"></path>
-    </svg></button>
-  <button class="social-button apple">
-    <svg class="svg" xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 384 512">
-      <path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path>
-    </svg>
-  </button>
-</div>
-</div>
-
-</div>
-
-<!-- CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<!-- JS com Popper -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
 
 <script>
+  document
+    .getElementById("add-user-form")
+    .addEventListener("submit", function (event) {
+      event.preventDefault(); // Evita que o formulário seja enviado
+
 
   // Adiciona um evento de envio ao formulário
-  document.getElementById('add-user-form').addEventListener('submit', function (event) {
-    event.preventDefault(); // Evita que o formulário seja enviado
+  const formSignup = document.getElementById('add-user-form');
+  formSignup.addEventListener('submit', async (event) => {
+    event.preventDefault();
 
-    // Obtém os valores do formulário
-    const emailAddress = document.getElementById('email').value;
-    const password = document.getElementById('password').value;
-    const passwordConfirmation = document.getElementById('passwordConfirmation').value;
+      // Valida se o email tem um formato válido
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(emailAddress)) {
+        alert("Formato de email inválido.");
+        return;
+      }
 
-// Valida se o email tem um formato válido
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(emailAddress)) {
-      alert('Formato de email inválido.');
-      return;
-    }
+      if (password !== passwordConfirmation) {
+        alert("Senhas diferentes");
+        return;
+      }
 
-    if (password !== passwordConfirmation) {
-      alert('Senhas diferentes');
+      const emailequal = document.getElementById("email").value;
+      if (emailequal !== emailAddress) {
+        alert("Emails diferentes");
+        return;
+      }
+
+    if (password.length < 6){
+      alert('A senha deve conter no mínimo 6 caracteres');
       return;
     }
 
     // Envia uma solicitação POST para adicionar um novo usuário
-    fetch('/createuser', {
+    fetch('/authCadastro', {
       method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
+      headers: {'Content-Type': 'application/json',},
       body: JSON.stringify({
         emailAddress: emailAddress,
         password: password
@@ -85,11 +263,17 @@
     })
       .then(response => response.json())
       .then(data => {
-        alert('Usuário criado com sucesso!');
-        // Redireciona para a página de listagem de armas
-        window.location.href = '/';
+        if(data.user){
+          // Redireciona para a página
+          window.location.href = '/formspastone';
+        }
       })
-      .catch(error => console.error('Error adding user:', error));
-  });
-
+        .then((response) => response.json())
+        .then((data) => {
+          alert("Usuário criado com sucesso!");
+          // Redireciona para a página de listagem de armas
+          window.location.href = "/";
+        })
+        .catch((error) => console.error("Error adding user:", error));
+    });
 </script>

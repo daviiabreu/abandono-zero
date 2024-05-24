@@ -530,17 +530,23 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+
 <div align="center">
 <sub>Figura 17 - Wireframe da tela de formulário de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Sete.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa página abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
+
 <div align="center">
 <sub>Figura 18 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0008.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
 <sub>Figura 19 - Wireframe da tela do questionário</sub>
@@ -568,6 +574,8 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
+
 <div align="center">
 <sub>Figura 22 - Wireframe da tela visível ao administrador</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0010.jpg" width="100%" height="auto">
@@ -592,11 +600,16 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+
 <div align="center">
 <sub>Figura 25 - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Tres.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa parte do site é bem “clean”, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “Typeform”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
 <sub>Figura 26 - Wireframe </sub>
@@ -604,17 +617,25 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
+
+
 <div align="center">
 <sub>Figura 27 - Wireframe do formulário de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Cinco.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+&nbsp;&nbsp;&nbsp;&nbsp;Para desktop, ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+
 <div align="center">
 <sub>Figura 28 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0008.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Este é o rodapé do nosso site, onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+
 
 <div align="center">
 <sub>Figura 29 - Wireframe da tela do questionário</sub>
@@ -916,166 +937,164 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 &nbsp;&nbsp;&nbsp;&nbsp;A linguagem SQL (Structured Query Language) é usada para interagir com bancos de dados relacionais. Esses comandos podem incluir consultas para recuperar informações de um banco de dados, instruções para inserir, atualizar ou excluir dados de uma tabela, além de comandos para definir a estrutura do banco de dados, como criar tabelas, índices e restrições. Segue o código () usado para criação das tabelas do projeto:
 
 ```sql
--- Tabela: users
 CREATE TABLE users (
-    id SERIAL PRIMARY KEY,
-    email VARCHAR(255),
-    password VARCHAR(255),
-    researcher BOOLEAN DEFAULT FALSE
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    email VARCHAR(255) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    researcher BOOLEAN NOT NULL DEFAULT 0
 );
 
--- Tabela: user_forms
-CREATE TABLE user_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    age INTEGER,
-    gender VARCHAR,
-    education VARCHAR,
-    home_type VARCHAR,
-    family VARCHAR,
-    family_income VARCHAR,
-    home_members INTEGER,
+CREATE TABLE contact_user_forms (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
     full_name VARCHAR(255),
-    social_name INTEGER,
-    phone_number VARCHAR(40),
+    social_name VARCHAR(150),
+    phone INTEGER,
+    FOREIGN KEY (id_users) REFERENCES users(id)
+);
+
+CREATE TABLE user_forms (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    age INTEGER(5),
+    gender VARCHAR(10),
+    education VARCHAR(100),
+    home_type VARCHAR(100) COMMENT 'Casa, apartamento ou rural',
+    family VARCHAR(100),
+    family_income VARCHAR(100),
+    home_members INTEGER,
     country VARCHAR(30),
     state VARCHAR(255),
     city VARCHAR(255),
     neighborhood VARCHAR(255),
-    choice VARCHAR(50)
+    FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
--- Tabela: why_dog
-CREATE TABLE why_dog (
-    id SERIAL PRIMARY KEY,
-    child_company BOOLEAN DEFAULT FALSE,
-    adult_company BOOLEAN DEFAULT FALSE,
-    appearance BOOLEAN DEFAULT FALSE,
-    dog_company BOOLEAN DEFAULT FALSE,
-    teach_responsibility BOOLEAN DEFAULT FALSE,
-    friends BOOLEAN DEFAULT FALSE,
-    protection BOOLEAN DEFAULT FALSE,
-    help_old_owner BOOLEAN DEFAULT FALSE,
-    save_life BOOLEAN DEFAULT FALSE,
-    cuteness BOOLEAN DEFAULT FALSE,
-    he_chose_me BOOLEAN DEFAULT FALSE,
-    gift BOOLEAN DEFAULT FALSE,
-    other TEXT
-);
-
--- Tabela: other_pets
 CREATE TABLE other_pets (
-    id SERIAL PRIMARY KEY,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
     cats INTEGER,
     dogs INTEGER,
     other INTEGER
 );
 
--- Tabela: has_dog_forms
+CREATE TABLE why_dog (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    appearance BOOLEAN DEFAULT NULL,
+    dog_company BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    help_old_owner BOOLEAN DEFAULT NULL,
+    save_life BOOLEAN DEFAULT NULL,
+    cuteness BOOLEAN DEFAULT NULL,
+    he_chose_me BOOLEAN DEFAULT NULL,
+    gift BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
+);
+
 CREATE TABLE has_dog_forms (
-    id SERIAL PRIMARY KEY,
-    id_user INTEGER REFERENCES users(id),
-    name VARCHAR(20),
-    gender VARCHAR(10),
-    owner VARCHAR(20),
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_user INTEGER,
+    name VARCHAR(50),
+    gender VARCHAR(50),
+    owner VARCHAR(50),
     neutered BOOLEAN,
-    how_long INTEGER,
-    is_first BOOLEAN,
-    id_other_pets INTEGER REFERENCES other_pets(id),
+    how_long INTEGER COMMENT 'How long you have the dog',
+    is_first BOOLEAN COMMENT 'Is it your first dog',
+    id_other_pets INTEGER,
     dog_age INTEGER,
-    breed VARCHAR(255),
-    where_got VARCHAR(20),
+    breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
+    where_got VARCHAR(150),
     payed BOOLEAN,
-    age_got INTEGER,
-    dog_personality TEXT,
-    id_why_dog INTEGER REFERENCES why_dog(id),
+    age_got INTEGER COMMENT 'What age was it when you got it? Months',
+    dog_personality VARCHAR(255),
+    id_why_dog INTEGER,
     good_characteristics VARCHAR(255),
     involved_people VARCHAR(255),
     have_dog_cant_keep BOOLEAN,
     cant_keep_description VARCHAR(255),
     veterinary_last_years INTEGER,
-    about TEXT
+    about VARCHAR(255) COMMENT 'If someone would adopt your dog, how would you describe it',
+    FOREIGN KEY (id_user) REFERENCES users(id),
+    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
+    FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
--- Tabela: had_dog_forms
 CREATE TABLE had_dog_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    name VARCHAR(20),
-    yours VARCHAR(30),
-    how_long_with INTEGER,
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    name VARCHAR(50),
+    owner VARCHAR(50),
+    how_long_with INTEGER COMMENT 'years',
     is_first BOOLEAN,
-    other_pets INTEGER,
-    id_other_pets INTEGER REFERENCES other_pets(id),
+    id_other_pets INTEGER,
     age_got INTEGER,
     neutered BOOLEAN,
     months_neutered INTEGER,
-    breed VARCHAR(255),
-    where_got VARCHAR(30),
-    price VARCHAR(60),
-    id_why_dog INTEGER REFERENCES why_dog(id),
-    characteristics_keep TEXT,
+    breed VARCHAR(50),
+    where_got VARCHAR(150),
+    price DECIMAL,
+    id_why_dog INTEGER,
+    characteristics_keep VARCHAR(255),
     who_chose_name VARCHAR(50),
-    what_liked_most TEXT,
-    didnt_like TEXT,
+    what_liked_most VARCHAR(255) COMMENT 'first weeks',
+    didnt_like VARCHAR(255),
     vet INTEGER,
-    vet_reasons TEXT,
+    vet_reasons VARCHAR(255),
     stop_living_with DATE,
-    age_at_time INTEGER,
-    why_stopped TEXT,
+    age_at_time INTEGER COMMENT 'years',
+    why_stopped VARCHAR(255),
     another_dog BOOLEAN,
-    why TEXT
+    why VARCHAR(255),
+    FOREIGN KEY (id_users) REFERENCES users(id),
+    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
+    FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
--- Tabela: why_have_dog
-CREATE TABLE why_have_dog (
-    id SERIAL PRIMARY KEY,
-    child_company BOOLEAN DEFAULT FALSE,
-    adult_company BOOLEAN DEFAULT FALSE,
-    parents_had BOOLEAN DEFAULT FALSE,
-    teach_responsibility BOOLEAN DEFAULT FALSE,
-    friends_have BOOLEAN DEFAULT FALSE,
-    protection BOOLEAN DEFAULT FALSE,
-    tv BOOLEAN DEFAULT FALSE,
-    other TEXT
-);
-
--- Tabela: never_had_forms
 CREATE TABLE never_had_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
     dog_size VARCHAR(10),
     fur VARCHAR(10),
     color_preference VARCHAR(20),
     gender VARCHAR(10),
     age INTEGER,
-    breed VARCHAR,
-    id_why_have_dog INTEGER REFERENCES why_have_dog(id),
+    breed VARCHAR(100),
+    id_why_have_dog INTEGER,
     name VARCHAR(50),
     why_name VARCHAR(50),
-    buy BOOLEAN DEFAULT FALSE,
-    adopt BOOLEAN DEFAULT FALSE,
+    buy BOOLEAN DEFAULT 0,
+    adopt BOOLEAN DEFAULT 0,
     when_include DATE,
-    expected_personality TEXT,
+    expected_personality VARCHAR(255),
     dog_expenses BOOLEAN,
-    dog_expenses_value DECIMAL
+    dog_expenses_value DECIMAL,
+    FOREIGN KEY (id_users) REFERENCES users(id),
+    FOREIGN KEY (id_why_have_dog) REFERENCES why_have_dog(id)
 );
 
--- Tabela: dont_want_forms
+CREATE TABLE why_have_dog (
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    child_company BOOLEAN DEFAULT NULL,
+    adult_company BOOLEAN DEFAULT NULL,
+    parents_had BOOLEAN DEFAULT NULL,
+    teach_responsibility BOOLEAN DEFAULT NULL,
+    friends_have BOOLEAN DEFAULT NULL,
+    protection BOOLEAN DEFAULT NULL,
+    tv BOOLEAN DEFAULT NULL,
+    other VARCHAR(255)
+);
+
 CREATE TABLE dont_want_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    why TEXT
+    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id_users INTEGER,
+    why VARCHAR(255),
+    FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
--- Tabela: contact_user_forms
-CREATE TABLE contact_user_forms (
-    id SERIAL PRIMARY KEY,
-    id_users INTEGER REFERENCES users(id),
-    full_name VARCHAR(255),
-    social_name VARCHAR(30),
-    phone VARCHAR(30)
-);
+
 ```
 
 ### 3.5.2. Consultas SQL e lógica proposicional (sprint 3)

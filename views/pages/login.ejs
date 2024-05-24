@@ -10,7 +10,7 @@
   }
   .cabecalho {
     background-color: #6f73d2;
-    height: autogit;
+    height: auto;
   }
   .cabecalho .navbar-nav .nav-link {
     color: #fff;
@@ -22,7 +22,7 @@
     color: #fff;
   }
   #cadastro {
-    background-color: #fff;
+    background-color: #cee2ff;
     color: #000;
     border: 2px solid blue;
     box-shadow: 3px 5px 5px rgba(10, 32, 54, 0.25);
@@ -33,6 +33,11 @@
     margin-left: 48px;
     margin-right: 16px;
     text-decoration: none;
+  }
+  #nav-title {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: #fff;
   }
   .mb-3 {
     display: flex;
@@ -58,14 +63,20 @@
     box-shadow: 3px 5px 4px rgba(10, 32, 54, 0.25);
     border-radius: 16px;
   }
-  h1 {
+  .img {
+    display: flex;
+    justify-content: center;
+  }
+  #login-title {
     font-size: 3.5rem;
     font-weight: 800;
     color: #6f73d2;
   }
-  .img {
-    display: flex;
-    justify-content: center;
+  #login-sub {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #4246a2;
+    padding-bottom: 16px;
   }
   .left-side {
     display: flex;
@@ -79,7 +90,6 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 20px;
     border-radius: 16%;
     margin-bottom: 10px;
   }
@@ -105,18 +115,29 @@
     margin-top: 10px;
     margin-left: 205px;
   }
+  .nav-item {
+    display: flex;
+    align-items: center;
+  }
+  .nav-icon-home,
+  .nav-icon-card-text,
+  .nav-icon-telephone {
+    filter: invert(100%);
+    margin-left: 32px; /* Espaçamento entre o ícone e o texto */
+  }
 </style>
 <header class="cabecalho">
   <nav class="navbar navbar-expand-lg navbar-light">
     <a class="navbar-brand" href="#">
       <img
-        src="\images\cachorrinho.png"
+        src="\images\logoInspa.png"
         alt="Logo Abandono Zero"
         class="d-inline-block align-top"
         width="110"
         height="110"
       />
     </a>
+    <h1 id="nav-title">Abandono Zero</h1>
     <button
       class="navbar-toggler"
       type="button"
@@ -131,16 +152,19 @@
     <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link" href="#">Home</a>
+          <img
+            src="\images\telephone.svg"
+            alt="contact"
+            class="nav-icon-telephone"
+            width="24px"
+            height="24px"
+          />
+          <a class="nav-link" href="http://localhost:1337/#footer">Contato</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Sobre</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Contato</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" id="cadastro" href="#">Cadastre-se</a>
+          <a class="nav-link" id="cadastro" href="http://localhost:1337/signup"
+            >Cadastre-se</a
+          >
         </li>
       </ul>
     </div>
@@ -150,8 +174,9 @@
 <div class="container pt-5">
   <div class="row">
     <div class="col-md-6 left-side">
-      <h1>Abandono Zero</h1>
-      <form>
+      <h1 id="login-title">Abandono Zero</h1>
+      <h2 id="login-sub">Entre em sua conta</h2>
+      <form id="form-login">
         <div class="mb-3">
           <label for="email" class="form-label">E-mail</label>
           <input
@@ -172,8 +197,10 @@
             placeholder="Digite sua senha"
           />
         </div>
-        <button type="submit" class="btn-btn-secondary">Enviar</button>
-        <button type="link" href='#' class="btn-forget">Esqueceu sua senha?</button>
+        <button type="submit" class="btn-btn-secondary">Entrar</button>
+        <button type="link" href="#" class="btn-forget">
+          Esqueceu sua senha?
+        </button>
       </form>
     </div>
     <div class="col-md-6 right-side">
@@ -194,3 +221,37 @@
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+
+<script>
+  const formLogin = document.getElementById('form-login');
+  formLogin.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const emailAddress = document.getElementById('email').value;
+    const password = document.getElementById('password').value;
+
+    fetch('/authLogin', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        emailAddress: emailAddress,
+        password: password
+      })
+    }).then(response => response.json())
+      .then(data => {
+        console.log(data);
+        
+        if (data.user){
+          // Store user information in localStorage
+          localStorage.setItem('user', JSON.stringify(data.user));
+          // Redireciona para a página
+          window.location.href = '/formsresenha';
+
+        } else {
+          alert('Email ou senha incorretos!')
+        }
+      })
+      .catch(error => console.error('Error adding user:', error));
+  })
+</script>

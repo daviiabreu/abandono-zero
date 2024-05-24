@@ -1,13 +1,17 @@
+/**
+ * UserForm.js
+ *
+ * @description :: A model definition represents a database table/collection.
+ * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
+ */
+
 module.exports = {
   tableName: 'userForms',
   attributes: {
-    idUsers: {
-      model: 'User',
-    },
     age: {
       type: 'number',
     },
-    sex: {
+    gender: {
       type: 'string',
       maxLength: 10
     },
@@ -17,7 +21,7 @@ module.exports = {
     },
     homeType: {
       type: 'string',
-      maxLength: 100,
+      maxLength: 20,
     },
     family: {
       type: 'string',
@@ -29,11 +33,11 @@ module.exports = {
     },
     homeMembers: {
       type: 'string',
-      maxLength: 30,
+      maxLength: 100,
     },
     country: {
       type: 'string',
-      maxLength: 30,
+      maxLength: 50,
     },
     state: {
       type: 'string',
@@ -47,5 +51,9 @@ module.exports = {
       type: 'string',
       maxLength: 255,
     },
+    dogRelate: {
+      type: 'string',
+      maxLength: 50,
+    }
   },
 };
