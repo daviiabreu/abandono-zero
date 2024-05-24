@@ -14,7 +14,7 @@ module.exports.routes = {
   '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
   '/signup': { view: 'pages/sign_up' },
-  '/nullforms' : { view: 'pages/null-forms' },
+  '/nullform' : { view: 'pages/null_form' },
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
   
