@@ -1099,13 +1099,184 @@ CREATE TABLE dont_want_forms (
 
 ### 3.5.2. Consultas SQL e lógica proposicional (sprint 3)
 
-*posicione aqui uma lista de consultas SQL realizadas pelo back-end da aplicação web com sua respectiva lógica proposicional, descrita conforme template oferecido pelos professores de Matemática*
+&nbsp;&nbsp;&nbsp;&nbsp;A lógica proposicional é uma área da lógica que lida com proposições, que são sentenças declarativas que podem ser verdadeiras ou falsas. Ela utiliza operadores lógicos (como AND, OR, NOT) para combinar ou modificar proposições, formando novas proposições mais complexas. Esses operadores permitem construir expressões lógicas que podem ser avaliadas quanto à sua veracidade [[19]](#7-referências-sprints-1-a-5).
 
-## 3.6. WebAPI e endpoints (sprint 3)
+&nbsp;&nbsp;&nbsp;&nbsp;Consultas SQL compostas se relacionam com a lógica proposicional na maneira como elas utilizam operadores lógicos para filtrar e manipular dados. Em SQL, operadores como AND, OR e NOT são usados para combinar condições em cláusulas WHERE, HAVING e JOIN, permitindo a construção de consultas que retornam conjuntos de dados específicos com base em múltiplos critérios.
 
-*Utilize um link para outra página de documentação contendo a descrição completa de cada endpoint. Ou descreva aqui cada endpoint criado para seu sistema.* 
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, propusemos algumas consultas em SQL a serem feitas em nossa aplicação:
 
-*Cada endpoint deve conter endereço, método (GET, POST, PUT, PATCH, DELETE), header, body e formatos de response*
+#1 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM WhyDog <br> WHERE (child_company = true) <br> AND teach_responsibility = true) <br> OR save_life = true; 
+**Proposições lógicas** | $A$: O motivo é pela companhia para crianças  (child_company = true)  <br> $B$: O motivo é para ensinar responsabilidade  (teach_responsibility = true) <br> $C$: O motivo é para salvar sua vida (save_life = true)
+**Expressão lógica proposicional** | $(A \land B) \lor C$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+
+#2 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM suppliers <br>WHERE (state = 'California') <br>AND supplier_id <> 900) <br>OR (supplier_id = 100); 
+**Proposições lógicas** | $A$: O estado é 'California' (state = 'California') <br> $B$: O ID do fornecedor não é 900 (supplier_id ≠ 900) <br> $C$: O ID do fornecedor é 100 (supplier_id = 100)
+**Expressão lógica proposicional** | $(A \land B) \lor C$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>T</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+
+#3 | ---
+--- | ---
+**Expressão SQL** | SELECT * FROM user_forms u <br> JOIN has_dog_forms h <br> ON u.id = h.id_user <br> JOIN why_dog wd <br> ON u.id = wd.id <br> LEFT JOIN other_pets op ON u.id = op.id <br> WHERE u.age > 30 <br> AND wd.child_company = TRUE <br> AND op.cats IS NULL;
+**Proposições lógicas** | $A$: A idade do usuário é maior que 30 (u.age > 30) <br> $B$: O respondente tem/teve cachorro(s) (JOIN why_dog wd) <br> $C$: O respondente teve cachorro(s) por conta de companhia para uma criança (wd.child_company = TRUE) <br> $D$: O usuário não têm gatos (op.cats IS NULL)
+**Expressão lógica proposicional** | $A \Rightarrow (B \land C \land \neg D)$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$ <th> $\neg D$</th> <th>$B \land C \land \neg D$</th> <th>$A \Rightarrow (B \land C \land \neg D)$</th> </tr> </thead> <tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> </tbody> </table>
+
+
+## 3.6. WebAPI e endpoints
+
+Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
+  
+### Endpoints
+
+#### POST /authLogin
+* Este endpoint faz a verificação das credenciais passadas através do corpo da requisição no Firebase.
+#### POST /authCadastro
+* Este endpoint cria um usuário com os dados fornecidos no corpo da requisição no Firebase.
+
+#### POST /userForms
+* Este endpoint cria um user_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /userForms/:id
+* Este endpoint retorna os dados de uma coluna específica da tabela user_forms, através do ID fornecido na URL.
+#### GET /userForms
+* Este endpoint retorna todas as colunas da tabela user_forms.
+#### DELETE /userForms/:id
+* Este endpoint deleta um usuário específico com o ID passado na URL.
+#### PUT /userForms/:id
+* Este endpoint atualiza os dados de um usuário específico com o ID passado na URL.
+
+#### POST /users
+* Este endpoint cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
+#### GET /users
+* Este endpoint retorna todos os usuários do banco de dados.
+#### GET /users/:id
+* Este endpoint retorna os dados de um usuário específico com o ID passado na URL.
+#### PUT /users/password/:id/:password
+* Este endpoint atualiza a senha de um usuário específico com o ID passado na URL.
+
+#### POST /contact/:id_users
+* Este endpoint cria um contato no banco de dados relacionado ao usuário através do ID passado na URL.
+#### GET /contact
+* Este endpoint retorna todos os contatos do banco de dados.
+#### GET contact/id/:id
+* Este endpoint retorna os dados de um contato específico com o ID passado na URL.
+#### PUT contact/:id_users
+* Este endpoint atualiza os dados de um contato específico com o ID passado na URL.
+
+#### POST /has_dog_form
+* Este endpoint cria um has_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /has_dog_form/getAll
+* Este endpoint retorna todos os has_dog_form do banco de dados.
+#### GET /has_dog_form/getById/:id
+* Este endpoint retorna os dados de um has_dog_form específico com o ID passado na URL.
+#### PUT /has_dog_form/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /had_dog_form/create
+* Este endpoint cria um had_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /had_dog_form/getAll
+* Este endpoint retorna todos os had_dog_form do banco de dados.
+#### GET /had_dog_form/getById/:id
+* Este endpoint retorna os dados de um had_dog_form específico com o ID passado na URL.
+#### PUT /had_dog_form/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /dontWantForm/create
+* Este endpoint cria um dontWantForm no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /dontWantForm/getAll
+* Este endpoint retorna todos os dontWantForm do banco de dados.
+#### PUT /dontWantForm/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /whyHaveDog/create
+* Este endpoint cria um whyHaveDog no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /whyHaveDog/getAll
+* Este endpoint retorna todos os whyHaveDog do banco de dados.
+
+#### POST /whyDog
+* Este endpoint cria um whyDog no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /whyDog
+* Este endpoint retorna todos os whyDog do banco de dados.
+#### GET /whyDog/:id
+* Este endpoint retorna os dados de um whyDog específico com o ID passado na URL.
+#### PUT /whyDog/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /whyDog/:id
+* Este endpoint deleta um whyDog específico com o ID passado na URL.
+
+#### POST /otherPet
+* Este endpoint cria um otherPet no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /otherPet
+* Este endpoint retorna todos os otherPet do banco de dados.
+#### GET /otherPet/:id
+* Este endpoint retorna os dados de um otherPet específico com o ID passado na URL.
+#### PUT /otherPet/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /otherPet/:id
+* Este endpoint deleta um otherPet específico com o ID passado na URL.
+
+#### POST /neverHadForm
+* Este endpoint cria um neverHadForm no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /neverHadForm
+* Este endpoint retorna todos os neverHadForm do banco de dados.
+#### GET /neverHadForm/:id
+* Este endpoint retorna os dados de um neverHadForm específico com o ID passado na URL.
+#### PUT /neverHadForm/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /neverHadForm/:id
+* Este endpoint deleta um neverHadForm específico com o ID passado na URL.
+  
+### Exemplos de Uso
+  
+<p>Aqui estão alguns exemplos de como você pode utilizar os endpoints da API:</p>
+  
+```json
+POST /authLogin
+  - Verifica as credenciais com os seguintes dados no corpo da requisição:
+  {
+  "email": "usuario@example.com",
+  "password": "senha123"
+  }
+
+  e retorna um token de autenticação:
+  { "token": "token_de_autenticacao" }
+
+``` 
+
+  
+```JSON
+GET /userForms/821437
+- Retorna os dados de um usuário específico com o ID 821437.
+```
+
+```json
+POST /users
+- Cria um usuário com os seguintes dados no corpo da requisição:
+{
+    "email": "usuario@example.com",
+    "password": "senha123"
+}
+```
+  
+```JSON
+PUT /dontWantForm/update/821437
+- Atualiza as informações do formulário 'dontWantForm' de um usuário específico com o ID 821437, com os seguintes dados no corpo da requisição:
+{ 
+    "id_users": 821437,
+    "why": "Não tenho condições financeiras e nem tempo para cuidar de um cão."
+}
+```
+
+```JSON
+DELETE /otherPet/821437
+- Deleta o formulário 'otherPet' de um usuário específico com o ID 821437.
+```
+  
+<br>
 
 # <a name="c4"></a>4. Desenvolvimento da Aplicação Web
 
@@ -1175,13 +1346,15 @@ CREATE TABLE dont_want_forms (
 
 [14] SOLUÇÕES, A.; COMUNICACAO. Alexandre Rossi, Dr Pet, convida para participar do 2° Prêmio Cidade Amiga dos Animais. Disponível em: <https://crmvms.org.br/cfmv/alexandre-rossi-dr-pet-convida-para-participar-do-2-premio-cidade-amiga-dos-animais/>. Acesso em: 9 mai. 2024.
 
-[15]FESSEL, M. A. S. Instituto de Saúde e Psicologia Animal. Disponível em: <https://www.revistaclinicaveterinaria.com.br/noticias/entidades/instituto-de-saude-e-psicologia-animal-inspa/instituto-de-saude-e-psicologia-animal/>. Acesso em: 09 mai. 2024.
+[15] FESSEL, M. A. S. Instituto de Saúde e Psicologia Animal. Disponível em: <https://www.revistaclinicaveterinaria.com.br/noticias/entidades/instituto-de-saude-e-psicologia-animal-inspa/instituto-de-saude-e-psicologia-animal/>. Acesso em: 09 mai. 2024.
 
 [16] Inspa – Psicologia Animal. Disponível em: <https://inspa.com.br/>. Acesso em: 9 mai. 2024.
 
 [17] ORACLE. O que é um banco de dados relacional? Disponível em: <https://www.oracle.com/br/database/what-is-a-relational-database/>. Acesso em: 10 mai. 2024.
 
-[18] Style Guide: Como Desenvolver o Guia de Estilo da Sua Interface? - Aela School. Disponível em: <https://aelaschool.com/pt/designvisual/style-guide-como-desenvolver-o-guia-de-estilo-da-sua-interface/>.
+[18] Style Guide: Como Desenvolver o Guia de Estilo da Sua Interface? - Aela School. Disponível em: <https://aelaschool.com/pt/designvisual/style-guide-como-desenvolver-o-guia-de-estilo-da-sua-interface/>. Acesso em: 10 mai. 2024.
+
+[19] KLEMENT, Kevin - Internet Encyclopedia of Philosophy and its Authors: Propositional Logic. Disponível em: <https://iep.utm.edu/propositional-logic-sentential-logic/>. Acesso em: 24 mai. 2024.
 
 # <a name="c8"></a>Anexos
 

@@ -1,34 +1,43 @@
 /**
- * DontWantFormsController.js
+ * DontWantFormsController
  *
  * @description :: Server-side actions for handling incoming requests.
  * @help        :: See https://sailsjs.com/docs/concepts/actions
  */
 
 module.exports = {
-  
-    create: async (req, res) => {
-        try {
-          const dontWantForm = await DontWantForm.create(req.body).fetch();
-          return res.json(dontWantForm);
-        } catch (err) {
-          return res.serverError(err);
-        }
-    },
-  
-    getAll: async function(req, res){
-        await DontWantForm.find().exec(function(err, dontWantForm){
-          if (err) return res.serverError(err);
-          return res.json(dontWantForm);
-        })
-    },
+  create: async (req, res) => {
+    try {
+      if (req.body.reason) {
+        req.body.reason = await sails.helpers.toLowerCase(req.body.reason);
+      }
 
-    update: async function (req, res) {
-        DontWantForm.update({ id: re.params.id}, req.body).exec(function (err){
-            if(err) return res.serverError(err);
-            return res.json({message: "DontWantForm updated successufully"})
-        })
-    },
+      const dontWantForm = await DontWantForm.create(req.body).fetch();
+      return res.json(dontWantForm);
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
 
+  getAll: async function(req, res) {
+    try {
+      const dontWantForms = await DontWantForm.find();
+      return res.view('dontwantforms/list', { dontWantForms });
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
+
+  update: async function (req, res) {
+    try {
+      if (req.body.reason) {
+        req.body.reason = await sails.helpers.toLowerCase(req.body.reason);
+      }
+
+      await DontWantForm.update({ id: req.params.id }, req.body);
+      return res.json({ message: "DontWantForm updated successfully" });
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
 };
-

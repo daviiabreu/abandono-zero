@@ -11,18 +11,16 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
   '/login': { view: 'pages/login' },
-  '/formspastone': {view: 'pages/past_form/past_form_part_one'},
-  '/formspasttwo': {view: 'pages/past_form/past_form_part_two'},
-  '/formspastthree': {view: 'pages/past_form/past_form_part_three'},
-  '/formspastfour': {view: 'pages/past_form/past_form_part_four'},
-  '/formspastfive': {view: 'pages/past_form/past_form_part_five'},
-  '/formspastsix': {view: 'pages/past_form/past_form_part_six'},
-  '/formspastseven': {view: 'pages/past_form/past_form_part_seven'},
+  '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
-  '/signup': { view: 'pages/sign_up.ejs' },
-  '/nullforms' : { view: 'pages/null_forms' },
+  '/signup': { view: 'pages/sign_up' },
+  '/nullform' : { view: 'pages/null_form' },
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
+  
+  //login
+  'POST /authLogin': 'AuthController.emailLogin',
+  'POST /authCadastro': 'AuthController.emailCadastro',
 
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
@@ -30,7 +28,6 @@ module.exports.routes = {
   'GET /userForms/:id': 'UserFormsController.getById',
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
-  '/signup': { view: 'pages/sign_up' },
 
   //UsersController
   "POST /users": "UsersController.create",
@@ -54,7 +51,7 @@ module.exports.routes = {
   //HadDogFormsConstroller
   'POST /had_dog_form/create': 'HadDogFormsController.create',
   'GET /had_dog_form/getAll': 'HadDogFormsController.getAll',
-  'GET /had_dog_form/getByIf/:id': 'HadDogFormsController.getById',
+  'GET /had_dog_form/getById/:id': 'HadDogFormsController.getById',
   'PUT /had_dog_form/update/:id': 'HadDogFormsController.update',
 
   //DontWantFormsController
@@ -81,11 +78,12 @@ module.exports.routes = {
   'DELETE /otherPet/:id': 'OtherPetsController.delete',
 
   //NeverHadFormController
-  'POST /neverHadForm': 'neverHadFormController.create',
-  'GET /neverHadForm': 'neverHadFormController.list',
-  'GET /neverHadForm': 'neverHadFormController.getById',
-  'PUT /neverHadForm/:id': 'neverHadFormController.update',
-  'DELETE /neverHadForm/:id': 'neverHadFormController.delete',
+
+  'POST /neverHadForm': 'NeverHadFormsController.create',
+  'GET /neverHadForm': 'NeverHadFormsController.list',
+  'GET /neverHadForm': 'NeverHadFormsController.getById',
+  'PUT /neverHadForm/:id': 'NeverHadFormsController.update',
+  'DELETE /neverHadForm/:id': 'NeverHadFormsController.delete',
 
   /***************************************************************************
   *                                                                          *
