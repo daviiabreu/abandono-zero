@@ -1,102 +1,168 @@
-<form>
-    <fieldset>
-      <legend>Quais são as características físicas do cão que você imagina conviver?</legend>
-      <label for="porte">Porte:</label><br>
-      <input type="checkbox" id="pequeno" name="porte" value="pequeno">
-      <label for="pequeno">Pequeno</label><br>
-      <input type="checkbox" id="medio" name="porte" value="medio">
-      <label for="medio">Médio</label><br>
-      <input type="checkbox" id="grande" name="porte" value="grande">
-      <label for="grande">Grande</label><br>
-  <br>
-      <label for="pelagem">Pelagem:</label><br>
-      <input type="checkbox" id="curta" name="pelagem" value="curta">
-      <label for="curta">Curta</label><br>
-      <input type="checkbox" id="longa" name="pelagem" value="longa">
-      <label for="longa">Longa</label><br>
-  <br>
-      <label for="cor">Preferência por Cor:</label> <br>
-      <input type="text" id="cor" name="cor"><br>
-  
-      <label for="sexo">Sexo:</label><br>
-      <input type="checkbox" id="macho" name="sexo" value="macho">
-      <label for="macho">Macho</label><br>
-      <input type="checkbox" id="femea" name="sexo" value="femea">
-      <label for="femea">Fêmea</label><br> 
-        <br>
-      <label for="idade">Idade:</label> <br>
-      <input type="text" id="idade" name="idade"><br>
-  
-      <label for="raca">De Raça:</label><br>
-      <input type="radio" id="sim" name="raca" value="sim">
-      <label for="sim">Sim</label><br>
-      <input type="radio" id="semraca" name="raca" value="semraca">
-      <label for="semraca">Sem Raça Definida</label><br>
-      <input type="radio" id="naosei" name="raca" value="naosei">
-      <label for="naosei">Não sei</label><br>
-    </fieldset>
-  
-    <fieldset>
-      <br> <legend>Motivações</legend>
-      
-      <label for="motivo">Por que você gostaria de conviver com um cão?</label><br>
-  <input type="checkbox" id="companhia" name="motivo" value="companhia">
-  <label for="companhia">Companhia para crianças</label><br>
-  <input type="checkbox" id="acompanhamento" name="motivo" value="acompanhamento">
-  <label for="acompanhamento">Acompanhamento para adulto(s)</label><br>
-  <input type="checkbox" id="pais" name="motivo" value="pais">
-  <label for="pais">Seus pais tinham/tem</label><br>
-  <input type="checkbox" id="responsabilidade" name="motivo" value="responsabilidade">
-  <label for="responsabilidade">Ensinar responsabilidade às crianças</label><br>
-  <input type="checkbox" id="amigos" name="motivo" value="amigos">
-  <label for="amigos">Porque amigos já tem</label><br>
-  <input type="checkbox" id="protecao" name="motivo" value="protecao">
-  <label for="protecao">Para proteção da residência, de pessoas</label><br>
-  <input type="checkbox" id="midias" name="motivo" value="midias">
-  <label for="midias">Conheceu na TV, filmes, mídias sociais</label><br>
-  <input type="checkbox" id="outros" name="motivo" value="outros">
-  <label for="outros">Outros, descreva os motivos/circunstâncias</label><br> 
-  <br>
-      <textarea id="motivo" name="motivo" rows="4" cols="50"></textarea><br>
-      <br>
-  
-      <label for="nome">Você já pensou em um nome para ele/ela?</label><br>
-      <input type="radio" id="simnome" name="nome" value="sim">
-      <label for="simnome">Sim</label>
-      <input type="radio" id="naonome" name="nome" value="nao">
-      <label for="naonome">Não</label><br> 
-      <input type="text" id="nome" name="nomedoanimal"><br> 
-      <label for="motivonome">Qual o motivo para a escolha do nome?</label><br>
-      <textarea id="motivonome" name="motivonome" rows="4" cols="50"></textarea><br>
-      
-    </fieldset>
-  
-    <fieldset>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Resenha</title>
+    <link rel="stylesheet" href="formsResenha.css">
+</head>
+<body>
+    <div id="container">
+        <h1 id="Titulo">Formulario Resenha</h1>
+        <div id="question-container"></div>
+        <!--Botões que controlam o direcionamento do formulário-->
+        <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+        <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+    </div>
 
-      <label for="adocao">Pretende:</label><br>
-      <input type="radio" id="comprar" name="adocao" value="comprar">
-      <label for="comprar">Comprar</label><br>
-      <input type="radio" id="adotar" name="adocao" value="adotar">
-      <label for="adotar">Adotar</label><br>
-      <br>
-  
-      <label for="dataincl">Já sabe quando irá incluir ela/ele em sua casa?</label>
-      <input type="text" id="dataincl" name="dataincl"><br>
-  
-      <label for="personalidade">Gostaria que tivesse qual tipo de personalidade/comportamento?</label><br>
-      <textarea id="personalidade" name="personalidade" rows="4" cols="50"></textarea><br>
-  
-      <label for="despesas">Pesquisou sobre a média das despesas mensais com o pet?</label><br>
-      <input type="radio" id="simdespesas" name="despesas" value="sim">
-      <label for="simdespesas">Sim</label>
-      
-      <input type="radio" id="naodespesas" name="despesas" value="nao">
-      <label for="naodespesas">Não</label>
-     <br> <input type="text" id="valordespesas" name="valordespesas">
-      
-     
-    </fieldset>
-  
-    <input type="submit" value="Enviar">
-  </form>
-  
+    <script>
+        //Questões divididas em blocos de dicionário, assim, as perguntas aparecem apenas na parte que elas deveriam
+        const questions = [
+            [
+                { text: "Quais são as características físicas do cão que você imagina conviver?", type: "radio", options: ["Pequeno", "Médio", "Grande"] },
+                { text: "Pelagem:", type: "radio", options: ["Curta", "Longa"] },
+                { text: "Preferência por Cor:", type: "text", id: "cor" },
+                { text: "Sexo:", type: "radio", options: ["Macho", "Fêmea"] },
+                { text: "Idade:", type: "text", id: "idade" },
+                { text: "De Raça:", type: "radio", options: ["Sim", "Sem Raça Definida", "Não sei"] }
+            ],
+            [
+                { text: "Por que você gostaria de conviver com um cão?", type: "radio", options: ["Companhia para crianças", "Acompanhamento para adulto(s)", "Seus pais tinham/tem", "Ensinar responsabilidade às crianças", "Porque amigos já tem", "Para proteção da residência, de pessoas", "Conheceu na TV, filmes, mídias sociais", "Outros, descreva os motivos/circunstâncias"] },
+                { text: "Descreva outros motivos:", type: "text", id: "motivo" },
+                { text: "Você já pensou em um nome para ele/ela?", type: "radio", options: ["Sim", "Não"] },
+                { text: "Qual o nome?", type: "text", id: "nomedoanimal" },
+                { text: "Qual o motivo para a escolha do nome?", type: "text", id: "motivonome"}
+            ],
+            [
+                { text: "Pretende:", type: "radio", options: ["Comprar", "Adotar"] },
+                { text: "Já sabe quando irá incluir ela/ele em sua casa?", type: "text", id: "dataincl" },
+                { text: "Gostaria que tivesse qual tipo de personalidade/comportamento?", type: "text", id: "personalidade"},
+                { text: "Pesquisou sobre a média das despesas mensais com o pet?", type: "radio", options: ["Sim", "Não"] },
+                { text: "Qual o valor estimado?", type: "text", id: "valordespesas" }
+            ]
+        ];
+        //determina a página atual
+        let currentPage = 0;
+        //controla em qual página o usuário está
+        const answers = questions.map(page => page.map(() => ''));
+
+        //funcão responsável por colocar as perguntas certas na tela
+        function renderQuestions() {
+            const questionContainer = document.getElementById('question-container');
+            questionContainer.innerHTML = '';
+
+            //cria um parágrafo para cada nova pergunta
+            questions[currentPage].forEach((question, index) => {
+                const questionElement = document.createElement('p');
+                questionElement.className = 'pergunta';
+                questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+                questionContainer.appendChild(questionElement);
+
+                //Observa o tipo de resposta esperada e controla as alternativas com base nisso
+                if (question.type === "text") {
+                    const inputElement = document.createElement('input');
+                    inputElement.type = 'text';
+                    inputElement.value = answers[currentPage][index];
+                    //armazena as respostas que são digitadas no input
+                    inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                    questionContainer.appendChild(inputElement);
+                } else if (question.type === "radio") {
+                    const optionContainer = document.createElement('div');
+                    question.options.forEach(option => {
+                        const label = document.createElement('label');
+                        const inputElement = document.createElement('input');
+                        inputElement.type = 'radio';
+                        inputElement.name = `question${currentPage}${index}`;
+                        inputElement.value = option;
+                        //controla se alguma opção já foi selecionada
+                        if (answers[currentPage][index] === option) {
+                            inputElement.checked = true;
+                        }
+                        //armazena a resposta clicada do usuário. 
+                        inputElement.onclick = () => answers[currentPage][index] = option;
+                        label.appendChild(inputElement);
+                        label.appendChild(document.createTextNode(option));
+                        optionContainer.appendChild(label);
+                        optionContainer.appendChild(document.createElement('br'));
+                    });
+                    questionContainer.appendChild(optionContainer);
+                } else if (question.type === "number") {
+                    const selectElement = document.createElement('select');
+                    for (let i = question.min; i <= question.max; i++) {
+                        const optionElement = document.createElement('option');
+                        optionElement.value = i;
+                        optionElement.textContent = i;
+                        if (answers[currentPage][index] == i) {
+                            optionElement.selected = true;
+                        }
+                        selectElement.appendChild(optionElement);
+                    }
+                     //armazena a resposta do usuário
+                    selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
+                    questionContainer.appendChild(selectElement);
+                }
+            });
+
+            //determina se está na primeira ou ultima página para controlar os botões
+            document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+            document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+        }
+
+        function navigateQuestions(direction) {
+            if (direction === 'next') {
+                if (currentPage < questions.length - 1) {
+                    currentPage++;
+                    renderQuestions();
+                } else {
+                    submitAnswers();
+                }
+            } else if (direction === 'back' && currentPage > 0) {
+                currentPage--;
+                renderQuestions();
+            }
+        }
+
+        //Função que organiza e guarda os dados no banco de dados.
+        function submitAnswers() {
+
+          const formData = {
+            dog_size: answers[0][0],
+            fur: answers[0][1],
+            color_preference: answers[0][2],
+            gender: answers[0][3],
+            age: answers[0][4],
+            breed: answers[0][5],
+            other_reasons: answers[1][0],
+            name: answers[1][1],
+            what_name: answers[1][2],
+            why_name: answers[1][3],
+            buy_or_adopt: answers[2][0],
+            when_include: answers[2][1],
+            expected_personality: answers[2][2],
+            dog_expenses: answers[2][3],
+            dog_expenses_value: answers[2][4],
+            id_user: answers[2][5],
+            id_why_have_dog: answers[2][6],
+          };
+
+            fetch('/neverHadForm', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Success:', data);
+                
+            })
+            .catch((error) => {
+                console.error('Error:', error);
+            });
+        }
+
+        renderQuestions();
+    </script>
+</body>
+</html>

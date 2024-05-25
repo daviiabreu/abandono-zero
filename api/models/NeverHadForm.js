@@ -10,7 +10,7 @@ module.exports = {
   attributes: {
     id_user: {
       model: 'User',
-      required: true
+      //required: true
     },
     dog_size: {
       type: 'string',
@@ -37,7 +37,7 @@ module.exports = {
     },
     id_why_have_dog: {
       model: 'WhyHaveDog',
-      required: true
+      //required: true
     },
     name: {
       type: 'string',
@@ -45,12 +45,11 @@ module.exports = {
     },
     why_name: {
       type: 'string',
+      maxLength: 50,
     },
-    buy: {
-      type: 'boolean',
-    },
-    adopt: {
-      type: 'boolean',
+    buy_or_adopt: {
+      type: 'string',
+      maxLength: 50,
     },
     when_include: {
       type: 'number',
@@ -59,7 +58,8 @@ module.exports = {
       type: 'string'
     },
     dog_expenses: {
-      type: 'boolean',
+      type: 'string',
+      maxLength: 50,
     },
     dog_expenses_value: {
       type: 'number',
