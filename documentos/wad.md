@@ -1127,11 +1127,156 @@ CREATE TABLE dont_want_forms (
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$ <th> $\neg D$</th> <th>$B \land C \land \neg D$</th> <th>$A \Rightarrow (B \land C \land \neg D)$</th> </tr> </thead> <tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> </tbody> </table>
 
 
-## 3.6. WebAPI e endpoints (sprint 3)
+## 3.6. WebAPI e endpoints
 
-*Utilize um link para outra página de documentação contendo a descrição completa de cada endpoint. Ou descreva aqui cada endpoint criado para seu sistema.* 
+Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
+  
+### Endpoints
 
-*Cada endpoint deve conter endereço, método (GET, POST, PUT, PATCH, DELETE), header, body e formatos de response*
+#### POST /authLogin
+* Este endpoint faz a verificação das credenciais passadas através do corpo da requisição no Firebase.
+#### POST /authCadastro
+* Este endpoint cria um usuário com os dados fornecidos no corpo da requisição no Firebase.
+
+#### POST /userForms
+* Este endpoint cria um user_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /userForms/:id
+* Este endpoint retorna os dados de uma coluna específica da tabela user_forms, através do ID fornecido na URL.
+#### GET /userForms
+* Este endpoint retorna todas as colunas da tabela user_forms.
+#### DELETE /userForms/:id
+* Este endpoint deleta um usuário específico com o ID passado na URL.
+#### PUT /userForms/:id
+* Este endpoint atualiza os dados de um usuário específico com o ID passado na URL.
+
+#### POST /users
+* Este endpoint cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
+#### GET /users
+* Este endpoint retorna todos os usuários do banco de dados.
+#### GET /users/:id
+* Este endpoint retorna os dados de um usuário específico com o ID passado na URL.
+#### PUT /users/password/:id/:password
+* Este endpoint atualiza a senha de um usuário específico com o ID passado na URL.
+
+#### POST /contact/:id_users
+* Este endpoint cria um contato no banco de dados relacionado ao usuário através do ID passado na URL.
+#### GET /contact
+* Este endpoint retorna todos os contatos do banco de dados.
+#### GET contact/id/:id
+* Este endpoint retorna os dados de um contato específico com o ID passado na URL.
+#### PUT contact/:id_users
+* Este endpoint atualiza os dados de um contato específico com o ID passado na URL.
+
+#### POST /has_dog_form
+* Este endpoint cria um has_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /has_dog_form/getAll
+* Este endpoint retorna todos os has_dog_form do banco de dados.
+#### GET /has_dog_form/getById/:id
+* Este endpoint retorna os dados de um has_dog_form específico com o ID passado na URL.
+#### PUT /has_dog_form/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /had_dog_form/create
+* Este endpoint cria um had_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /had_dog_form/getAll
+* Este endpoint retorna todos os had_dog_form do banco de dados.
+#### GET /had_dog_form/getById/:id
+* Este endpoint retorna os dados de um had_dog_form específico com o ID passado na URL.
+#### PUT /had_dog_form/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /dontWantForm/create
+* Este endpoint cria um dontWantForm no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /dontWantForm/getAll
+* Este endpoint retorna todos os dontWantForm do banco de dados.
+#### PUT /dontWantForm/update/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+
+#### POST /whyHaveDog/create
+* Este endpoint cria um whyHaveDog no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /whyHaveDog/getAll
+* Este endpoint retorna todos os whyHaveDog do banco de dados.
+
+#### POST /whyDog
+* Este endpoint cria um whyDog no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /whyDog
+* Este endpoint retorna todos os whyDog do banco de dados.
+#### GET /whyDog/:id
+* Este endpoint retorna os dados de um whyDog específico com o ID passado na URL.
+#### PUT /whyDog/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /whyDog/:id
+* Este endpoint deleta um whyDog específico com o ID passado na URL.
+
+#### POST /otherPet
+* Este endpoint cria um otherPet no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /otherPet
+* Este endpoint retorna todos os otherPet do banco de dados.
+#### GET /otherPet/:id
+* Este endpoint retorna os dados de um otherPet específico com o ID passado na URL.
+#### PUT /otherPet/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /otherPet/:id
+* Este endpoint deleta um otherPet específico com o ID passado na URL.
+
+#### POST /neverHadForm
+* Este endpoint cria um neverHadForm no banco de dados, com os dados fornecidos no corpo da requisição.
+#### GET /neverHadForm
+* Este endpoint retorna todos os neverHadForm do banco de dados.
+#### GET /neverHadForm/:id
+* Este endpoint retorna os dados de um neverHadForm específico com o ID passado na URL.
+#### PUT /neverHadForm/:id
+* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+#### DELETE /neverHadForm/:id
+* Este endpoint deleta um neverHadForm específico com o ID passado na URL.
+  
+### Exemplos de Uso
+  
+<p>Aqui estão alguns exemplos de como você pode utilizar os endpoints da API:</p>
+  
+```json
+POST /authLogin
+  - Verifica as credenciais com os seguintes dados no corpo da requisição:
+  {
+  "email": "usuario@example.com",
+  "password": "senha123"
+  }
+
+  e retorna um token de autenticação:
+  { "token": "token_de_autenticacao" }
+
+``` 
+
+  
+```JSON
+GET /userForms/821437
+- Retorna os dados de um usuário específico com o ID 821437.
+```
+
+```json
+POST /users
+- Cria um usuário com os seguintes dados no corpo da requisição:
+{
+    "email": "usuario@example.com",
+    "password": "senha123"
+}
+```
+  
+```JSON
+PUT /dontWantForm/update/821437
+- Atualiza as informações do formulário 'dontWantForm' de um usuário específico com o ID 821437, com os seguintes dados no corpo da requisição:
+{ 
+    "id_users": 821437,
+    "why": "Não tenho condições financeiras e nem tempo para cuidar de um cão."
+}
+```
+
+```JSON
+DELETE /otherPet/821437
+- Deleta o formulário 'otherPet' de um usuário específico com o ID 821437.
+```
+  
+<br>
 
 # <a name="c4"></a>4. Desenvolvimento da Aplicação Web
 
