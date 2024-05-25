@@ -10,13 +10,16 @@
     <div id="container">
         <h1 id="Titulo">Formulario Resenha</h1>
         <div id="question-container"></div>
+        <!--Botões que controlam o direcionamento do formulário-->
         <button id="back" onclick="navigateQuestions('back')">Anterior</button>
         <button id="next" onclick="navigateQuestions('next')">Próxima</button>
     </div>
 
     <script>
+        //Questões divididas em blocos de dicionário, assim, as perguntas aparecem apenas na parte que elas deveriam
         const questions = [
             [
+                //os dicionarios contém as perguntas, o tipo de resposta que ela armazena e suas opções, caso necessário.
                 { text: "Qual a sua idade?", type: "text", id: "idade"},
                 { text: "Qual o seu sexo?", type: "radio", options: ["Masculino", "Feminino", "Outro"] },
                 { text: "Qual a sua escolaridade?", type: "radio", options: ["Fundamental", "Médio", "Superior", "Pós-graduação"] },
@@ -37,24 +40,29 @@
             { text: "Qual a sua relação com cachorros?", type: "radio", options: ["Tenho cachorro", "Já tive cachorro", "Quero ter cachorro", "Não quero"] }
             ]
         ];
-
+        //determina a página atual
         let currentPage = 0;
+        //controla em qual página o usuário está
         const answers = questions.map(page => page.map(() => ''));
 
+        //funcão responsável por colocar as perguntas certas na tela
         function renderQuestions() {
             const questionContainer = document.getElementById('question-container');
             questionContainer.innerHTML = '';
 
+            //cria um parágrafo para cada nova pergunta
             questions[currentPage].forEach((question, index) => {
                 const questionElement = document.createElement('p');
                 questionElement.className = 'pergunta';
                 questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
                 questionContainer.appendChild(questionElement);
 
+                //Observa o tipo de resposta esperada e controla as alternativas com base nisso
                 if (question.type === "text") {
                     const inputElement = document.createElement('input');
                     inputElement.type = 'text';
                     inputElement.value = answers[currentPage][index];
+                    //armazena as respostas que são digitadas no input
                     inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
                     questionContainer.appendChild(inputElement);
                 } else if (question.type === "radio") {
@@ -65,9 +73,11 @@
                         inputElement.type = 'radio';
                         inputElement.name = `question${currentPage}${index}`;
                         inputElement.value = option;
+                        //controla se alguma opção já foi selecionada
                         if (answers[currentPage][index] === option) {
                             inputElement.checked = true;
                         }
+                        //armazena a resposta clicada do usuário. 
                         inputElement.onclick = () => answers[currentPage][index] = option;
                         label.appendChild(inputElement);
                         label.appendChild(document.createTextNode(option));
@@ -86,11 +96,13 @@
                         }
                         selectElement.appendChild(optionElement);
                     }
+                     //armazena a resposta do usuário
                     selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
                     questionContainer.appendChild(selectElement);
                 }
             });
 
+            //determina se está na primeira ou ultima página para controlar os botões
             document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
             document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
         }
@@ -109,28 +121,18 @@
             }
         }
 
+        //Função que organiza e guarda os dados no banco de dados.
         function submitAnswers() {
-            const idade = answers[0][0];
-            const sexo = answers[0][1];
-            const escolaridade = answers[0][2];
-            const moradia = answers[0][3];
-            const constituicaoFamiliar = answers[1][0]
-            const rendaFamiliar = answers[1][1];
-            const pessoasNaCasa = answers[1][2];
-            const pais = answers[2][0];
-            const estado = answers[2][1];
-            const cidade = answers[2][2];
-            const bairro = answers[2][3];
-            const dogRelate = answers[3][0]
 
             const formData = {
+                //o formData é armazenado dentro de uma matriz
                 age: answers[0][0],
                 gender: answers[0][1],
                 education: answers[0][2],
-                home_type: answers[0][3],
+                homeType: answers[0][3],
                 family: answers[1][0],
-                family_income: answers[1][1],
-                home_members: answers[1][2],
+                familyIncome: answers[1][1],
+                homeMembers: answers[1][2],
                 country: answers[2][0],
                 state: answers[2][1],
                 city: answers[2][2],
@@ -143,20 +145,7 @@
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({
-                age: idade,
-                gender: sexo,
-                education: escolaridade,
-                homeType: moradia,
-                family: constituicaoFamiliar,
-                familyIncome: rendaFamiliar,
-                homeMembers: pessoasNaCasa,
-                country: pais,
-                state: estado,
-                city: cidade,
-                neighborhood: bairro,
-                dogRelate: dogRelate
-                })
+                body: JSON.stringify(formData)
             })
             .then(response => response.json())
             .then(data => {

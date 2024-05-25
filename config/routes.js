@@ -74,18 +74,18 @@ module.exports.routes = {
   'DELETE /whyDog/:id': 'WhyDogController.delete',
 
   //OtherPetController
-  'POST /otherPet': 'WhyDogController.create',
-  'GET /otherPet': 'WhyDogController.list',
-  'GET /otherPet/:id': 'WhyDogController.getById',
-  'PUT /otherPet/:id': 'WhyDogController.update',
-  'DELETE /otherPet/:id': 'WhyDogController.delete',
+  'POST /otherPet': 'OtherPetsController.create',
+  'GET /otherPet': 'OtherPetsController.list',
+  'GET /otherPet/:id': 'OtherPetsController.getById',
+  'PUT /otherPet/:id': 'OtherPetsController.update',
+  'DELETE /otherPet/:id': 'OtherPetsController.delete',
 
   //NeverHadFormController
-  'POST /neverHadForm': 'WhyDogController.create',
-  'GET /neverHadForm': 'WhyDogController.list',
-  'GET /neverHadForm': 'WhyDogController.getById',
-  'PUT /neverHadForm/:id': 'WhyDogController.update',
-  'DELETE /neverHadForm/:id': 'WhyDogController.delete',
+  'POST /neverHadForm': 'neverHadFormController.create',
+  'GET /neverHadForm': 'neverHadFormController.list',
+  'GET /neverHadForm': 'neverHadFormController.getById',
+  'PUT /neverHadForm/:id': 'neverHadFormController.update',
+  'DELETE /neverHadForm/:id': 'neverHadFormController.delete',
 
   /***************************************************************************
   *                                                                          *

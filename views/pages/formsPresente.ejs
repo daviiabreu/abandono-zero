@@ -10,13 +10,16 @@
     <div id="container">
         <h1 id="Titulo">Formulario Presente</h1>
         <div id="question-container"></div>
+        <!--Botões que controlam o direcionamento do formulário-->
         <button id="back" onclick="navigateQuestions('back')">Anterior</button>
         <button id="next" onclick="navigateQuestions('next')">Próxima</button>
     </div>
 
     <script>
+        //Questões divididas em blocos de dicionário, assim, as perguntas aparecem apenas na parte que elas deveriam
         const questions = [
             [
+                //os dicionarios contém as perguntas, o tipo de resposta que ela armazena e suas opções, caso necessário.
                 { text: "Qual o nome do seu cachorro?", type: "text", id: "dogName"},
                 { text: "Qual o gênero do cachorro?", type: "radio", options: ["Macho", "Fêmea"], id: "dogGender" },
                 { text: "Pertence a você ou outro membro da família?", type: "text", id: "ownership" },
@@ -48,23 +51,29 @@
             ]
         ];
 
+        //determina a página atual
         let currentPage = 0;
+        //controla em qual página o usuário está
         const answers = questions.map(page => page.map(() => ''));
 
+        //funcão responsável por colocar as perguntas certas na tela
         function renderQuestions() {
             const questionContainer = document.getElementById('question-container');
             questionContainer.innerHTML = '';
 
+            //cria um parágrafo para cada nova pergunta
             questions[currentPage].forEach((question, index) => {
                 const questionElement = document.createElement('p');
                 questionElement.className = 'pergunta';
                 questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
                 questionContainer.appendChild(questionElement);
 
+                 //Observa o tipo de resposta esperada e controla as alternativas com base nisso
                 if (question.type === "text") {
                     const inputElement = document.createElement('input');
                     inputElement.type = 'text';
                     inputElement.value = answers[currentPage][index];
+                    //armazena as respostas que são digitadas no input
                     inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
                     questionContainer.appendChild(inputElement);
                 } else if (question.type === "radio") {
@@ -75,9 +84,11 @@
                         inputElement.type = 'radio';
                         inputElement.name = `question${currentPage}${index}`;
                         inputElement.value = option;
+                        //controla se alguma opção já foi selecionada
                         if (answers[currentPage][index] === option) {
                             inputElement.checked = true;
                         }
+                       //armazena a resposta clicada do usuário. 
                         inputElement.onclick = () => answers[currentPage][index] = option;
                         label.appendChild(inputElement);
                         label.appendChild(document.createTextNode(option));
@@ -91,11 +102,13 @@
                     inputElement.min = question.min;
                     inputElement.max = question.max;
                     inputElement.value = answers[currentPage][index];
+                    //armazena a resposta do usuário
                     inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
                     questionContainer.appendChild(inputElement);
                 }
             });
-
+            
+            //determina se está na primeira ou ultima página para controlar os botões
             document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
             document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
         }
@@ -114,8 +127,10 @@
             }
         }
 
+        //Função que organiza e guarda os dados no banco de dados.
         function submitAnswers() {
             const formData = {
+                //o formData é armazenado dentro de uma matriz
                 name: answers[0][0],
                 gender: answers[0][1],
                 owner: answers[0][2],
@@ -146,7 +161,6 @@
             .then(response => response.json())
             .then(data => {
                 console.log('Success:', data);
-                alert('Formulário enviado com sucesso!');
             })
             .catch((error) => {
                 console.error('Error:', error);
