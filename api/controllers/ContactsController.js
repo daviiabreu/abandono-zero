@@ -34,6 +34,21 @@ module.exports = {
             return res.json({ message: "Senha atualizada"});
         });
     },
+    formatPhoneNumber: async function (req, res) {
+        try {
+          // Supondo que o número de telefone seja passado como um parâmetro da solicitação
+          const phoneNumber = req.param('phoneNumber');
+    
+          // Invocar o helper
+          const formattedNumber = await sails.helpers.formatPhoneNumber.with({
+            phoneNumber: phoneNumber
+          });
+    
+          return res.json({ formattedNumber: formattedNumber });
+        } catch (err) {
+          return res.serverError(err.message);
+        }
+      }
 
     
 
