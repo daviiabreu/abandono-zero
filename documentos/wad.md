@@ -400,29 +400,29 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 <div align="center">
 <sub>Figura 8 - MVC usuário</sub>
-<img src="../assets/images/documentos/MVCFinal1.drawio.png" width="100%" height="auto">
+<img src="../assets/images/documentos/arquiteturaUm.drawio.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores(2024)</sup>
 
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 8) realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 8) realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 <div align="center">
 <sub>Figura 9 - MVC administrador</sub>
-<img src="../assets/images/documentos/MVCFinal2.drawio.png" width="100%" height="auto">
+<img src="../assets/images/documentos/DiagramaDois.drawio.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 9) realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 9) realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
 
 
 <div align="center">
 <sub>Figura 10 - MVC formulário</sub>
-<img src="../assets/images/documentos/MVCFinal3.drawio.png" width="100%" height="auto">
+<img src="../assets/images/documentos/DiagramaTres.drawio.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores(2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (figura 3) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 10) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os dados da aplicação serão armazenados em um Banco de Dados PostgreSQL, o qual será conectado à camada Model da arquitetura MVC, ao disponibilizar a essa camada os dados estruturados nela. Para que o usuário acesse a camada View, ele utilizará um browser, o que facilita o acesso, por ser uma ferramenta comumente disponível e por não precisar realizar a instalação de aplicações extras. Isso será disposto da seguinte forma:
 
@@ -434,12 +434,16 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 | Entidade | Descrição | Atributos |
 | ------- | -------- | ------------|
-| Usuários   | Armazena os dados essenciais para a realização do cadastro e a chave para o próximo formulário.    | ID, data de cadastramento, email, senha, data de nascimento, foreign key formulário |
-| Formulário 0   | Armazena os dados do formulário inicial com os dados do usuário e a chave para qual será o formulário que ele irá responder em seguida.    | ID, nome, nome social, celular, país, estado/região, cidade, bairro, escolaridade, constituição familiar, faixa de renda familiar, tipo de moradia, número de moradores da casa, foreign key formulários|
+| Users   | Armazena os dados essenciais para a realização do cadastro e a chave para o próximo formulário.    | ID, data de cadastramento, email, senha, data de nascimento, foreign key formulário |
+| UserForms   | Armazena os dados do formulário inicial com os dados do usuário e a chave para qual será o formulário que ele irá responder em seguida.    | ID, nome, nome social, celular, país, estado/região, cidade, bairro, escolaridade, constituição familiar, faixa de renda familiar, tipo de moradia, número de moradores da casa, foreign key formulários|
+|Contacts|Armazena as demais informações sobre o usuário, como meios de comunicação.|Nome, nome social, número de telefone etc.|
 | Formulário 1 (presente)  | Armazena os dados correspondentes às perguntas feitas a quem possui cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
 | Formulário 2 (passado)   | Armazena os dados correspondentes às perguntas feitas a quem já teve algum cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
 | Formulário 3 (futuro) | Armazena os dados correspondentes às perguntas feitas a quem quer ter cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
 | Formulário 4 (null)  | Armazena os dados correspondentes às perguntas feitas a quem não tem e não quer ter cachorro.    | ID, Pergunta 1, Pergunta 2, ...|
+|OtherPet|Armazena dados referente à pergunta de quantos outros animais há na casa.|Gatos, cachorros, outros|
+|WhyDog|Armazena os dados referentes à pergunta sobre a razão pela qual adotou ou comprou o cachorro para o formulário presente.|Companhia para crianças, acompanhamento para adulto(s), por sua aparência, companhia para um cachorro que já morava na casa etc.|
+|WhyHaveDog|Armazena os dados referentes à pergunta sobre a razão pela qual adotou ou comprou o cachorro para o formulário passado.|Companhia para crianças, acompanhamento para adulto(s), por sua aparência, companhia para um cachorro que já morava na casa etc.|
 
 </div>
 <div align="center">
@@ -448,14 +452,20 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;A entidade Usuários relaciona-se com a entidade Formulário 0, sendo que para um usuário pode haver várias respostas (é possível responder novamente após determinado período de tempo); portanto, as relações são 1:N. Ademais, a entidade Formulário 0 relaciona-se com as entidades Formulário 1, Formulário 2, Formulário 3 e Formulário 4, sendo que para cada vez que o Formulário 0 é preenchido é possível responder apenas uma vez a algum dos demais formulários; logo, a relação é 1:1.
 
 - ### Controladores (Controllers):
-- #### Usuários <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
-- #### Tela do Administrador <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
-
-- #### Formulário <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+|Controller|Descrição|Métodos|
+|---|---|---|
+|&nbsp;&nbsp;&nbsp;&nbsp;Contacts|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário de contatos para a entidade Contact.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Auth|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para o Firebase.|&nbsp;&nbsp;&nbsp;&nbsp;EmailCadatro e emailLogin.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Users|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;UserForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário resenha para a entidade UserForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;HasDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário presente para a entidade HasDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;HadDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário passado para a entidade HadDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;NeverHadForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário futuro para a entidade NeverHadForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;DontWantForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário null para a entidade DontWantForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update e getAll.|
+|&nbsp;&nbsp;&nbsp;&nbsp;OtherPets|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre outros pets para a entidade OtherPet.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;WhyDog|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre o motivo da inclusão do cachorro para a entidade WhyDog.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;WhyHaveDog|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre o motivo da inclusão do cachorro para a entidade WhyHaveDog.|&nbsp;&nbsp;&nbsp;&nbsp;Create e getAll.|
 
 - ### Views (Views):
 
