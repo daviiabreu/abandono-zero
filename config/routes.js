@@ -17,6 +17,7 @@ module.exports.routes = {
   '/nullform' : { view: 'pages/null_form' },
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
+  '/end': { view: 'pages/end' },
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',

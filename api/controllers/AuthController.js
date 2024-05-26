@@ -33,7 +33,7 @@ module.exports = {
     
         try{
           const result = await auth.createUserWithEmailAndPassword(auth.getAuth(),emailAddress, password);
-          const user  = result.user;
+          const user = result.user;
     
           return res.json({user});
         } catch(erro){

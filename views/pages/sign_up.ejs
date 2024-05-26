@@ -164,7 +164,7 @@
     <div class="col-md-6 left-side">
       <h1 id="login-title">Abandono Zero</h1>
       <h2 id="login-sub">Cadastre-se aqui</h2>
-      <form>
+      <form id="add-user-form">
         <div class="mb-3">
           <label for="email" class="form-label">E-mail</label>
           <input
@@ -190,7 +190,7 @@
           <input
             type="password"
             class="form-control"
-            id="password"
+            id="passwordConfirmation"
             name="password"
             placeholder="Digite novamente sua senha"
           />
@@ -218,34 +218,32 @@
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
 
 <script>
-  document
-    .getElementById("add-user-form")
-    .addEventListener("submit", function (event) {
-      event.preventDefault(); // Evita que o formulário seja enviado
-
-
   // Adiciona um evento de envio ao formulário
   const formSignup = document.getElementById('add-user-form');
   formSignup.addEventListener('submit', async (event) => {
     event.preventDefault();
 
-      // Valida se o email tem um formato válido
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(emailAddress)) {
-        alert("Formato de email inválido.");
-        return;
-      }
+    const emailAddress = document.getElementById('email').value;
+    const password = document.getElementById('password').value;
+    const passwordConfirmation = document.getElementById('passwordConfirmation').value;
+  
+    // Valida se o email tem um formato válido
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(emailAddress)) {
+      alert("Formato de email inválido.");
+      return;
+    }
 
-      if (password !== passwordConfirmation) {
-        alert("Senhas diferentes");
-        return;
-      }
+    if (password !== passwordConfirmation) {
+      alert("Senhas diferentes");
+      return;
+    }
 
-      const emailequal = document.getElementById("email").value;
-      if (emailequal !== emailAddress) {
-        alert("Emails diferentes");
-        return;
-      }
+    const emailequal = document.getElementById("email").value;
+    if (emailequal !== emailAddress) {
+      alert("Emails diferentes");
+      return;
+    }
 
     if (password.length < 6){
       alert('A senha deve conter no mínimo 6 caracteres');
@@ -262,18 +260,12 @@
       })
     })
       .then(response => response.json())
-      .then(data => {
-        if(data.user){
-          // Redireciona para a página
-          window.location.href = '/formspastone';
-        }
+      .then((data) => {
+        alert("Usuário criado com sucesso!");
+        localStorage.setItem('user', JSON.stringify(data.user));
+        window.location.href = "/formsresenha";
       })
-        .then((response) => response.json())
-        .then((data) => {
-          alert("Usuário criado com sucesso!");
-          // Redireciona para a página de listagem de armas
-          window.location.href = "/";
-        })
-        .catch((error) => console.error("Error adding user:", error));
+      .catch((error) => console.error("Error adding user:", error));
     });
+
 </script>

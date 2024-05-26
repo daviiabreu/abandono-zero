@@ -60,8 +60,8 @@
                 text: "Tinham outros pets na casa?",
                 type: "radio",
                 options: [
-                    "Não.", 
-                    "Sim. Quantos:"
+                    "Não", 
+                    "Sim"
                 ],
                 id: "other_pets"
             },
@@ -332,13 +332,15 @@
     }
 
     function transformBoolean(answer) {
-        if (answer === "Sim") {
-            answer = true
-        } 
-        else {
-            answer = false
+        if (typeof answer === "string") {
+            return answer === "Sim";
         }
-        return answer;
+        else if (answer){
+            return true;
+        }
+        else {
+            return false;
+        }
     }
 
     function submitAnswers() {
