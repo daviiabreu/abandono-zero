@@ -33,7 +33,7 @@ module.exports = {
     getAll: async function(req, res){
       HadDogForm.find().exec(function(err, hadDogForm){
           if (err) return res.serverError(err);
-          return res.json(hadDorgForm);
+          return res.json(hadDogForm);
       })
     },
 };
