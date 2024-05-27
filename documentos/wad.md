@@ -911,7 +911,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 &nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[17]](#7-referências-sprints-1-a-5).
 
 <div align="center">
-<sub>Figura x - Modelo Relacional</sub>
+<sub>Figura 51 - Modelo Relacional</sub>
 <img src="../assets/images/documentos/modelo_relacional.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1282,7 +1282,217 @@ DELETE /otherPet/821437
 
 ## 4.1. Primeira versão da aplicação web (sprint 2)
 
-*Descreva e ilustre aqui o desenvolvimento da sua primeira versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+&nbsp;&nbsp;&nbsp;&nbsp;A primeira etapa da criação da aplicação foi a escolha das tecnologias, foram elas:
+* Sails: Framework que busca facilitar o desenvolvimento do site. O sails já possui muita coisa pronta, isso auxilia o desenvolvedor a programar com menos dificuldades.
+* Arquitetura MVC: O sails utiliza da arquitetura MVC para a comunicação entre o front-end e o back-end. Seus principais padrões são Model (estrutura responsável pelas entidades do sistema), View (tudo que é visivel ao usuário final) e Controller (processa as requisições http e cria as comunicações entre os padrões.)
+Além dos principais itens do MVC, nosso projeto também contou com rotas, que servem para definir o que é acessado dentro da aplicação, e alguns helpers.
+* PostgreeSQL: Banco de dados relacional que armazena as informações obtidas dentro do nosso formulário. Ele está sendo utilizado pela facilidade de organização da relação entre os dados.
+* Linguagens: Pensando em uma aplicação WEB, o mais interessante é utilizar a "trindade da programação", as linguagens Javascript, HTML e CSS.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Definindo todas as tecnologias, foi necessário o planejamento de como usá-las. Primeiro, foi pensado no público que queríamos atingir, após isso, como nossa aplicação poderia servir a este público e, por fim, os Wireframes e Mockups(figura 52), para facilitar a visualização do que precisava ser entregue.
+
+<div align="center">
+<sub>Figura 52 - Mockup de uma das telas</sub>
+<img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Pensando no que vai ser entregue, utilizamos o SQLdesigner para modelar as relações entre a aplicação(figura 53). A partir disso, foi possível transferir toda a idealização para a programação.
+
+<div align="center">
+<sub>Figura 53 - Modelo Relacional</sub>
+<img src="../assets/images/documentos/modelo_relacional.png" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com o projeto Sails aberto, foram implementados todos os models, views, controllers e rotas. Dessa forma, toda a comunicação interna estava funcionando e, com isso, foi possivel guardar as informações dentro do banco de dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Para exemplificar, segue o exemplo do model, controller e rotas do userForms
+
+<div align="center">
+<sub> Model do userForms</sub>
+</div>
+
+```JS
+module.exports = {
+  tableName: 'userForms',
+  attributes: {
+    age: {
+      type: 'number',
+    },
+    gender: {
+      type: 'string',
+      maxLength: 10
+    },
+    education: {
+      type: 'string',
+      maxLength: 100,
+    },
+    homeType: {
+      type: 'string',
+      maxLength: 20,
+    },
+    family: {
+      type: 'string',
+      maxLength: 100,
+    },
+    familyIncome: {
+      type: 'string',
+      maxLength: 100,
+    },
+    homeMembers: {
+      type: 'string',
+      maxLength: 100,
+    },
+    country: {
+      type: 'string',
+      maxLength: 50,
+    },
+    state: {
+      type: 'string',
+      maxLength: 255,
+    },
+    city: {
+      type: 'string',
+      maxLength: 255,
+    },
+    neighborhood: {
+      type: 'string',
+      maxLength: 255,
+    },
+    dogRelate: {
+      type: 'string',
+      maxLength: 50,
+    }
+  },
+};
+```
+<div align="center">
+<sub>Controller do userForms</sub>
+</div>
+
+```JS
+module.exports = {
+  
+  create: async function(req, res) {
+    sails.log(req.body)
+    try {
+      const newUserForm = await UserForm.create(req.body).fetch();
+      return res.json({ message: "User form created successfully", userForm: newUserForm });
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
+
+  getAll: async function(req, res) {
+    try {
+      const userForms = await UserForm.find();
+      return res.json(userForms);
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
+
+  getById: async function(req, res) {
+    try {
+      const userForm = await UserForm.findOne({ id: req.params.id });
+      if (!userForm) return res.notFound();
+      return res.json(userForm);
+    } catch (err) {
+      return res.serverError(err);
+    }
+  },
+
+  update: async function(req, res) {
+    try {
+      sails.log('Attempting to update user form with ID:', req.params.id); 
+      const updatedUserForm = await UserForm.updateOne({ id: req.params.id }).set(req.body);
+      if (!updatedUserForm) {
+        console.log('User form not found with ID:', req.params.id);  
+      }
+      return res.json({ message: "User form updated successfully", userForm: updatedUserForm });
+    } catch (err) {
+      console.error('Error updating user form:', err);
+      return res.serverError(err);
+    }
+  },
+};
+
+```
+<div align="center">
+<sub>Rotas do userForms</sub>
+</div>
+
+```JS
+'POST /userForms': 'UserFormsController.create',
+  'GET /userForms': 'UserFormsController.getAll',
+  'GET /userForms/:id': 'UserFormsController.getById',
+  'DELETE /userForms/:id': 'UserFormsController.delete',
+  'PUT /userForms/:id': 'UserFormsController.update',
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com todas essas partes prontas, faltava apenas as views, ou seja, o front-end. Utilizando apenas HTML puro, pensamos na ideia principal que cada tela exigia e montamos a base do que seria entregue (figura 54). 
+
+<div align="center">
+<sub>Figura 54 - Rascunho de uma das telas</sub>
+<img src="../assets/images/documentos/formularioBase.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Finalizando isso, duas coisas foram feitas: a integração do front com o banco de dados e as melhorias no design, buscando entregar a versão final de algumas das telas.
+A integração dos formulários foi feita com sucesso, mas com necessidades de algumas melhorias futuras. Apenas uma página recebeu a estilização quase completa(figura 55), a tela inicial.
+
+<div align="center">
+<sub>Figura 55 - Rascunho de uma das telas</sub>
+<img src="../assets/images/documentos/telaEstilizada.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Por fim, alguns helpers foram criados para a formatação do código, alguns exemplos de códigos feitos foram services que formatarm o número de celular, colocam todas as letras em minúsculo e colocam todas as primeiras letras em maiúsculo, buscando padronizar as respostas obtidas.
+
+Exemplo de um helper que formata número de celular:
+
+```JS
+module.exports = {
+  friendlyName: 'Format phone number',
+
+  description: 'Formata o número para o seguinte formato: (99)99999-9999.',
+
+  inputs: {
+      phoneNumber: {
+          type: 'string',
+          required: true,
+          description: 'The phone number string to format.'
+      }
+  },
+
+  fn: async function (inputs) {
+      // Remove todos os digitos que não são números
+      let cleaned = inputs.phoneNumber.replace(/\D/g, '');
+
+      // Só aceita números com 11 digitos
+      if (cleaned.length !== 11) {
+          throw new Error('O número deve ter 11 dígitos.');
+      }
+
+      // Formata o número para (99)99999-9999
+      let formatted = `(${cleaned.slice(0, 2)})${cleaned.slice(2, 7)}-${cleaned.slice(7, 11)}`;
+      
+      return formatted;
+  }
+};
+
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp; **Dificuldades:** Por ser uma novidade para todos os membros do grupo, houveram dificuldades em quase todas as partes do projeto, seja na criação do modelo relacional, na criação dos models e controllers e, principalmente, na integração entre o front-end com o banco de dados.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, foi entregue a primeira versão da aplicação WEB, mas muitas coisas ainda precisam ser melhoradas, são elas:
+
+* A criação da tela do ADM junto com todas as dependências necessárias (integração, metódos de filtragem, etc).
+* As melhorias na integração dos formulários com o banco de dados (escolha correta dos tipos de dados recebidos, armazenamento completo, correção das ligações entre as tabelas dependentes).
+* Estilização completa de todas as telas do website.
+* Navegação entre as telas.
 
 ## 4.2. Segunda versão da aplicação web (sprint 3)
 
