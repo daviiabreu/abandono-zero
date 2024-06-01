@@ -7,15 +7,17 @@
 
 <script>
     const questions = [
+        // pag 0
         [
             { 
                 text: "Qual o nome do cachorro?", 
                 type: "text", 
-                id: "name"
+                id: "name",
             },
             { 
                 text: "Quem esteve envolvido na decisão do nome do cachorro?", 
-                type: "radio", 
+                type: "duo",
+                typeOne: "radio", 
                 options: [
                     "Só você estava", 
                     "Seu companheiro (a)", 
@@ -24,6 +26,8 @@
                     "Seus pais em consulta com você",
                     "Outro"
                 ],
+                labelTwo: 'Quem?',
+                typeTwo: 'text',
                 id: "who_chose_name"
             },
             { 
@@ -36,10 +40,14 @@
                 id: "is_first"
             },
         ],
+        //pag 1
         [
             { 
                 text: "Pertenceu a:", 
-                type: "radio", 
+                type: "duo", 
+                typeOne: 'radio',
+                typeTwo: 'text',
+                labelTwo: 'Quem?',
                 options: [
                     "Você", 
                     "Outro membro da família"
@@ -49,11 +57,23 @@
             { 
                 text: "Ele esteve com você durante quanto tempo?", 
                 type: "duo",
+                typeOne: 'number',
+                typeTwo: 'select',
+                labelTwo: '',
+                options: [
+                    'meses',
+                    'anos',
+                ],
                 id: "how_long_with"
             },
             {
                 text: "Tinham outros pets na casa?",
-                type: "radio",
+                type: 'trio',
+                typeOne: "radio",
+                typeTwo: 'number',
+                typeThree: 'number',
+                labelTwo: 'Quantos? Cachorros:',
+                labelThree: 'Gatos:',
                 options: [
                     "Não", 
                     "Sim"
@@ -61,6 +81,7 @@
                 id: "other_pets"
             },
         ],
+        // pag 2
         [
             { 
                 text: "Quantos anos tinha seu Pet ao ser incluído na casa?", 
@@ -82,44 +103,43 @@
                 id: "personality"
             },
         ],
+        // pag 3
         [
             { 
                 text: "Ele era castrado?", 
-                type: "radio",
+                type: 'trio',
+                typeOne: "radio",
                 options: [
                     "Não",
                     "Sim"
                 ],
+                labelTwo: 'Quantos meses/anos ele(a) tinha aproximadamente ao ser castrado?',
+                typeTwo: 'number',
+                labelThree: '',
+                typeThree: 'select',
                 id: "neutered"
             },
             { 
-                text: "Quantos meses/anos ele(a) tinha aproximadamente ao ser castrado?", 
-                type: "text",
-                id: "months_neutered"
-            },
-        ],
-        [
-            { 
                 text: "Raça do pet", 
-                type: "radio",
+                type: 'duo',
+                typeOne: "radio",
                 options: [
                     "Não sei",
                     "Sem raça definida",
                     "Mistura de raças",
                     "Raça definida"
                 ],
+                typeTwo: 'text',
+                labelTwo:'Qual?',
                 id: "breed"
-            },
-            {
-                text: "Qual raça?",
-                type: "text",
-                id: "which_breed"
             }
         ],
+        // pag 4
         [
             {
                 text: "De onde veio o cachorro?",
-                type: "radio",
+                type: "duo",
+                typeOne: "radio",
                 options: [
                     "Criador",
                     "Amigo",
@@ -131,8 +151,13 @@
                     "On-line",
                     "Outro"
                 ],
+                labelTwo: 'Qual?',
+                typeTwo: 'text',
                 id: "where_got"
             },
+        ],
+        // pag 5
+        [
             {
                 text: "Qual o valor pago pelo pet?",
                 type: "radio",
@@ -151,10 +176,12 @@
                 id: "price"
             }
         ],
+        // pag 6
         [
             {
                 text: "Por que você comprou, adotou ou incluiu?",
-                type: "checkbox",
+                type: "duo",
+                typeOne:"checkbox",
                 options: [
                     { id: 'child_company', label: 'Companhia para crianças' },
                     { id: 'adult_company', label: 'Acompanhamento para adulto(s)' },
@@ -168,9 +195,12 @@
                     { id: 'cuteness', label: 'Ele/ela era fofo e estava disponível ou foi um encantamento imediato.' },
                     { id: 'gift', label: 'Ele/ela foi um presente' },
                     { id: 'other', label: 'Outros' }
-                ]
+                ],
+                typeTwo: 'text',
+                labelTwo: 'Qual?'
             }
         ],
+        // pag 7
         [
             {
                 text: "Quais características que o Pet tinha que o levaram a selecioná-lo ou concordar em mantê-lo",
@@ -188,24 +218,21 @@
                 id: "didnt_like"
             },
         ],
+        // pag 8
         [
             {
                 text: "O Pet foi ao veterinário enquanto esteve com você?",
-                type: "radio",
+                type: "trio", 
+                typeOne: "radio",
                 options: ["Sim", "Não"],
+                labelTwo: 'Quantas vezes?',
+                typeTwo: 'number',
+                labelThree: 'Qual o motivo?',
+                typeThree: 'text',
                 id: "vet"
             },
-            {
-                text: "Quantas vezes?",
-                type: "number",
-                id: "vet_times"
-            },
-            {
-                text: "Qual o motivo?",
-                type: "text",
-                id: "vet_reasons"
-            }
         ],
+        // pag 9
         [
             {
                 text: "Qual a data em que você deixou de conviver com ele?",
@@ -224,25 +251,67 @@
             },
             {
                 text: "Você conviveria com um novo cão?",
-                type: "radio",
+                type: 'duo',
+                typeOne: "radio",
                 options: [
                     "Sim",
                     "Não"
                 ],
+                labelTwo: 'Por quê?',
+                typeTwo: 'text',
                 id: "another_dog"
             },
-            {
-                text: "Por quê?",
-                type: "text",
-                id: "another_dog_why"
-            }
         ]
     ];
 
     let currentPage = 0;
     const answers = questions.map(page => page.map(() => ''));
 
-    function renderRadio(){
+    function renderQuestion(question, index) {
+        const questionContainer = document.getElementById('past-form');
+        const questionElement = document.createElement('p');
+        questionElement.className = 'pergunta';
+        questionElement.textContent = `${question.text}`;
+        questionContainer.appendChild(questionElement);
+
+        switch (question.type) {
+            case 'text':
+                renderTextInput(question, index);
+                break;
+            case 'radio':
+                renderRadioInput(question, index);
+                break;
+            case 'checkbox':
+                renderCheckboxInput(question, index);
+                break;
+            case 'number':
+                renderNumberInput(question, index);
+                break;
+            case 'duo':
+                renderDuo(question, index);
+                break; 
+            case 'trio':
+                renderTrio(question, index);
+                break;
+        }
+    }
+
+    function renderLabel(text){
+        const label = document.createElement('label');
+        label.className = 'subquestion';
+        label.textContent = text;
+        document.getElementById('past-form').appendChild(label);
+    }
+
+    function renderTextInput(question, index) {
+        const inputElement = document.createElement('input');
+        inputElement.type = 'text';
+        inputElement.value = answers[currentPage][index];
+        inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+        document.getElementById('past-form').appendChild(inputElement);
+    }
+
+    function renderRadioInput(question, index) {
         const optionContainer = document.createElement('div');
         question.options.forEach(option => {
             const label = document.createElement('label');
@@ -259,165 +328,132 @@
             optionContainer.appendChild(label);
             optionContainer.appendChild(document.createElement('br'));
         });
-        questionContainer.appendChild(optionContainer);
+        document.getElementById('past-form').appendChild(optionContainer);
+    }
+
+    function renderCheckboxInput(question, index) {
+        question.options.forEach(option => {
+            const container = document.createElement('div');
+            const inputElement = document.createElement('input');
+            inputElement.type = 'checkbox';
+            inputElement.id = option.id;
+            inputElement.checked = answers[currentPage][index].includes(option.id);
+            inputElement.onchange = (e) => {
+                if (e.target.checked) {
+                    answers[currentPage][index].includes(option.id);
+                } else {
+                    const idx = answers[currentPage][index].indexOf(option.id);
+                    if (idx > -1) {
+                        answers[currentPage][index].splice(idx, 1);
+                    }
+                }
+            };
+            const label = document.createElement('label');
+            label.htmlFor = option.id;
+            label.appendChild(document.createTextNode(option.label));
+            container.appendChild(inputElement);
+            container.appendChild(label);
+            document.getElementById('past-form').appendChild(container);
+        });
+    }
+
+    function renderNumberInput(question, index) {
+        const inputElement = document.createElement('input');
+        inputElement.type = 'number';
+        inputElement.value = answers[currentPage][index];
+        inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+        document.getElementById('past-form').appendChild(inputElement);
+    }
+
+    function renderSelect(question, index){
+        const selectElement = document.createElement('select');
+            const options = ['meses', 'anos'];
+            options.forEach(option => {
+                const optionElement = document.createElement('option');
+                optionElement.value = option;
+                optionElement.text = option;
+                if (answers[currentPage][index + 1] === option) {
+                    optionElement.selected = true;
+                }
+                selectElement.appendChild(optionElement);
+            });
+            selectElement.onchange = (e) => answers[currentPage][index + 1] = e.target.value;
+
+            const combinedContainer = document.createElement('div');
+            document.getElementById('past-form').appendChild(selectElement);
+    }
+
+    function renderDuo(question, index) {
+
+        switch (question.typeOne){
+            case 'text':
+                renderTextInput(question, index);
+                break;
+            case 'radio':
+                renderRadioInput(question, index);
+                break;
+            case 'checkbox':
+                renderCheckboxInput(question, index);
+                break;
+            case 'number':
+                renderNumberInput(question, index);
+                break;
+        }
+
+        renderLabel(question.labelTwo);
+
+        index ++;
+
+        switch (question.typeTwo){
+            case 'text':
+                renderTextInput(question, index);
+                break;
+            case 'radio':
+                renderRadioInput(question, index);
+                break;
+            case 'checkbox':
+                renderCheckboxInput(question, index);
+                break;
+            case 'number':
+                renderNumberInput(question, index);
+                break;
+            case 'select':
+                renderSelect(question, index);
+                break;
+        }
+    }
+
+    function renderTrio(question, index){
+        renderDuo(question, index);
+
+        renderLabel(question.labelThree);
+
+        index++;
+
+        switch (question.typeThree){
+            case 'text':
+                renderTextInput(question, index);
+                break;
+            case 'radio':
+                renderRadioInput(question, index);
+                break;
+            case 'checkbox':
+                renderCheckboxInput(question, index);
+                break;
+            case 'number':
+                renderNumberInput(question, index);
+                break;
+            case 'select':
+                renderSelect(question, index);
+                break;
+        }
     }
 
     function renderQuestions() {
         const questionContainer = document.getElementById('past-form');
         questionContainer.innerHTML = '';
 
-        questions[currentPage].forEach((question, index) => {
-            const questionElement = document.createElement('p');
-            questionElement.className = 'pergunta';
-            questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
-            questionContainer.appendChild(questionElement);
-
-            if (question.id === 'other_pets'){
-                const optionContainer = document.createElement('div');
-
-                // Adiciona as opções de radio buttons
-                question.options.forEach(option => {
-                    const label = document.createElement('label');
-                    const inputElement = document.createElement('input');
-                    inputElement.type = 'radio';
-                    inputElement.name = `question${currentPage}${index}`;
-                    inputElement.value = option;
-                    if (answers[currentPage][index] === option) {
-                        inputElement.checked = true;
-                    }
-                    inputElement.onclick = () => answers[currentPage][index] = option;
-                    label.appendChild(inputElement);
-                    label.appendChild(document.createTextNode(option));
-                    optionContainer.appendChild(label);
-                    optionContainer.appendChild(document.createElement('br'));
-                });
-
-                // Adiciona o container de opções ao container principal da questão
-                questionContainer.appendChild(optionContainer);
-
-                const howMany = document.createElement('label');
-                howMany.className = 'subquestion';
-                howMany.textContent = 'Quantos?';
-                questionContainer.appendChild(howMany);
-
-                const dogs = document.createElement('label');
-                dogs.className = 'subquestion';
-                dogs.textContent = 'Cachorros:';
-                questionContainer.appendChild(dogs);
-
-                // Cria e adiciona o campo de input para 'dogs'
-                const inputDogs = document.createElement('input');
-                inputDogs.type = 'number';
-                inputDogs.value = answers[currentPage][index][0];
-                inputDogs.oninput = (e) => answers[currentPage][index][0] = e.target.value;
-                questionContainer.appendChild(inputDogs);
-
-                const cats = document.createElement('label');
-                cats.className = 'subquestion';
-                cats.textContent = 'Gatos:';
-                questionContainer.appendChild(cats);
-                // Cria e adiciona o campo de input para 'cats'
-                const inputCats = document.createElement('input');
-                inputCats.type = 'number';
-                inputCats.value = answers[currentPage][index][1];
-                inputCats.oninput = (e) => answers[currentPage][index][1] = e.target.value;
-                questionContainer.appendChild(inputCats);
-
-            } else if (question.type === "text") {
-                const inputElement = document.createElement('input');
-                inputElement.type = 'text';
-                inputElement.value = answers[currentPage][index];
-                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
-                questionContainer.appendChild(inputElement);
-            } else if (question.type === "radio") {
-                const optionContainer = document.createElement('div');
-                question.options.forEach(option => {
-                    const label = document.createElement('label');
-                    const inputElement = document.createElement('input');
-                    inputElement.type = 'radio';
-                    inputElement.name = `question${currentPage}${index}`;
-                    inputElement.value = option;
-                    if (answers[currentPage][index] === option) {
-                        inputElement.checked = true;
-                    }
-                    inputElement.onclick = () => answers[currentPage][index] = option;
-                    label.appendChild(inputElement);
-                    label.appendChild(document.createTextNode(option));
-                    optionContainer.appendChild(label);
-                    optionContainer.appendChild(document.createElement('br'));
-                });
-                questionContainer.appendChild(optionContainer);
-            } else if (question.type === "number") {
-                const inputElement = document.createElement('input');
-                inputElement.type = 'number';
-                inputElement.value = answers[currentPage][index];
-                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
-                questionContainer.appendChild(inputElement);
-            } else if (question.type === 'checkbox'){
-                question.options.forEach(option => {
-                    const container = document.createElement('div');
-                    const inputElement = document.createElement('input');
-                    inputElement.type = 'checkbox';
-                    inputElement.id = option.id;
-                    inputElement.checked = answers[currentPage][index].includes(option.id);
-                    inputElement.onchange = (e) => {
-                        if (e.target.checked) {
-                            answers[currentPage][index].push(option.id);
-                        } else {
-                            const idx = answers[currentPage][index].indexOf(option.id);
-                            if (idx > -1) {
-                                answers[currentPage][index].splice(idx, 1);
-                            }
-                        }
-                    };
-                    const label = document.createElement('label');
-                    label.htmlFor = option.id;
-                    label.appendChild(document.createTextNode(option.label));
-                    container.appendChild(inputElement);
-                    container.appendChild(label);
-                    questionContainer.appendChild(container);
-                });
-            } else if (question.type === 'select'){
-                const selectElement = document.createElement('select');
-                question.options.forEach(option => {
-                    const optionElement = document.createElement('option');
-                    optionElement.value = option;
-                    optionElement.text = option;
-                    if (answers[currentPage][index] === option) {
-                        optionElement.selected = true;
-                    }
-                    selectElement.appendChild(optionElement);
-                });
-                selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
-                questionContainer.appendChild(selectElement);
-            }
-            else if (question.type === 'duo') {
-                const inputNumber = document.createElement('input');
-                inputNumber.type = 'number';
-                inputNumber.value = answers[currentPage][index];
-                inputNumber.oninput = (e) => answers[currentPage][index] = e.target.value;
-
-                const selectElement = document.createElement('select');
-                const options = ['meses', 'anos'];
-                options.forEach(option => {
-                    const optionElement = document.createElement('option');
-                    optionElement.value = option;
-                    optionElement.text = option;
-                    if (answers[currentPage][index + 1] === option) {
-                        optionElement.selected = true;
-                    }
-                    selectElement.appendChild(optionElement);
-                });
-                selectElement.onchange = (e) => answers[currentPage][index + 1] = e.target.value;
-
-                const combinedContainer = document.createElement('div');
-                combinedContainer.appendChild(inputNumber);
-                combinedContainer.appendChild(selectElement);
-
-                questionContainer.appendChild(combinedContainer);
-                
-            }
-        });
+        questions[currentPage].forEach(renderQuestion);
 
         document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
         document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
@@ -438,15 +474,12 @@
     }
 
     function transformBoolean(answer) {
-        if (answer == "Sim"){
-            return true;
-        }
-        else {
-            return false;
-        }
+        console.log(answer);
+        console.log(answer === "Sim");
+        return answer === "Sim";
     }
 
-    function submitAnswers() {
+    function submitAnswers() {   
 
         fetch('/had_dog_form/create', {
             method: 'POST',
@@ -456,76 +489,73 @@
             body: JSON.stringify({
                 name: answers[0][0],
                 who_chose_name: answers[0][1],
-                is_first: transformBoolean(answers[0][2]),
+                other_chose: answers[0][2],
+                is_first: transformBoolean(answers[0][3]),
                 owner: answers[1][0],
-                personality: answers[1][1],
-                how_long_with: answers[1][2],
-                other_pets: transformBoolean(answers[1][3]),
-                dogs: answers[1][4],
-                cats: answers[1][5],
+                other_owner: answers[1][1],
+                personality: answers[2][1],
+                how_long_with: answers[1][2] + answers[1][3],
+                other_pets: transformBoolean(answers[1][4]),
                 age_got: answers[2][0],
-                neutered: transformBoolean(answers[2][1]),
-                months_neutered: answers[2][2],
-                breed: answers[2][3],
-                which_breed: answers[2][4],
-                where_got: answers[3][0],
-                price: answers[3][1],
-                characteristics_keep: answers[5][0],
-                what_liked_most: answers[5][1],
-                didnt_like: answers[5][2],
-                vet: transformBoolean(answers[5][3]),
-                vet_times: answers[5][4],
-                vet_reasons: answers[5][5],
-                stop_living_with: answers[6][0],
-                age_at_time: answers[6][1],
-                why_stopped: answers[6][2],
-                another_dog: transformBoolean(answers[6][3]),
-                another_dog_why: answers[6][4]
+                neutered: transformBoolean(answers[3][0]),
+                months_neutered: answers[3][1],
+                breed: answers[3][2],
+                which_breed: answers[3][3],
+                where_got: answers[4][0],
+                other_got: answers[4][1],
+                price: answers[5][0],
+                characteristics_keep: answers[7][0],
+                what_liked_most: answers[7][1],
+                didnt_like: answers[7][2],
+                vet: transformBoolean(answers[8][0]),
+                vet_times: answers[8][1],
+                vet_reasons: answers[8][2],
+                stop_living_with: answers[9][0],
+                age_at_time: answers[9][1],
+                why_stopped: answers[9][2],
+                another_dog: transformBoolean(answers[9][3]),
+                another_dog_why: answers[9][4]
             })
         })
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
             window.location.href = '/end';
-            
         })
-        .catch((error) => {
+        .catch(error => {
+            console.error('Error:', error);
+        });
+
+        fetch('/whyDog', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                child_company: transformBoolean(answers[6][0]),
+                adult_company: transformBoolean(answers[6][1]),
+                appearance: transformBoolean(answers[6][2]),
+                dog_company: transformBoolean(answers[6][3]),
+                teach_responsibility: transformBoolean(answers[6][4]),
+                friends: transformBoolean(answers[6][5]),
+                protection: transformBoolean(answers[6][6]),
+                help_old_owner: transformBoolean(answers[6][7]),
+                save_life: transformBoolean(answers[6][8]),
+                cuteness: transformBoolean(answers[6][9]),
+                gift: transformBoolean(answers[6][10]),
+                other: transformBoolean(answers[6][11])
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Success:', data);
+            window.location.href = '/end';
+        })
+        .catch(error => {
             console.error('Error:', error);
         });
     }
 
-    // Enviar selectedValues para o backend para salvar no banco de dados
-    fetch('/whyDog', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-            child_company: transformBoolean(answers[4][0]),
-            adult_company: transformBoolean(answers[4][1]),
-            appearance: transformBoolean(answers[4][2]),
-            dog_company: transformBoolean(answers[4][3]),
-            teach_responsibility: transformBoolean(answers[4][4]),
-            friends: transformBoolean(answers[4][5]),
-            protection: transformBoolean(answers[4][6]),
-            help_old_owner: transformBoolean(answers[4][7]),
-            save_life: transformBoolean(answers[4][8]),
-            cuteness: transformBoolean(answers[4][9]),
-            gift: transformBoolean(answers[4][10]),
-            other: transformBoolean(answers[4][11])
-        })
-    })
-    .then(response => response.json())
-    .then(data => {
-        console.log('Resposta do servidor:', data);
-    })
-    .catch(error => {
-        console.error('Erro ao enviar dados:', error);
-    });
-
     renderQuestions();
-
-
-
 </script>
 
