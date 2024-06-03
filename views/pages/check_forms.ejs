@@ -1,0 +1,106 @@
+<div id="container">
+    <p>Preencha se você se sentir confortável em fornecer para contatos posteriores.</p>
+    <p>Estes dados permitirão o acompanhamento da relação de vocês em estudos futuros.</p>
+    <div id="question-container"></div>
+    <!--Botões que controlam o direcionamento do formulário-->
+    <button id="back" onclick="navigateQuestions('back')">Anterior</button>
+    <button id="next" onclick="navigateQuestions('next')">Próxima</button>
+</div>
+
+<script>
+    //Questões divididas em blocos de dicionário, assim, as perguntas aparecem apenas na parte que elas deveriam
+    const questions = [
+        [
+            //os dicionarios contém as perguntas, o tipo de resposta que ela armazena e suas opções, caso necessário.
+            { 
+                text: "Nome completo", 
+                type: "text", 
+                id: "name"
+            },
+            { 
+                text: "Nome Social", 
+                type: "text", 
+                id: 'social_name'
+            },
+            { 
+                text: "Celular", 
+                type: "number", 
+                id: 'phone'
+            }
+        ]
+    ];
+    //determina a página atual
+    let currentPage = 0;
+    //controla em qual página o usuário está
+    const answers = questions.map(page => page.map(() => ''));
+
+    //funcão responsável por colocar as perguntas certas na tela
+    function renderQuestions() {
+        const questionContainer = document.getElementById('question-container');
+        questionContainer.innerHTML = '';
+
+        //cria um parágrafo para cada nova pergunta
+        questions[currentPage].forEach((question, index) => {
+            const questionElement = document.createElement('p');
+            questionElement.className = 'pergunta';
+            questionElement.textContent = `${(currentPage * 4) + index + 1}) ${question.text}`;
+            questionContainer.appendChild(questionElement);
+
+            //Observa o tipo de resposta esperada e controla as alternativas com base nisso
+            if (question.type === "text") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'text';
+                inputElement.value = answers[currentPage][index];
+                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(inputElement);
+            } else if (question.type === "number") {
+                const inputElement = document.createElement('input');
+                inputElement.type = 'number';
+                inputElement.value = answers[currentPage][index];
+                inputElement.oninput = (e) => answers[currentPage][index] = e.target.value;
+                questionContainer.appendChild(inputElement);
+            }
+        });
+
+        document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
+        document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
+    }
+
+    function navigateQuestions(direction) {
+        if (direction === 'next') {
+            if (currentPage < questions.length - 1) {
+                currentPage++;
+                renderQuestions();
+            } else {
+                submitAnswers();
+            }
+        } else if (direction === 'back' && currentPage > 0) {
+            currentPage--;
+            renderQuestions();
+        }
+    }
+
+    function submitAnswers() {
+        fetch('/contact', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                full_name: answers[0][0],
+                social_name: answers[0][1],
+                phone: answers[0][2]
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log('Success:', data);
+            
+        })
+        .catch((error) => {
+            console.error('Error:', error);
+        });
+    }
+
+    renderQuestions();
+</script>

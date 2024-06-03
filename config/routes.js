@@ -18,6 +18,7 @@ module.exports.routes = {
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
   '/end': { view: 'pages/end' },
+  '/check': { view: 'pages/check_forms'},
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',
@@ -38,7 +39,7 @@ module.exports.routes = {
   //"PUT /users/email/:id": "UsersController.updateEmail",
 
   //ContactsController
-  "POST /contact/:id_users": "ContactsController.create",
+  "POST /contact": "ContactsController.create",
   "GET /contact": "ContactsController.list",
   "GET /contact/id/:id": "ContactsController.getById",
   "PUT /contact/:id_users": "ContactsController.updatePhone",
