@@ -493,13 +493,27 @@
         document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
     }
 
+    function validatePage() {
+        const currentPageQuestions = questions[currentPage];
+        for (let i = 0; i < currentPageQuestions.length; i++) {
+            if (!answers[currentPage][i] || answers[currentPage][i].length === 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+
     function navigateQuestions(direction) {
         if (direction === 'next') {
-            if (currentPage < questions.length - 1) {
-                currentPage++;
-                renderQuestions();
+            if (validatePage()){
+                if (currentPage < questions.length - 1) {
+                    currentPage++;
+                    renderQuestions();
+                } else {
+                    submitAnswers();
+                }
             } else {
-                submitAnswers();
+                alert('Por favor, preencha todas as perguntas antes de prosseguir.');
             }
         } else if (direction === 'back' && currentPage > 0) {
             currentPage--;
