@@ -13,7 +13,10 @@
                 text: "Qual o nome do cachorro?", 
                 type: "text", 
                 id: "name",
-            },
+            }
+        ],
+        //pag 1
+        [
             { 
                 text: "Quem esteve envolvido na decisão do nome do cachorro?", 
                 type: "duo",
@@ -29,7 +32,10 @@
                 labelTwo: 'Quem?',
                 typeTwo: 'text',
                 id: "who_chose_name"
-            },
+            }
+        ],
+        // pag 2
+        [
             { 
                 text: "Foi seu primeiro cão?", 
                 type: "radio", 
@@ -40,7 +46,7 @@
                 id: "is_first"
             },
         ],
-        //pag 1
+        // pag 3
         [
             { 
                 text: "Pertenceu a:", 
@@ -53,7 +59,10 @@
                     "Outro membro da família"
                 ],
                 id: "owner"
-            },
+            }
+        ],
+        // pag 4
+        [
             { 
                 text: "Ele esteve com você durante quanto tempo?", 
                 type: "duo",
@@ -65,7 +74,10 @@
                     'anos',
                 ],
                 id: "how_long_with"
-            },
+            }
+        ],
+        // pag 5
+        [
             {
                 text: "Tinham outros pets na casa?",
                 type: 'trio',
@@ -81,7 +93,7 @@
                 id: "other_pets"
             },
         ],
-        // pag 2
+        // pag 6
         [
             { 
                 text: "Quantos anos tinha seu Pet ao ser incluído na casa?", 
@@ -96,14 +108,17 @@
                     "Não sei"
                 ],
                 id: "age_got"
-            },
+            }
+        ],
+        // pag 7
+        [
             { 
                 text: "Como você descreve a personalidade desse cão?", 
                 type: "text",
                 id: "personality"
             },
         ],
-        // pag 3
+        // pag 8
         [
             { 
                 text: "Ele era castrado?", 
@@ -118,7 +133,10 @@
                 labelThree: '',
                 typeThree: 'select',
                 id: "neutered"
-            },
+            }
+        ],
+        // pag 9
+        [
             { 
                 text: "Raça do pet", 
                 type: 'duo',
@@ -134,7 +152,7 @@
                 id: "breed"
             }
         ],
-        // pag 4
+        // pag 10
         [
             {
                 text: "De onde veio o cachorro?",
@@ -156,7 +174,7 @@
                 id: "where_got"
             },
         ],
-        // pag 5
+        // pag 11
         [
             {
                 text: "Qual o valor pago pelo pet?",
@@ -176,7 +194,7 @@
                 id: "price"
             }
         ],
-        // pag 6
+        // pag 12
         [
             {
                 text: "Por que você comprou, adotou ou incluiu?",
@@ -200,25 +218,31 @@
                 labelTwo: 'Qual?'
             }
         ],
-        // pag 7
+        // pag 13
         [
             {
                 text: "Quais características que o Pet tinha que o levaram a selecioná-lo ou concordar em mantê-lo",
                 type: "text",
                 id: "characteristics_keep"
-            },
+            }
+        ],
+        //pag 14
+        [
             {
                 text: "Pensando nas primeiras semanas depois da inclusão o que você gostava mais nele/ela?",
                 type: "text",
                 id: "what_liked_most"
-            },
+            }
+        ],
+        // pag 15
+        [
             {
                 text: "O que você não gostava nele (a)?",
                 type: "text",
                 id: "didnt_like"
             },
         ],
-        // pag 8
+        // pag 16
         [
             {
                 text: "O Pet foi ao veterinário enquanto esteve com você?",
@@ -232,23 +256,35 @@
                 id: "vet"
             },
         ],
-        // pag 9
+        // pag 17
         [
             {
                 text: "Qual a data em que você deixou de conviver com ele?",
                 type: "text",
                 id: "stop_living_with"
-            },
+            }
+        ],
+        // pag 18
+        [
             {
                 text: "Qual a idade dele na época?",
-                type: "number",
+                type: 'duo',
+                typeOne: "number",
+                labelTwo: '',
+                typeTwo: 'select',
                 id: "age_at_time"
-            }, 
+            }
+        ],
+        // pag 19
+        [
             {
                 text: "Por quais motivos deixou de conviver com ele?",
                 type: "text",
                 id: "why_stopped"
-            },
+            }
+        ],
+        // pag 20
+        [
             {
                 text: "Você conviveria com um novo cão?",
                 type: 'duo',
@@ -340,12 +376,9 @@
             inputElement.checked = answers[currentPage][index].includes(option.id);
             inputElement.onchange = (e) => {
                 if (e.target.checked) {
-                    answers[currentPage][index].includes(option.id);
+                    answers[currentPage][index] = true;
                 } else {
-                    const idx = answers[currentPage][index].indexOf(option.id);
-                    if (idx > -1) {
-                        answers[currentPage][index].splice(idx, 1);
-                    }
+                    answers[currentPage][index] = false;
                 }
             };
             const label = document.createElement('label');
@@ -367,21 +400,20 @@
 
     function renderSelect(question, index){
         const selectElement = document.createElement('select');
-            const options = ['meses', 'anos'];
-            options.forEach(option => {
-                const optionElement = document.createElement('option');
-                optionElement.value = option;
-                optionElement.text = option;
-                if (answers[currentPage][index + 1] === option) {
-                    optionElement.selected = true;
-                }
-                selectElement.appendChild(optionElement);
-            });
-            selectElement.onchange = (e) => answers[currentPage][index + 1] = e.target.value;
-
-            const combinedContainer = document.createElement('div');
-            document.getElementById('past-form').appendChild(selectElement);
+        const options = ['selecionar', 'meses', 'anos'];
+        options.forEach(option => {
+            const optionElement = document.createElement('option');
+            optionElement.value = option;
+            optionElement.text = option;
+            if (answers[currentPage][index] === option) {
+                optionElement.selected = true;
+            }
+            selectElement.appendChild(optionElement);
+        });
+        selectElement.onchange = (e) => answers[currentPage][index] = e.target.value;
+        document.getElementById('past-form').appendChild(selectElement);
     }
+
 
     function renderDuo(question, index) {
 
@@ -428,7 +460,7 @@
 
         renderLabel(question.labelThree);
 
-        index++;
+        index += 2;
 
         switch (question.typeThree){
             case 'text':
@@ -453,7 +485,9 @@
         const questionContainer = document.getElementById('past-form');
         questionContainer.innerHTML = '';
 
-        questions[currentPage].forEach(renderQuestion);
+        questions[currentPage].forEach((question, index) => {
+            renderQuestion(question, index);
+        });
 
         document.getElementById('back').style.display = currentPage === 0 ? 'none' : 'inline';
         document.getElementById('next').textContent = currentPage === questions.length - 1 ? 'Enviar' : 'Próxima';
@@ -474,8 +508,6 @@
     }
 
     function transformBoolean(answer) {
-        console.log(answer);
-        console.log(answer === "Sim");
         return answer === "Sim";
     }
 
@@ -488,39 +520,38 @@
             },
             body: JSON.stringify({
                 name: answers[0][0],
-                who_chose_name: answers[0][1],
-                other_chose: answers[0][2],
-                is_first: transformBoolean(answers[0][3]),
-                owner: answers[1][0],
-                other_owner: answers[1][1],
-                personality: answers[2][1],
-                how_long_with: answers[1][2] + answers[1][3],
-                other_pets: transformBoolean(answers[1][4]),
-                age_got: answers[2][0],
-                neutered: transformBoolean(answers[3][0]),
-                months_neutered: answers[3][1],
-                breed: answers[3][2],
-                which_breed: answers[3][3],
-                where_got: answers[4][0],
-                other_got: answers[4][1],
-                price: answers[5][0],
-                characteristics_keep: answers[7][0],
-                what_liked_most: answers[7][1],
-                didnt_like: answers[7][2],
-                vet: transformBoolean(answers[8][0]),
-                vet_times: answers[8][1],
-                vet_reasons: answers[8][2],
-                stop_living_with: answers[9][0],
-                age_at_time: answers[9][1],
-                why_stopped: answers[9][2],
-                another_dog: transformBoolean(answers[9][3]),
-                another_dog_why: answers[9][4]
+                who_chose_name: answers[1][0],
+                other_chose: answers[1][1],
+                is_first: transformBoolean(answers[2][0]),
+                owner: answers[3][0],
+                other_owner: answers[3][1],
+                personality: answers[7][0],
+                how_long_with: answers[4][0] + ' ' + answers[4][1],
+                other_pets: transformBoolean(answers[5][0]),
+                age_got: answers[6][0],
+                neutered: transformBoolean(answers[8][0]),
+                months_neutered: answers[8][1] + ' ' + answers[8][2],
+                breed: answers[9][0],
+                which_breed: answers[9][1],
+                where_got: answers[10][0],
+                other_got: answers[10][1],
+                price: answers[11][0],
+                characteristics_keep: answers[13][0],
+                what_liked_most: answers[14][0],
+                didnt_like: answers[15][0],
+                vet: transformBoolean(answers[16][0]),
+                vet_times: answers[16][1],
+                vet_reasons: answers[16][1],
+                stop_living_with: answers[17][0],
+                age_at_time: answers[18][0] + ' ' + answers[18][1],
+                why_stopped: answers[19][0],
+                another_dog: transformBoolean(answers[20][0]),
+                why: answers[20][1]
             })
         })
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
-            window.location.href = '/end';
         })
         .catch(error => {
             console.error('Error:', error);
@@ -532,29 +563,48 @@
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
-                child_company: transformBoolean(answers[6][0]),
-                adult_company: transformBoolean(answers[6][1]),
-                appearance: transformBoolean(answers[6][2]),
-                dog_company: transformBoolean(answers[6][3]),
-                teach_responsibility: transformBoolean(answers[6][4]),
-                friends: transformBoolean(answers[6][5]),
-                protection: transformBoolean(answers[6][6]),
-                help_old_owner: transformBoolean(answers[6][7]),
-                save_life: transformBoolean(answers[6][8]),
-                cuteness: transformBoolean(answers[6][9]),
-                gift: transformBoolean(answers[6][10]),
-                other: transformBoolean(answers[6][11])
+                child_company: answers[12][0],
+                adult_company: answers[12][1],
+                appearance: answers[12][2],
+                dog_company: answers[12][3],
+                teach_responsibility: answers[12][4],
+                friends: answers[12][5],
+                protection: answers[12][6],
+                help_old_owner: answers[12][7],
+                save_life: answers[12][8],
+                cuteness: answers[12][9],
+                gift: answers[12][10],
+                other: answers[12][11]
             })
         })
         .then(response => response.json())
         .then(data => {
             console.log('Success:', data);
-            window.location.href = '/end';
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+
+        fetch('/otherPet', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify({
+                dogs: answers[5][1],
+                cats: answers[5][2]
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log("Success:", data);
+            //window.location.href = '/end';
         })
         .catch(error => {
             console.error('Error:', error);
         });
     }
+
 
     renderQuestions();
 </script>

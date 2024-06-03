@@ -1,10 +1,3 @@
-/**
- * HadDogForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
-
 module.exports = {
 
   attributes: {
@@ -25,20 +18,18 @@ module.exports = {
       type: 'string',
       maxLength: 50,
     },
+    other_owner:{
+      type: 'string',
+      maxLength: 50
+    },
     how_long_with: {
       type: 'string',
     },
     is_first: {
       type: 'boolean',
     },
-    other_pets: {
-      type: 'boolean'
-    },
-    dogs: {
-      type: 'number'
-    },
-    cats: {
-      type: 'number'
+    id_other_pet: {
+      model: 'OtherPet'
     },
     age_got: {
       type: 'string'
@@ -55,12 +46,15 @@ module.exports = {
     },
     which_breed: {
       type: 'string',
-      //required:true,
       maxLength: 100,
     },
     where_got: {
       type: 'string',
       maxLength: 150
+    },
+    other_got: {
+      type: 'string',
+      maxLength: 50
     },
     price: {
       type: 'string'
@@ -75,6 +69,10 @@ module.exports = {
       type: 'string',
       maxLength: 50
     },
+    other_chose: {
+      type: 'string',
+      maxLength: 50
+    },
     what_liked_most: {
       type: 'string'
     },
@@ -84,6 +82,9 @@ module.exports = {
     vet: {
       type: 'boolean'
     },
+    vet_times: {
+      type: 'number'
+    },
     vet_reasons: {
       type: 'string'
     },
@@ -91,7 +92,7 @@ module.exports = {
       type: 'string'
     },
     age_at_time: {
-      type: 'number',
+      type: 'string',
     },
     why_stopped: {
       type: 'string'
@@ -102,20 +103,6 @@ module.exports = {
     why: {
       type: 'string'
     },
-
-    //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗
-    //  ╠═╝╠╦╝║║║║║ ║ ║╚╗╔╝║╣ ╚═╗
-    //  ╩  ╩╚═╩╩ ╩╩ ╩ ╩ ╚╝ ╚═╝╚═╝
-
-
-    //  ╔═╗╔╦╗╔╗ ╔═╗╔╦╗╔═╗
-    //  ║╣ ║║║╠╩╗║╣  ║║╚═╗
-    //  ╚═╝╩ ╩╚═╝╚═╝═╩╝╚═╝
-
-
-    //  ╔═╗╔═╗╔═╗╔═╗╔═╗╦╔═╗╔╦╗╦╔═╗╔╗╔╔═╗
-    //  ╠═╣╚═╗╚═╗║ ║║  ║╠═╣ ║ ║║ ║║║║╚═╗
-    //  ╩ ╩╚═╝╚═╝╚═╝╚═╝╩╩ ╩ ╩ ╩╚═╝╝╚╝╚═╝
 
   },
 
