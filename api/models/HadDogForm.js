@@ -92,7 +92,7 @@ module.exports = {
       type: 'string'
     },
     age_at_time: {
-      type: 'string',
+      type: 'string'
     },
     why_stopped: {
       type: 'string'
