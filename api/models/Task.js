@@ -1,13 +1,12 @@
-/**
- * Task.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
-
 module.exports = {
   tableName: "tasks",
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     title: {
       type: "string",
       required: true,
@@ -33,5 +32,11 @@ module.exports = {
       defaultsTo: "others",
     },
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuuidv4();
+    return proceed();
+  }
+  
 };
 

@@ -1,6 +1,12 @@
 module.exports = {
 
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     id_user: {
       model: 'User',
       //required: true
@@ -105,6 +111,11 @@ module.exports = {
     },
 
   },
+  
+  beforeCreate: async (values, proceed) => {
+    values.id = uuuidv4();
+    return proceed();
+  }
 
 };
 

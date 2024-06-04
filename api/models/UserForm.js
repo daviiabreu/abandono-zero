@@ -1,13 +1,12 @@
-/**
- * UserForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
-
 module.exports = {
   tableName: 'userForms',
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     age: {
       type: 'number',
     },
@@ -56,4 +55,10 @@ module.exports = {
       maxLength: 50,
     }
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuuidv4();
+    return proceed();
+  }
+  
 };
