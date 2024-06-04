@@ -20,6 +20,9 @@ module.exports.routes = {
   'GET /userForms/:id': 'UserFormsController.getById',
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
+  
+  'GET /userForms/showAllResponses': 'UserFormsController.showAllResponses',
+  'GET /telaAdm': 'UserFormsController.renderPage',
 
   //UsersController
   "POST /users": "UsersController.create",
