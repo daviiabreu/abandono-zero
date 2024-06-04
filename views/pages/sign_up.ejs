@@ -226,17 +226,24 @@
     const emailAddress = document.getElementById('email').value;
     const password = document.getElementById('password').value;
     const passwordConfirmation = document.getElementById('passwordConfirmation').value;
-  
-    // Valida se o email tem um formato válido
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(emailAddress)) {
-      alert("Formato de email inválido.");
-      return;
-    }
 
-    if (password !== passwordConfirmation) {
-      alert("Senhas diferentes");
+    var erro;
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if(!emailAddress || !password || !passwordConfirmation){
+      erro = "Por favor, preencha todos os campos para continuar!";
+    } else if (!emailRegex.test(emailAddress)) {
+      erro = "Formato de email inválido.";
       return;
+    } else if (password !== passwordConfirmation) {
+      erro = "Senhas diferentes";
+      return;
+    } else if (password.length < 6){
+      erro = 'A senha deve conter no mínimo 6 caracteres';
+      return;
+    } else {
+      erro = 'Tente novamente mais tarde.'
     }
 
     const emailequal = document.getElementById("email").value;
@@ -245,27 +252,25 @@
       return;
     }
 
-    if (password.length < 6){
-      alert('A senha deve conter no mínimo 6 caracteres');
-      return;
-    }
-
-    // Envia uma solicitação POST para adicionar um novo usuário
-    fetch('/authCadastro', {
+    const response = await fetch('/authCadastro', {
       method: 'POST',
-      headers: {'Content-Type': 'application/json',},
+      headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({
         emailAddress: emailAddress,
         password: password
       })
-    })
-      .then(response => response.json())
-      .then((data) => {
-        alert("Usuário criado com sucesso!");
-        localStorage.setItem('user', JSON.stringify(data.user));
-        window.location.href = "/formsresenha";
-      })
-      .catch((error) => console.error("Error adding user:", error));
     });
+
+    if (response.ok){
+      const data = await response.json();
+      alert("Usuário criado com sucesso!");
+      localStorage.setItem('user', JSON.stringify(data.user));
+      window.location.href = "/formsresenha";
+    } else {
+      const errorMessage = 'Erro ao criar usuário.' + ' ' + erro;
+      alert(errorMessage);
+    }
+
+  });
 
 </script>
