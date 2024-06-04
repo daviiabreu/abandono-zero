@@ -16,6 +16,17 @@ module.exports = {
         }
       },
 
+      // showResponses: async function(req, res) {
+      //   try {
+      //     const hadDogForms = await HadDogForm.find();
+      //     return res.view('pages/telaAdm', {
+      //       hadDogForms: hadDogForms
+      //     });
+      //   } catch (err) {
+      //     return res.serverError(err);
+      //   }
+      // },
+
       getById: async function (req, res) {
         HadDogForm.findOne({id: req.paramns.id}).exec(function (err, hadDogForm){
             if (err) return res.serverError(err);
