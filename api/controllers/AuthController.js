@@ -40,6 +40,19 @@ module.exports = {
           console.log(erro);
           return res.status(500).json({erro: erro.message});
         }
+    },
+
+    forgotPassword: async function (req, res){
+        const authorization = auth.getAuth();
+        auth.sendPasswordResetEmail(authorization, req.body.email)
+        .then(() => {
+            console.log("Email Sent!");
+        })
+        .catch((error) => {
+            console.log(`${error.code}: ${error.message}`);
+        })
+        
+
     }
     
 };

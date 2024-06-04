@@ -18,10 +18,12 @@ module.exports.routes = {
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
   '/end': { view: 'pages/end' },
+  '/forgotPassword': { view: 'pages/forgotPassword' },
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',
   'POST /authCadastro': 'AuthController.emailCadastro',
+  'POST /authForget': 'AuthController.forgotPassword',
 
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
