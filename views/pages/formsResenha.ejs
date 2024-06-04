@@ -52,4 +52,29 @@
                 break;
         }
     }
+    function submitAnswers() {
+            const formData = {
+                nomeCachorro: document.getElementById('nomeCachorro').value,
+                sexoCachorro: document.getElementById('sexoCachorro').value,
+                pertence: document.getElementById('pertence').value,
+                castrado: document.getElementById('castrado').value
+            };
+            fetch('/has_dog_form', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Success:', data);
+            })
+            .catch((error) => {
+                console.error('Error:', error);
+            });
+        }
+
+        renderQuestions();
+
 </script>

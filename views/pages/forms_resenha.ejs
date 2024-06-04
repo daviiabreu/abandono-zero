@@ -121,6 +121,18 @@
             }
         }
 
+        function changePage(){
+            if (answers[3][0] == "Tenho cachorro"){
+                window.location.href = '/forms-presente';
+            } else if (answers[3][0] == "Já tive cachorro"){
+                window.location.href = '/formspast';
+            } else if (answers[3][0] == "Quero ter cachorro"){
+                window.location.href = '/forms-future';
+            }else {
+                window.location.href = '/nullform';
+            }
+        }
+
         //Função que organiza e guarda os dados no banco de dados.
         function submitAnswers() {
 
@@ -150,6 +162,7 @@
             .then(response => response.json())
             .then(data => {
                 console.log('Success:', data);
+                changePage();
                 
             })
             .catch((error) => {
