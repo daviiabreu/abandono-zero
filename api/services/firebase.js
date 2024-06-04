@@ -9,9 +9,9 @@ const firebaseConfig = {
     messagingSenderId: "1008941082765",
     appId: "1:1008941082765:web:f32e37c850c0cffec89ac4",
     measurementId: "G-XJ3DJK1MWT"
-  };
+};
 
-  // Initialize Firebase
+// Initialize Firebase
 firebase.initializeApp(firebaseConfig);
 
 module.exports = firebase;
