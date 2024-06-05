@@ -10,6 +10,8 @@ module.exports = {
 
           // Atualizar o corpo da solicitação com o número de telefone formatado
           req.body.phone = formattedNumber;
+          const userId = await sails.helpers.getUserId(req.headers.authorization);
+          req.body.user_id = userId;
 
           // Criar o contato com o número de telefone formatado
           const contact = await Contact.create(req.body).fetch();

@@ -2,7 +2,7 @@
 module.exports = {
   create: async function (req, res) {
     try {
-      req.body.id = await sails.helpers.getUserId(req.headers.token);
+      req.body.id = await sails.helpers.getUserId(req.headers.authentication);
       const user = await User.create(req.body).fetch();
       return res.json(user);
     } catch (err) {

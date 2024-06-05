@@ -15,6 +15,7 @@ module.exports.routes = {
   'POST /authLogin': 'AuthController.emailLogin',
   'POST /authCadastro': 'AuthController.emailCadastro',
   'POST /authForget': 'AuthController.forgotPassword',
+  'POST /authValidation': 'AuthController.verifyLogin',
 
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
