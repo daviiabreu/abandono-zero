@@ -7,7 +7,9 @@
 
 require('../services/firebase');
 const auth = require('firebase/auth');
-const { default: firebase } = require('firebase/compat/app');
+const { firebase, admin } = require('firebase/compat/app');
+
+
 
 module.exports = {
     emailLogin: async function (req, res){
@@ -51,8 +53,6 @@ module.exports = {
         .catch((error) => {
             console.log(`${error.code}: ${error.message}`);
         })
-        
-
     }
     
 };
