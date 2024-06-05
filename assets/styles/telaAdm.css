@@ -1,0 +1,23 @@
+/* Define a estrutura principal da tela de administração */
+.admin {
+    height: 100%;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 12vh;
+    background-color: rgba(151, 136, 232, 0.533); /* Adiciona fundo branco */
+  }
+  
+  /* Área de conteúdo principal */
+  .admin_content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: auto;
+    padding: 20px;
+    background-color: #7681D3 /* Adiciona fundo branco */
+  }
+  

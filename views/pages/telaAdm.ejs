@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <title>Tela de Administração</title>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <link href="styles/telaAdm.css" rel="stylesheet">
+<body class="admin">
+  
+  <div class="admin_header">
+    <h1>Tela de relatório</h1>  
+  </div>
+
+  <div class="admin_content">
+    <div id="chart-year"></div>
+    <button id="showJsonButton" class="admin_button">Baixar JSON dos Dados</button>
+  </div>
+
+  <div class="admin_footer">
+  </div>
+
+  <script>
+    var options = {
+      series: [{
+        data: [
+          { x: 'User Forms', y: <%= userForms.length %> },
+          { x: 'Had Dog Forms', y: <%= hadDogForms.length %> },
+          { x: 'Has Dog Forms', y: <%= hasDogForms.length %> },
+          { x: 'Never Had Forms', y: <%= neverHadForms.length %> },
+          { x: 'Dont Want Dog Forms', y: <%= dontWantForms.length %> }
+        ]
+      }],
+      chart: {
+        id: 'barYear',
+        height: 400,
+        width: '300%',
+        type: 'bar'
+      },
+      plotOptions: {
+        bar: {
+          distributed: true,
+          horizontal: true,
+          barHeight: '75%',
+          dataLabels: {
+            position: 'bottom'
+          }
+        }
+      },
+      dataLabels: {
+        enabled: true,
+        textAnchor: 'start',
+        style: {
+          colors: ['#fff']
+        },
+        formatter: function (val, opt) {
+          return opt.w.globals.labels[opt.dataPointIndex]
+        },
+        offsetX: 0,
+        dropShadow: {
+          enabled: true
+        }
+      },
+      colors: ['#00E396', '#0090FF', '#FEB019', '#FF4560', '#775DD0'],
+      states: {
+        normal: {
+          filter: {
+            type: 'desaturate'
+          }
+        },
+        active: {
+          allowMultipleDataPointsSelection: true,
+          filter: {
+            type: 'darken',
+            value: 1
+          }
+        }
+      },
+      tooltip: {
+        x: {
+          show: false
+        },
+        y: {
+          title: {
+            formatter: function (val, opts) {
+              return opts.w.globals.labels[opts.dataPointIndex]
+            }
+          }
+        }
+      },
+      title: {
+        text: 'Respostas por Formulário',
+        offsetX: 15
+      },
+      subtitle: {
+        text: '(Clique na barra para ver detalhes)',
+        offsetX: 15
+      },
+      yaxis: {
+        labels: {
+          show: false
+        }
+      }
+    };
+
+    var chart = new ApexCharts(document.querySelector("#chart-year"), options);
+    chart.render();
+
+    document.getElementById('showJsonButton').addEventListener('click', function() {
+      fetch('/userForms/showAllResponses')
+        .then(response => response.json())
+        .then(data => {
+          // Criar um arquivo JSON temporário
+          var jsonData = JSON.stringify(data, null, 2);
+          var blob = new Blob([jsonData], { type: 'application/json' });
+          var url = window.URL.createObjectURL(blob);
+
+          // Criar um link de download
+          var link = document.createElement('a');
+          link.href = url;
+          link.download = 'formularios.json';
+
+          // Disparar um clique no link para iniciar o download
+          link.click();
+        })
+        .catch(error => {
+          console.error('Erro ao obter os dados dos formulários:', error);
+        });
+    });
+  </script>
+
+</body>
+</html>
