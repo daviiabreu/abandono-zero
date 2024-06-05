@@ -8,7 +8,7 @@ module.exports = {
 
 
   inputs: {
-    input: {
+    webToken: {
       type: 'string',
       required: true,
       description: "JWT"
@@ -27,7 +27,7 @@ module.exports = {
 
   fn: async function (inputs) {
     const { admin } = require('../services/firebase');
-    const idToken = inputs.input;
+    const idToken = inputs.webToken;
       if (!idToken) {
         throw "No token provided!";
       }

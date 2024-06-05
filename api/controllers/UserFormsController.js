@@ -8,11 +8,12 @@
 module.exports = {
   
   create: async function(req, res) {
-    sails.log(req.body)
+    sails.log(req.body);
+    sails.log(req.headers);
     try {
-      const jwt = localStorage.getItem("user");
+      const jwt = req.headers.authorization;
       req.body.id = await sails.helpers.getUserId(jwt);
-      const newUserForm = await UserForm.create(req.body).fetch();document.getLocal
+      const newUserForm = await UserForm.create(req.body).fetch();
       return res.json({ message: "User form created successfully", userForm: newUserForm });
     } catch (err) {
       return res.serverError(err);
