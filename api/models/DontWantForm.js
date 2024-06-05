@@ -1,15 +1,16 @@
-/**
- * DontWantForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
   tableName: 'dont_want_forms',
 
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     id_users: {
       model: 'User',
     },
@@ -18,5 +19,10 @@ module.exports = {
     },
 
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
 
 };
