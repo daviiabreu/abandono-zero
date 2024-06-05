@@ -38,7 +38,7 @@ const RESPONSE = {
 describe("NeverHadFormsController", () => {
   it("Deve criar o formulário com sucesso", async () => {
 
-    const databaseStub = mockAsync(NeverHadForm, "create", NEVERHADFORM);
+    const databaseStub = mockAsync(NeverHadForm, "create", true);
     const req = {
       body: NEVERHADFORM,
     };
@@ -84,6 +84,19 @@ describe("NeverHadFormsController", () => {
 
     assert.strictEqual(databaseStub.calledOnce, true);
     assert.deepStrictEqual(result, true);
+  });
+
+  it("Deve deletar uma linha da tabela no banco de dados", async() => {
+    const databaseStub = mockAsync(NeverHadForm, "destroyOne", true);
+    const req = {
+      params: {
+        id: "e0d4b6ab-039c-4dbf-b780-f1de4a32201a"
+      }
+    }
+    const result = await controller.delete(req, RESPONSE);
+
+    assert.strictEqual(databaseStub.calledOnce, true);
+    assert.deepStrictEqual(result, {message: "Why_dog entry deleted successfully"});
   })
 
 
