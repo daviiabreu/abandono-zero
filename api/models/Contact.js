@@ -1,3 +1,5 @@
+const { v4: uuidv4 } = require('uuid');
+
 module.exports = {
 
   attributes: {
@@ -20,14 +22,14 @@ module.exports = {
       maxLength: 150,
     },
     phone: {
-      type: 'number',
+      type: 'string',
       unique: true,
     },
 
   },
 
   beforeCreate: async (values, proceed) => {
-    values.id = uuuidv4();
+    values.id = uuidv4();
     return proceed();
   }
 

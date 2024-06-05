@@ -1,9 +1,4 @@
-/**
- * HasDogForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
@@ -91,7 +86,7 @@ module.exports = {
   },
 
   beforeCreate: async (values, proceed) => {
-    values.id = uuuidv4();
+    values.id = uuidv4();
     return proceed();
   }
 

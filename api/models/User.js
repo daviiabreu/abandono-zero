@@ -1,3 +1,5 @@
+const { v4: uuidv4 } = require('uuid');
+
 module.exports = {
 
   tableName : 'users',
@@ -27,6 +29,11 @@ module.exports = {
       defaultsTo: false,
     },
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
 
 };
 
