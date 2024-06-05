@@ -1,13 +1,14 @@
-/**
- * NeverHadForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
   
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     id_user: {
       model: 'User',
       //required: true
@@ -65,4 +66,10 @@ module.exports = {
       type: 'number',
     },
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
+
 };
