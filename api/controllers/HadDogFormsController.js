@@ -9,11 +9,14 @@ module.exports = {
   
     create: async (req, res) => {
         try {
+          const userId = await sails.helpers.getUserId(req.headers.authorization);
+          req.body.user_id = userId;
           const hadDogForm = await HadDogForm.create(req.body).fetch();
           return res.json(hadDogForm);
         } catch (err) {
           return res.serverError(err);
         }
+        
       },
 
       // showResponses: async function(req, res) {
