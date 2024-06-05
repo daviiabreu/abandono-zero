@@ -238,14 +238,20 @@
         emailAddress: emailAddress,
         password: password
       })
-    })
-    const result = await response.json();
-    if(result){
-      localStorage.setItem('user', result);
-      window.location.href = '/formsresenha';
-    }else {
-      alert('Email ou senha incorretos!');
-    }
-    alert(result.message);
+    }).then(response => response.json())
+      .then(data => {
+        console.log(data);
+        
+        if (data.user){
+          // Store user information in localStorage
+          localStorage.setItem('user', JSON.stringify(data.user));
+          // Redireciona para a página
+          window.location.href = '/formsresenha';
+
+        } else {
+          alert('Email ou senha incorretos!')
+        }
+      })
+      .catch(error => console.error('Error adding user:', error));
   })
 </script>

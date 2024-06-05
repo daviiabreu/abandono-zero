@@ -1,9 +1,4 @@
-/**
- * AuthController
- *
- * @description :: Server-side actions for handling incoming requests.
- * @help        :: See https://sailsjs.com/docs/concepts/actions
- */
+
 require('../services/firebase');
 const auth = require('firebase/auth');
 const { default: firebase } = require('firebase/compat/app');

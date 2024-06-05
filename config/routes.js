@@ -38,7 +38,7 @@ module.exports.routes = {
   "GET /contact": "ContactsController.list",
   "GET /contact/id/:id": "ContactsController.getById",
   "PUT /contact/:id_users": "ContactsController.updatePhone",
-  'GET /format-phone-number': 'UserController.formatPhoneNumber',
+  //'GET /format-phone-number': 'UserController.formatPhoneNumber',
 
   //HasDogFormsController
   'POST /has_dog_form': 'HasDogFormController.create',
