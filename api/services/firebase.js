@@ -1,6 +1,9 @@
 const firebase = require('firebase/app');
 require('firebase/auth');
 
+const admin = require('firebase-admin');
+const serviceAccount = require("./serviceAccountKey.json");
+
 const firebaseConfig = {
     apiKey: "AIzaSyCRGKef7xpvapCi46BKV618tIW604H6om0",
     authDomain: "abandono-zer0.firebaseapp.com",
@@ -13,5 +16,8 @@ const firebaseConfig = {
 
 // Initialize Firebase
 firebase.initializeApp(firebaseConfig);
+admin.initializeApp({
+  credential: admin.credential.cert(serviceAccount),
+});
 
-module.exports = firebase;
+module.exports = { firebase, admin };
