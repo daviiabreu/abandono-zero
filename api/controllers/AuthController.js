@@ -29,9 +29,9 @@ module.exports = {
     
         try{
           const result = await auth.createUserWithEmailAndPassword(auth.getAuth(),emailAddress, password);
-          const user = result.user;
+          const idToken = result._tokenResponse.idToken;
     
-          return res.json({user});
+          return res.json(idToken);
         } catch(erro){
           console.log(erro);
           return res.status(500).json({erro: erro.message});
@@ -47,6 +47,19 @@ module.exports = {
         .catch((error) => {
             console.log(`${error.code}: ${error.message}`);
         })
+    },
+
+    verifyLogin: async function(req, res){
+        const token = req.body.token;
+        try{
+            const id = await sails.helpers.getUserId(token);
+            if(!id){
+                res.sendStatus(403);
+            }
+            return id
+        } catch(error){
+            res.sendStatus(403);
+        }
     }
     
 };

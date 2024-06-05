@@ -261,15 +261,25 @@
       })
     });
 
-    if (response.ok){
-      const data = await response.json();
+      const result = await response.json();
       alert("Usuário criado com sucesso!");
-      localStorage.setItem('user', JSON.stringify(data.user));
+      localStorage.setItem('user', result);
       window.location.href = "/formsresenha";
-    } else {
-      const errorMessage = 'Erro ao criar usuário.' + ' ' + erro;
-      alert(errorMessage);
-    }
+
+      const addToDB = await fetch('/users', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        token: result
+      },
+      body: JSON.stringify({
+        emailAddress: emailAddress,
+        password: password,
+        isAdmin: false
+      })
+    });
+
+    const adicionaDB = await addToDB.json();
 
   });
 
