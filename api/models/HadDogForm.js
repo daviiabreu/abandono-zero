@@ -115,8 +115,12 @@ module.exports = {
   },
   
   beforeCreate: async (values, proceed) => {
-    values.id = uuidv4();
-    return proceed();
+    try {
+      values.id = uuidv4();
+      return proceed();
+    } catch (err) {
+      return proceed(err);
+    }
   }
 
 };
