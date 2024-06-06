@@ -11,6 +11,9 @@ describe('DontWantFormsController', () => {
         const databaseStub = mockAsync(DontWantForm, "create", true);
         const req = {
             body: REASON,
+            headers: {
+                authorization:"fff"
+            }
         };
 
         //act   
