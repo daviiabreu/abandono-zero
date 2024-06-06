@@ -12,7 +12,7 @@ module.exports = {
         req.body.reason = await sails.helpers.toLowerCase(req.body.reason);
       }
       
-      const dontWantForm = await DontWantForm.create(req.body).fetch();
+      const dontWantForm = await DontWantForm.create(req.body)/*.fetch()*/;
       return res.json(dontWantForm);
 
     } catch (err) {
