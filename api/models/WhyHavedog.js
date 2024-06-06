@@ -37,7 +37,7 @@ module.exports = {
   },
 
   beforeCreate: async (values, proceed) => {
-    values.id = uuidv4();
+    values.id = uuuidv4();
     return proceed();
   }
 
