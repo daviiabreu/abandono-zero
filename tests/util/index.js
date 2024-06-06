@@ -19,6 +19,11 @@ const REASON = {
   why: "Tenho alergia a pelos de cachorro.",
 };
 
+const USER = {
+  id: "cce825bf-09d5-4c8e-a9be-9f4f4a9dba5a",
+  phoneNumber: "99999999999",
+};
+
 module.exports = {
   mockAsync,
   RESPONSE,
