@@ -10,7 +10,11 @@
     "@sailshq/socket.io-redis": "^6.1.2",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
+<<<<<<< HEAD
     "firebase": "^10.12.2",
+=======
+    "firebase": "^10.12.1",
+>>>>>>> 8b9fcfd825147eb1b41094aa7e730ee3c1dae07d
     "firebase-admin": "^12.1.1",
     "grunt": "1.0.4",
     "sails": "^1.5.10",
