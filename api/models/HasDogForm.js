@@ -32,9 +32,8 @@ module.exports = {
       type: 'string',
       maxLength: 150
     },
-    other_pets: {
-      type: 'string',
-      maxLength: 150
+    id_other_pet: {
+      model: 'otherPet'
     },
     dog_age: {
       type: 'string',
