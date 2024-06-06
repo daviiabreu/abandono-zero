@@ -155,7 +155,8 @@
             fetch('/userForms', {
                 method: 'POST',
                 headers: {
-                    'Content-Type': 'application/json'
+                    'Content-Type': 'application/json',
+                    Authorization: localStorage.getItem('user')
                 },
                 body: JSON.stringify(formData)
             })

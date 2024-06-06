@@ -1,13 +1,14 @@
-/**
- * HasDogForm.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     name: {
       type: 'string',
       maxLength: 50,
@@ -82,21 +83,12 @@ module.exports = {
       maxLength: 150
     },
 
-    //  ╔═╗╦═╗╦╔╦╗╦╔╦╗╦╦  ╦╔═╗╔═╗
-    //  ╠═╝╠╦╝║║║║║ ║ ║╚╗╔╝║╣ ╚═╗
-    //  ╩  ╩╚═╩╩ ╩╩ ╩ ╩ ╚╝ ╚═╝╚═╝
-
-
-    //  ╔═╗╔╦╗╔╗ ╔═╗╔╦╗╔═╗
-    //  ║╣ ║║║╠╩╗║╣  ║║╚═╗
-    //  ╚═╝╩ ╩╚═╝╚═╝═╩╝╚═╝
-
-
-    //  ╔═╗╔═╗╔═╗╔═╗╔═╗╦╔═╗╔╦╗╦╔═╗╔╗╔╔═╗
-    //  ╠═╣╚═╗╚═╗║ ║║  ║╠═╣ ║ ║║ ║║║║╚═╗
-    //  ╩ ╩╚═╝╚═╝╚═╝╚═╝╩╩ ╩ ╩ ╩╚═╝╝╚╝╚═╝
-
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
 
 };
 

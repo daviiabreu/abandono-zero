@@ -8,6 +8,8 @@
 module.exports = {
     create: async (req, res) => {
       try {
+        const userId = await sails.helpers.getUserId(req.headers.authorization);
+        req.body.user_id = userId;
         const whyHaveDog = await WhyHaveDog.create(req.body).fetch();
         return res.json(whyHaveDog);
       } catch (err) {

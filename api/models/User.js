@@ -1,14 +1,15 @@
-/**
- * User.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
   tableName : 'users',
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     emailAddress: {
       type: 'string',
       required: true,
@@ -29,6 +30,10 @@ module.exports = {
     },
   },
 
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
 
 };
 
