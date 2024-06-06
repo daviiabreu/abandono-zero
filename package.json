@@ -24,6 +24,11 @@
     "eslint": "5.16.0",
     "mocha": "^10.4.0",
     "sinon": "^18.0.0",
+    "supertest": "^7.0.0",
+    "assert": "^2.1.0",
+    "eslint": "5.16.0",
+    "mocha": "^10.4.0",
+    "sinon": "^18.0.0",
     "supertest": "^7.0.0"
   },
   "scripts": {
