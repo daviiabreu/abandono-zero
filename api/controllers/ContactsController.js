@@ -1,19 +1,24 @@
-/**
- * ContractsController.js
- *
- * @description :: Server-side actions for handling incoming requests.
- * @help        :: See https://sailsjs.com/docs/concepts/actions
- */
-
 module.exports = {
   
     create: async function (req, res) {
-        try {
+      try {
+          const phoneNumber = req.body.phone;
+          // Invocar o helper para formatar o número de telefone
+          const formattedNumber = await sails.helpers.formatNumber.with({
+              phoneNumber: phoneNumber
+          });
+
+          // Atualizar o corpo da solicitação com o número de telefone formatado
+          req.body.phone = formattedNumber;
+          const userId = await sails.helpers.getUserId(req.headers.authorization);
+          req.body.user_id = userId;
+
+          // Criar o contato com o número de telefone formatado
           const contact = await Contact.create(req.body).fetch();
           return res.json(contact);
-        } catch (err) {
+      } catch (err) {
           return res.serverError(err);
-        }
+      }
     },
     list: async (req, res) => {
         const contact = await Contact.find();
@@ -33,21 +38,6 @@ module.exports = {
             if (err) return res.serverError(err);
             return res.json({ message: "Senha atualizada"});
         });
-    },
-    formatPhoneNumber: async function (req, res) {
-        try {
-          // Supondo que o número de telefone seja passado como um parâmetro da solicitação
-          const phoneNumber = req.param('phoneNumber');
-    
-          // Invocar o helper
-          const formattedNumber = await sails.helpers.formatPhoneNumber.with({
-            phoneNumber: phoneNumber
-          });
-    
-          return res.json({ formattedNumber: formattedNumber });
-        } catch (err) {
-          return res.serverError(err.message);
-        }
-      }
+    }
 };
 

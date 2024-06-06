@@ -375,6 +375,7 @@
             inputElement.id = option.id;
             inputElement.checked = answers[currentPage][index].includes(option.id);
             inputElement.onchange = (e) => {
+                index += 2;
                 if (e.target.checked) {
                     answers[currentPage][index] = true;
                 } else {
@@ -496,7 +497,7 @@
     function validatePage() {
         const currentPageQuestions = questions[currentPage];
         for (let i = 0; i < currentPageQuestions.length; i++) {
-            if (!answers[currentPage][i] || answers[currentPage][i].length === 0) {
+            if ((!answers[currentPage][i] || answers[currentPage][i].length === 0) && currentPage != 12) {
                 return false;
             }
         }
@@ -577,18 +578,18 @@
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
-                child_company: answers[12][0],
-                adult_company: answers[12][1],
-                appearance: answers[12][2],
-                dog_company: answers[12][3],
-                teach_responsibility: answers[12][4],
-                friends: answers[12][5],
-                protection: answers[12][6],
-                help_old_owner: answers[12][7],
-                save_life: answers[12][8],
-                cuteness: answers[12][9],
-                gift: answers[12][10],
-                other: answers[12][11]
+                child_company: answers[12][2],
+                adult_company: answers[12][3],
+                appearance: answers[12][4],
+                dog_company: answers[12][5],
+                teach_responsibility: answers[12][6],
+                friends: answers[12][7],
+                protection: answers[12][8],
+                help_old_owner: answers[12][9],
+                save_life: answers[12][10],
+                cuteness: answers[12][11],
+                gift: answers[12][12],
+                other: answers[12][13]
             })
         })
         .then(response => response.json())

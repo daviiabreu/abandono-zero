@@ -8,11 +8,14 @@ module.exports.routes = {
   '/forms-future' : { view: 'pages/forms-future' },
   '/forms-presente' : { view: 'pages/formsPresente' },
   '/end': { view: 'pages/end' },
+  '/forgotPassword': { view: 'pages/forgotPassword' },
   '/check': { view: 'pages/check_forms'},
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',
   'POST /authCadastro': 'AuthController.emailCadastro',
+  'POST /authForget': 'AuthController.forgotPassword',
+  'POST /authValidation': 'AuthController.verifyLogin',
 
   //UserFormsController
   'POST /userForms': 'UserFormsController.create',
@@ -36,7 +39,7 @@ module.exports.routes = {
   "GET /contact": "ContactsController.list",
   "GET /contact/id/:id": "ContactsController.getById",
   "PUT /contact/:id_users": "ContactsController.updatePhone",
-  'GET /format-phone-number': 'UserController.formatPhoneNumber',
+  //'GET /format-phone-number': 'UserController.formatPhoneNumber',
 
   //HasDogFormsController
   'POST /has_dog_form': 'HasDogFormController.create',

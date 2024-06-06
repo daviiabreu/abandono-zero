@@ -1,13 +1,14 @@
-/**
- * Contact.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
+const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     id_users: {
       model: 'User',
       //required: true,
@@ -21,11 +22,16 @@ module.exports = {
       maxLength: 150,
     },
     phone: {
-      type: 'number',
+      type: 'string',
       unique: true,
     },
 
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuidv4();
+    return proceed();
+  }
 
 };
 
