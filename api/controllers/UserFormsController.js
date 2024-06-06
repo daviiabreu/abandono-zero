@@ -56,7 +56,6 @@ module.exports = {
       }
     },
     
-
   getAll: async function(req, res) {
     try {
       const userForms = await UserForm.find();
