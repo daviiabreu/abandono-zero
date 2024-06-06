@@ -1,67 +1,42 @@
 .main {
-  height: 100%;
-  width: 100vw;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  padding-top: 12vh;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
 }
 
 .main_alert {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  height: 15vh;
-  padding-right: 50px;
+  align-items: flex-start;
+  justify-content: flex-start;
 }
 
 .main_question {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  height: 15vh;
-  padding-right: 170px;
+  
 }
 
 .main_answer_box {
+  
+}
+
+.main_footer {
   display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  height: 1vh;
-  padding-right: 135px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.main_button {
+  
 }
 
 .main_navigation {
-  display: flex;
-  flex-direction: row;
-  justify-content: right;
-  align-items: right;
-  width: 100%;
-  height: 5vh;
-  padding-top: 80px;
-  padding-right: 270px;
+  
 }
 
-.head_app {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  width: calc(100% - 160px);
-  height: 15vh;
-  background: white;
-  color: black;
-  padding-left: 80px;
-  padding-right: 80px;
-}
 
-/* caixa de resposta */
+/* CAIXA DE RESPOSTA */
 .wave-group {
   position: relative;
 }
@@ -137,7 +112,6 @@
   font-size: 14px;
   color: #5264AE;
 }
-
 
 .wave-group .input:focus~label .label-char1,
 .wave-group .input:valid~label .label-char1 {
@@ -220,77 +194,5 @@
   width: 50%;
 }
 
-.button_style {
-  height: 100%;
-  width: 5vw;
-  display: flex;
-  align-items: center;
-  flex-direction: row;
-  justify-content: center;
-  padding-top: 1vh;
-  padding-left: 310px;
-}
 
-button {
-  appearance: button;
-  background-color: #1899D6;
-  border: solid transparent;
-  border-radius: 16px;
-  border-width: 0 0 4px;
-  box-sizing: border-box;
-  color: #FFFFFF;
-  cursor: pointer;
-  display: inline-block;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: .8px;
-  line-height: 20px;
-  margin: 0;
-  outline: none;
-  overflow: visible;
-  padding: 13px 19px;
-  text-align: center;
-  text-transform: uppercase;
-  touch-action: manipulation;
-  transform: translateZ(0);
-  transition: filter .2s;
-  user-select: none;
-  -webkit-user-select: none;
-  vertical-align: middle;
-  white-space: nowrap;
- }
- 
- button:after {
-  background-clip: padding-box;
-  background-color: #1CB0F6;
-  border: solid transparent;
-  border-radius: 16px;
-  border-width: 0 0 4px;
-  bottom: -4px;
-  content: "";
-  left: 0;
-  position: absolute;
-  right: 0;
-  top: 0;
-  z-index: -1;
- }
- 
- button:main, button:focus {
-  user-select: auto;
- }
- 
- button:hover:not(:disabled) {
-  filter: brightness(1.1);
- }
- 
- button:disabled {
-  cursor: auto;
- }
- 
- button:active:after {
-  border-width: 0 0 0px;
- }
- 
- button:active {
-  padding-bottom: 10px;
- }
+/* BOTÃO */

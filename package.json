@@ -20,11 +20,15 @@
     "validator": "^13.12.0"
   },
   "devDependencies": {
-    "eslint": "5.16.0"
+    "assert": "^2.1.0",
+    "eslint": "5.16.0",
+    "mocha": "^10.4.0",
+    "sinon": "^18.0.0",
+    "supertest": "^7.0.0"
   },
   "scripts": {
     "start": "NODE_ENV=production node app.js",
-    "test": "npm run lint && npm run custom-tests && echo 'Done.'",
+    "test": "node ./node_modules/mocha/bin/mocha tests/lifecycle.test.js tests/unitary/**/*.test.js",
     "lint": "./node_modules/eslint/bin/eslint.js . --max-warnings=0 --report-unused-disable-directives && echo '✔  Your .js files look good.'",
     "custom-tests": "echo \"(No other custom tests yet.)\" && echo"
   },
