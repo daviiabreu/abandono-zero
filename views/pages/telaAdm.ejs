@@ -1,38 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Tela de Administração</title>
   <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
   <link href="styles/telaAdm.css" rel="stylesheet">
+</head>
 <body class="admin">
   
-  <div class="admin_header">
-    <h1>Tela de relatório</h1>  
-  </div>
+  <header class="admin_header">
+    <h1 class="title-tela">DASHBOARD</h1>  
+  </header>
 
-  <div class="admin_content">
+  <main class="admin_content">
     <div id="chart-year"></div>
     <button id="showJsonButton" class="admin_button">Baixar JSON dos Dados</button>
-  </div>
+  </main>
 
-  <div class="admin_footer">
-  </div>
+  <footer class="admin_footer">
+  </footer>
 
+  <!-- Gráfico do Apxarts-->
   <script>
     var options = {
       series: [{
         data: [
-          { x: 'User Forms', y: <%= userForms.length %> },
-          { x: 'Had Dog Forms', y: <%= hadDogForms.length %> },
-          { x: 'Has Dog Forms', y: <%= hasDogForms.length %> },
-          { x: 'Never Had Forms', y: <%= neverHadForms.length %> },
-          { x: 'Dont Want Dog Forms', y: <%= dontWantForms.length %> }
+          { x: 'Formulário Resenha', y: <%= userForms.length %> },
+          { x: 'Já teve cachorros', y: <%= hadDogForms.length %> },
+          { x: 'Possui cachorro', y: <%= hasDogForms.length %> },
+          { x: 'Quer ter cachorro', y: <%= neverHadForms.length %> },
+          { x: 'Não quer cachorro', y: <%= dontWantForms.length %> }
         ]
       }],
       chart: {
         id: 'barYear',
         height: 400,
-        width: '300%',
-        type: 'bar'
+        width: '100%',
+        type: 'bar',
+        toolbar: {
+          show: false
+        }
       },
       plotOptions: {
         bar: {
@@ -48,17 +56,14 @@
         enabled: true,
         textAnchor: 'start',
         style: {
-          colors: ['#fff']
+          colors: ['#000']
         },
         formatter: function (val, opt) {
           return opt.w.globals.labels[opt.dataPointIndex]
         },
         offsetX: 0,
-        dropShadow: {
-          enabled: true
-        }
       },
-      colors: ['#00E396', '#0090FF', '#FEB019', '#FF4560', '#775DD0'],
+      colors: ['#6f73d2', '#6f73d2', '#6f73d2', '#6f73d2', '#6f73d2'],
       states: {
         normal: {
           filter: {
@@ -87,37 +92,49 @@
       },
       title: {
         text: 'Respostas por Formulário',
-        offsetX: 15
+        offsetX: 15,
+        style: {
+          fontSize: '24px',
+          color: '#000000' 
+        }
       },
       subtitle: {
         text: '(Clique na barra para ver detalhes)',
-        offsetX: 15
+        offsetX: 15,
+        style: {
+          fontSize: '14px',
+          color: '#000000'
+        }
       },
       yaxis: {
         labels: {
           show: false
         }
-      }
+      },
+      legend: {
+    show: false
+  }
     };
 
     var chart = new ApexCharts(document.querySelector("#chart-year"), options);
     chart.render();
 
+    //download dos arquivos em Json
     document.getElementById('showJsonButton').addEventListener('click', function() {
       fetch('/userForms/showAllResponses')
         .then(response => response.json())
         .then(data => {
-          // Criar um arquivo JSON temporário
+          // Cria um arquivo JSON temporário
           var jsonData = JSON.stringify(data, null, 2);
           var blob = new Blob([jsonData], { type: 'application/json' });
           var url = window.URL.createObjectURL(blob);
 
-          // Criar um link de download
+          // Cria um link de download
           var link = document.createElement('a');
           link.href = url;
           link.download = 'formularios.json';
 
-          // Disparar um clique no link para iniciar o download
+          // Dispara um clique no link para iniciar o download
           link.click();
         })
         .catch(error => {
