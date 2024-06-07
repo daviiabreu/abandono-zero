@@ -10,19 +10,23 @@ module.exports = {
     try {
       if (req.body.reason) {
         req.body.reason = await sails.helpers.toLowerCase(req.body.reason);
-      }
+      }      
+    
+      const userId = await sails.helpers.getUserId(req.headers.authorization);
+      req.body.user_id = userId;
 
-      const dontWantForm = await DontWantForm.create(req.body).fetch();
+      const dontWantForm = await DontWantForm.create(req.body)/*.fetch()*/;
       return res.json(dontWantForm);
+
     } catch (err) {
       return res.serverError(err);
     }
   },
 
-  getAll: async function(req, res) {
+  getAll: async function (req, res) {
     try {
       const dontWantForms = await DontWantForm.find();
-      return res.view('dontwantforms/list', { dontWantForms });
+      return res.view("dontwantforms/list", { dontWantForms });
     } catch (err) {
       return res.serverError(err);
     }

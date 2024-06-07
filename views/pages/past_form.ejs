@@ -375,6 +375,7 @@
             inputElement.id = option.id;
             inputElement.checked = answers[currentPage][index].includes(option.id);
             inputElement.onchange = (e) => {
+                index += 2;
                 if (e.target.checked) {
                     answers[currentPage][index] = true;
                 } else {
@@ -496,7 +497,7 @@
     function validatePage() {
         const currentPageQuestions = questions[currentPage];
         for (let i = 0; i < currentPageQuestions.length; i++) {
-            if (!answers[currentPage][i] || answers[currentPage][i].length === 0) {
+            if ((!answers[currentPage][i] || answers[currentPage][i].length === 0) && currentPage != 12) {
                 return false;
             }
         }
@@ -525,14 +526,71 @@
         return answer === "Sim";
     }
 
-    function submitAnswers() {   
+    async function submitAnswers() {  
+        
+        var id_why;
 
-        fetch('/had_dog_form/create', {
+        const responseWhy = await fetch('/whyDog', {
+            method: 'POST',
+            headers: ({
+                    'Content-Type': 'application/json',
+                    Authorization: localStorage.getItem('user')
+                }),
+            body: JSON.stringify({
+                id: "deew",
+                child_company: answers[12][2],
+                adult_company: answers[12][3],
+                appearance: answers[12][4],
+                dog_company: answers[12][5],
+                teach_responsibility: answers[12][6],
+                friends: answers[12][7],
+                protection: answers[12][8],
+                help_old_owner: answers[12][9],
+                save_life: answers[12][10],
+                cuteness: answers[12][11],
+                gift: answers[12][12],
+                other: answers[12][13]
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data);
+            id_why = data.id;
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+
+        var id_other_pet;
+
+        const responseOtherPet = await fetch('/otherPet', {
+            method: 'POST',
+            headers: ({
+                    'Content-Type': 'application/json',
+                    Authorization: localStorage.getItem('user')
+                }),
+            body: JSON.stringify({
+                id: "wdew",
+                dogs: answers[5][1],
+                cats: answers[5][2]
+            })
+        })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data);
+            id_other_pet = data.id;
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+
+        const responseHadDogForm = await fetch('/had_dog_form/create', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
             },
             body: JSON.stringify({
+                id: "hd",
                 name: answers[0][0],
                 who_chose_name: answers[1][0],
                 other_chose: answers[1][1],
@@ -560,58 +618,14 @@
                 age_at_time: answers[18][0] + ' ' + answers[18][1],
                 why_stopped: answers[19][0],
                 another_dog: transformBoolean(answers[20][0]),
-                why: answers[20][1]
+                why: answers[20][1],
+                id_other_pet: id_other_pet,
+                id_why_dog: id_why
             })
         })
         .then(response => response.json())
         .then(data => {
-            console.log('Success:', data);
-        })
-        .catch(error => {
-            console.error('Error:', error);
-        });
-
-        fetch('/whyDog', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                child_company: answers[12][0],
-                adult_company: answers[12][1],
-                appearance: answers[12][2],
-                dog_company: answers[12][3],
-                teach_responsibility: answers[12][4],
-                friends: answers[12][5],
-                protection: answers[12][6],
-                help_old_owner: answers[12][7],
-                save_life: answers[12][8],
-                cuteness: answers[12][9],
-                gift: answers[12][10],
-                other: answers[12][11]
-            })
-        })
-        .then(response => response.json())
-        .then(data => {
-            console.log('Success:', data);
-        })
-        .catch(error => {
-            console.error('Error:', error);
-        });
-
-        fetch('/otherPet', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json'
-            },
-            body: JSON.stringify({
-                dogs: answers[5][1],
-                cats: answers[5][2]
-            })
-        })
-        .then(response => response.json())
-        .then(data => {
-            console.log("Success:", data);
+            console.log(data);
             //window.location.href = '/end';
         })
         .catch(error => {

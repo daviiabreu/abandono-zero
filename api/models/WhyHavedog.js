@@ -1,13 +1,12 @@
-/**
- * WhyHaveDog.js
- *
- * @description :: A model definition represents a database table/collection.
- * @docs        :: https://sailsjs.com/docs/concepts/models-and-orm/models
- */
-
 module.exports = {
 
   attributes: {
+    id: {
+      type: 'string',
+      columnName: 'id',
+      required: true,
+      unique: true
+    },
     child_company: {
       type: 'boolean',
     },
@@ -34,6 +33,11 @@ module.exports = {
     },
 
   },
+
+  beforeCreate: async (values, proceed) => {
+    values.id = uuuidv4();
+    return proceed();
+  }
 
 };
 
