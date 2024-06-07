@@ -1,6 +1,7 @@
 const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
+  tableName: "never_had_forms",
   
   attributes: {
     id: {
