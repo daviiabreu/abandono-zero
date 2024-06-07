@@ -1,29 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="assets/styles/forms-future.css" rel="stylesheet" />
-    <title>Formulário Multipáginas</title>
+    <title>Formulário Futuro</title>
     <style>
         .form-page {
             display: none;
         }
+
         .form-page.active {
             display: block;
         }
     </style>
 </head>
+
 <body>
-    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 5px">
+    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0"
+        aria-valuemax="100" style="height: 5px">
         <div class="progress-bar" style="width: 50%"></div>
     </div>
 
     <div class="main">
         <div class="main_alert">
             <div class="alert alert-primary" role="alert">
-                Atenção! Essa seção do formulário é para pessoas que nunca conviveram e não querem conviver com cães.
+                Atenção! Essa seção do formulário é para pessoas que nunca conviveram, mas querem conviver com cães.
             </div>
         </div>
 
@@ -49,11 +53,14 @@
                 <label for="fur">Pelagem:</label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <select required id="fur" name="fur" class="input">
-                            <option value="">Selecione</option>
-                            <option value="Curta">Curta</option>
-                            <option value="Longa">Longa</option>
-                        </select>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="renda" id="ate1412" value="Até R$ 1.412">
+                            <label class="form-check-label" for="ate1412">Curta</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="renda" id="ate1412" value="Até R$ 1.412">
+                            <label class="form-check-label" for="ate1412">Longa</label>
+                        </div>
                     </div>
                 </div>
                 <br>
@@ -61,6 +68,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input required id="color_preference" name="color_preference" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -79,6 +97,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input required id="age" name="age" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -94,7 +123,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Página 2 -->
             <div id="page-2" class="form-page">
                 <div class="main_question">
@@ -109,10 +138,13 @@
                             <option value="Companhia para crianças">Companhia para crianças</option>
                             <option value="Acompanhamento para adulto(s)">Acompanhamento para adulto(s)</option>
                             <option value="Seus pais tinham/tem">Seus pais tinham/tem</option>
-                            <option value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças</option>
+                            <option value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças
+                            </option>
                             <option value="Porque amigos já tem">Porque amigos já tem</option>
-                            <option value="Para proteção da residência, de pessoas">Para proteção da residência, de pessoas</option>
-                            <option value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias sociais</option>
+                            <option value="Para proteção da residência, de pessoas">Para proteção da residência, de
+                                pessoas</option>
+                            <option value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias
+                                sociais</option>
                             <option value="Outros">Outros</option>
                         </select>
                     </div>
@@ -122,6 +154,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input id="other_reason" name="other_reason" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -140,6 +183,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input id="dog_name" name="dog_name" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -147,6 +201,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input id="name_reason" name="name_reason" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
             </div>
@@ -172,6 +237,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input required id="when_include" name="when_include" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -179,6 +255,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input required id="expected_personality" name="expected_personality" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
                 <br>
@@ -197,6 +284,17 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <input required id="dog_expenses_value" name="dog_expenses_value" type="text" class="input">
+                        <span class="bar"></span>
+                        <label class="label">
+                            <span class="label-char0" style="--index: 0">R</span>
+                            <span class="label-char1" style="--index: 1">e</span>
+                            <span class="label-char2" style="--index: 2">s</span>
+                            <span class="label-char3" style="--index: 3">p</span>
+                            <span class="label-char4" style="--index: 4">o</span>
+                            <span class="label-char5" style="--index: 5">s</span>
+                            <span class="label-char6" style="--index: 6">t</span>
+                            <span class="label-char7" style="--index: 7">a</span>
+                        </label>
                     </div>
                 </div>
             </div>
@@ -251,32 +349,16 @@
         document.getElementById('null-form').addEventListener('submit', async (event) => {
             event.preventDefault();
             
-            const formData = {
-                dog_size: document.getElementById('dog_size').value,
-                fur: document.getElementById('fur').value,
-                color_preference: document.getElementById('color_preference').value,
-                gender: document.getElementById('gender').value,
-                age: document.getElementById('age').value,
-                breed: document.getElementById('breed').value,
-                why_have_dog: document.getElementById('why_have_dog').value,
-                other_reason: document.getElementById('other_reason').value,
-                name_dog: document.getElementById('name_dog').value,
-                dog_name: document.getElementById('dog_name').value,
-                name_reason: document.getElementById('name_reason').value,
-                adopt_buy: document.getElementById('adopt_buy').value,
-                when_include: document.getElementById('when_include').value,
-                expected_personality: document.getElementById('expected_personality').value,
-                dog_expenses: document.getElementById('dog_expenses').value,
-                dog_expenses_value: document.getElementById('dog_expenses_value').value
-            };
+            const why = document.getElementById('why').value;
+            const allergy = document.getElementById('allergy').value;
 
             try {
-                const response = await fetch('/neverHadForm', {
+                const response = await fetch('/dontWantForm/create', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'
                     },
-                    body: JSON.stringify(formData)
+                    body: JSON.stringify({ why, allergy })
                 });
 
                 const data = await response.json();
@@ -294,7 +376,6 @@
 
         showPage(currentPage);
     </script>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
