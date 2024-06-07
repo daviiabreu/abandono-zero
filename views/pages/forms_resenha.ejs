@@ -357,78 +357,95 @@
     </div>
 
     <script>
+
         let currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
+        const answers = questions.map(page => page.map(() => ''));
+
+        document.getElementById('nextBtn').addEventListener('click', () => navigateQuestions('nextBtn'));
+        document.getElementById('prevBtn').addEventListener('click', () => navigateQuestions('prevBtn'));
+        document.getElementById('okBtn').addEventListener('click', () => navigateQuestions('okBtn'));
+
 
         function showPage(page) {
             pages.forEach((pageElement, index) => {
                 pageElement.classList.toggle('active', index === page);
             });
+            updateProgressBar();
         }
 
-        function changePage(direction) {
-            if (currentPage + direction >= 0 && currentPage + direction < pages.length) {
-                currentPage += direction;
-                showPage(currentPage);
+        //Função que navega entre as páginas do formulário
+        function navigateQuestions(direction) {
+            if (direction === 'nextBtn' || direction === 'okBtn') {
+                if (currentPage < pages.length - 1) {
+                    currentPage++;
+                } else {
+                    submitAnswers();
+                }
+            } else if (direction === 'prevBtn' && currentPage > 0) {
+                currentPage--;
             }
+            showPage(currentPage);
+            updateProgressBar();
         }
 
-        document.getElementById('okBtn').addEventListener('click', () => {
-            if (currentPage === pages.length - 1) {
-                document.getElementById('resenha-form').submit();
+        //Função que atualiza a barra de progresso
+        function updateProgressBar() {
+            const progressBar = document.getElementById('progress-bar');
+            const progress = (currentPage + 1) / pages.length * 100;
+            progressBar.style.width = `${progress}%`;
+        }
+
+
+        function changePage() {
+            if (answers[3][0] == "Tenho cachorro") {
+                window.location.href = '/forms-presente';
+            } else if (answers[3][0] == "Já tive cachorro") {
+                window.location.href = '/formspast';
+            } else if (answers[3][0] == "Quero ter cachorro") {
+                window.location.href = '/forms-future';
             } else {
-                changePage(1);
+                window.location.href = '/nullform';
             }
-        });
+        }
 
-        document.getElementById('prevBtn').addEventListener('click', () => {
-            changePage(-1);
-        });
-
-        document.getElementById('nextBtn').addEventListener('click', () => {
-            changePage(1);
-        });
-
-        document.getElementById('resenha-form').addEventListener('submit', async (event) => {
-            event.preventDefault();
+        //Função que organiza e guarda os dados no banco de dados.
+        function submitAnswers() {
 
             const formData = {
-                idade: document.getElementById('idade').value,
-                sexo: document.querySelector('input[name="sexo"]:checked')?.value,
-                escolaridade: document.querySelector('input[name="escolaridade"]:checked')?.value,
-                moradia: document.querySelector('input[name="moradia"]:checked')?.value,
-                familiar: document.querySelector('input[name="familiar"]:checked')?.value,
-                renda: document.querySelector('input[name="renda"]:checked')?.value,
-                pessoas: document.querySelector('input[name="pessoas"]:checked')?.value,
-                pais: document.getElementById('pais').value,
-                estado: document.getElementById('estado').value,
-                cidade: document.getElementById('cidade').value,
-                bairro: document.getElementById('bairro').value,
-                relacao: document.querySelector('input[name="relacao"]:checked')?.value
+                //o formData é armazenado dentro de uma matriz
+                age: answers[0][0],
+                gender: answers[0][1],
+                education: answers[0][2],
+                homeType: answers[0][3],
+                family: answers[1][0],
+                familyIncome: answers[1][1],
+                homeMembers: answers[1][2],
+                country: answers[2][0],
+                state: answers[2][1],
+                city: answers[2][2],
+                neighborhood: answers[2][3],
+                dogRelate: answers[3][0]
             };
 
-            try {
-                const response = await fetch('/userForms', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        Authorization: localStorage.getItem('user')
-                    },
-                    body: JSON.stringify(formData)
-                });
-
-                const data = await response.json();
-                console.log(data);
-
-                if (response.ok) {
+            fetch('/userForms', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Authorization: localStorage.getItem('user')
+                },
+                body: JSON.stringify(formData)
+            })
+                .then(response => response.json())
+                .then(data => {
+                    console.log('Success:', data);
                     changePage();
-                } else {
-                    console.error('Error:', data);
-                }
-            } catch (error) {
-                console.error('Error:', error);
-            }
-        });
+
+                })
+                .catch((error) => {
+                    console.error('Error:', error);
+                });
+        }
 
         showPage(currentPage);
     </script>
