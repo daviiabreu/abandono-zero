@@ -490,7 +490,7 @@
             const allergy = document.getElementById('allergy').value;
 
             try {
-                const response = await fetch('/dontWantForm/create', {
+                const response = await fetch('/userForms', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json'
