@@ -1,22 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/styles/past-form.css" rel="stylesheet" />
+    <link href="assets/styles/past_form.css" rel="stylesheet" />
     <title>Formulário Multipáginas</title>
     <style>
         .form-page {
             display: none;
         }
+
         .form-page.active {
             display: block;
         }
     </style>
 </head>
+
 <body>
-    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" style="height: 5px">
+    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0"
+        aria-valuemax="100" style="height: 5px">
         <div class="progress-bar" style="width: 50%"></div>
     </div>
 
@@ -182,7 +186,8 @@
                         <label for="neutered_yes">Sim</label>
                         <input type="radio" id="neutered_no" name="neutered" value="Não">
                         <label for="neutered_no">Não</label>
-                        <input type="number" id="months_neutered" name="months_neutered" placeholder="Quantos meses/anos ele(a) tinha aproximadamente ao ser castrado?">
+                        <input type="number" id="months_neutered" name="months_neutered"
+                            placeholder="Quantos meses/anos ele(a) tinha aproximadamente ao ser castrado?">
                         <select id="neutered_unit" name="neutered_unit">
                             <option value="meses">meses</option>
                             <option value="anos">anos</option>
@@ -289,20 +294,26 @@
                         <label for="reason_2">Acompanhamento para adulto(s)</label>
                         <input type="checkbox" id="reason_3" name="reason" value="Por sua aparência">
                         <label for="reason_3">Por sua aparência</label>
-                        <input type="checkbox" id="reason_4" name="reason" value="Companhia para um cachorro que já morava na casa">
+                        <input type="checkbox" id="reason_4" name="reason"
+                            value="Companhia para um cachorro que já morava na casa">
                         <label for="reason_4">Companhia para um cachorro que já morava na casa</label>
                         <input type="checkbox" id="reason_5" name="reason" value="Ensinar responsabilidade às crianças">
                         <label for="reason_5">Ensinar responsabilidade às crianças</label>
                         <input type="checkbox" id="reason_6" name="reason" value="Porque amigos já tinham">
                         <label for="reason_6">Porque amigos já tinham</label>
-                        <input type="checkbox" id="reason_7" name="reason" value="Para proteção da residência, de pessoas">
+                        <input type="checkbox" id="reason_7" name="reason"
+                            value="Para proteção da residência, de pessoas">
                         <label for="reason_7">Para proteção da residência, de pessoas</label>
-                        <input type="checkbox" id="reason_8" name="reason" value="Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro">
-                        <label for="reason_8">Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro</label>
+                        <input type="checkbox" id="reason_8" name="reason"
+                            value="Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro">
+                        <label for="reason_8">Para ajudar um amigo/conhecido que não conseguiu ficar com o
+                            cachorro</label>
                         <input type="checkbox" id="reason_9" name="reason" value="Para salvar sua vida">
                         <label for="reason_9">Para salvar sua vida</label>
-                        <input type="checkbox" id="reason_10" name="reason" value="Ele/ela era fofo e estava disponível ou foi um encantamento imediato">
-                        <label for="reason_10">Ele/ela era fofo e estava disponível ou foi um encantamento imediato</label>
+                        <input type="checkbox" id="reason_10" name="reason"
+                            value="Ele/ela era fofo e estava disponível ou foi um encantamento imediato">
+                        <label for="reason_10">Ele/ela era fofo e estava disponível ou foi um encantamento
+                            imediato</label>
                         <input type="checkbox" id="reason_11" name="reason" value="Ele/ela foi um presente">
                         <label for="reason_11">Ele/ela foi um presente</label>
                         <input type="checkbox" id="reason_12" name="reason" value="Outros">
@@ -461,131 +472,108 @@
     <script>
         let currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
-        
+
         function showPage(page) {
             pages.forEach((pageElement, index) => {
                 pageElement.classList.toggle('active', index === page);
             });
+            updateProgressBar();
         }
 
+        //Função que navega entre as páginas do formulário
         function changePage(direction) {
-            if (currentPage + direction >= 0 && currentPage + direction < pages.length) {
-                currentPage += direction;
+            if (direction === 'nextBtn' || direction === 'okBtn') {
+                if (currentPage < pages.length - 1) {
+                    currentPage++;
+                    showPage(currentPage);
+                } else {
+                    submitAnswers();
+                    changePage();
+                }
+            } else if (direction === 'prevBtn' && currentPage > 0) {
+                currentPage--;
                 showPage(currentPage);
             }
+            updateProgressBar();
         }
 
-        document.getElementById('okBtn').addEventListener('click', () => {
-            if (currentPage === pages.length - 1) {
-                document.getElementById('pet-form').submit();
-            } else {
-                changePage(1);
-            }
-        });
+        const answers = questions.map(page => page.map(() => ''));
 
-        document.getElementById('prevBtn').addEventListener('click', () => {
-            changePage(-1);
-        });
+        document.getElementById('nextBtn').addEventListener('click', () => changePage('nextBtn'));
+        document.getElementById('prevBtn').addEventListener('click', () => changePage('prevBtn'));
+        document.getElementById('okBtn').addEventListener('click', () => changePage('okBtn'));
 
-        document.getElementById('nextBtn').addEventListener('click', () => {
-            changePage(1);
-        });
+        //Função que atualiza a barra de progresso
+        function updateProgressBar() {
+            const progressBar = document.getElementById('progress-bar');
+            const progress = currentPage / pages.length * 100;
+            progressBar.style.width = `${progress}%`;
+        }
 
-        document.getElementById('pet-form').addEventListener('submit', async (event) => {
-            event.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const who_chose_name = document.getElementById('who_chose_name').value;
-            const is_first = document.querySelector('input[name="is_first"]:checked').value;
-            const owner = document.querySelector('input[name="owner"]:checked').value;
-            const other_owner = document.getElementById('other_owner').value;
-            const how_long_with = document.getElementById('how_long_with').value;
-            const how_long_unit = document.getElementById('how_long_unit').value;
-            const other_pets = document.querySelector('input[name="other_pets"]:checked').value;
-            const num_dogs = document.getElementById('num_dogs').value;
-            const num_cats = document.getElementById('num_cats').value;
-            const age_got = document.querySelector('input[name="age_got"]:checked').value;
-            const personality = document.getElementById('personality').value;
-            const neutered = document.querySelector('input[name="neutered"]:checked').value;
-            const months_neutered = document.getElementById('months_neutered').value;
-            const neutered_unit = document.getElementById('neutered_unit').value;
-            const breed = document.querySelector('input[name="breed"]:checked').value;
-            const which_breed = document.getElementById('which_breed').value;
-            const where_got = document.querySelector('input[name="where_got"]:checked').value;
-            const other_where_got = document.getElementById('other_where_got').value;
-            const price = document.querySelector('input[name="price"]:checked').value;
-            const reason = Array.from(document.querySelectorAll('input[name="reason"]:checked')).map(input => input.value);
-            const other_reason = document.getElementById('other_reason').value;
-            const characteristics_keep = document.getElementById('characteristics_keep').value;
-            const what_liked_most = document.getElementById('what_liked_most').value;
-            const didnt_like = document.getElementById('didnt_like').value;
-            const vet = document.querySelector('input[name="vet"]:checked').value;
-            const vet_times = document.getElementById('vet_times').value;
-            const vet_reasons = document.getElementById('vet_reasons').value;
-            const stop_living_with = document.getElementById('stop_living_with').value;
-            const age_at_time = document.getElementById('age_at_time').value;
-            const age_unit = document.getElementById('age_unit').value;
-            const why_stopped = document.getElementById('why_stopped').value;
-            const another_dog = document.querySelector('input[name="another_dog"]:checked').value;
-            const why_another_dog = document.getElementById('why_another_dog').value;
+        //Função que organiza e guarda os dados no banco de dados.
+        function submitAnswers() {
 
-            try {
-                const response = await fetch('/petForm/create', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
-                    body: JSON.stringify({
-                        name,
-                        who_chose_name,
-                        is_first,
-                        owner,
-                        other_owner,
-                        how_long_with,
-                        other_pets,
-                        num_dogs,
-                        num_cats,
-                        age_got,
-                        personality,
-                        neutered,
-                        months_neutered,
-                        breed,
-                        which_breed,
-                        where_got,
-                        other_where_got,
-                        price,
-                        reason,
-                        other_reason,
-                        characteristics_keep,
-                        what_liked_most,
-                        didnt_like,
-                        vet,
-                        vet_times,
-                        vet_reasons,
-                        stop_living_with,
-                        age_at_time,
-                        why_stopped,
-                        another_dog,
-                        why_another_dog
-                    })
+            const formData = {
+
+                name: document.getElementById('name').value,
+                who_chose_name: document.getElementById('who_chose_name').value,
+                is_first: document.querySelector('input[name="is_first"]:checked').value,
+                owner: document.querySelector('input[name="owner"]:checked').value,
+                other_owner: document.getElementById('other_owner').value,
+                how_long_with: document.getElementById('how_long_with').value,
+                how_long_unit: document.getElementById('how_long_unit').value,
+                other_pets: document.querySelector('input[name="other_pets"]:checked').value,
+                num_dogs: document.getElementById('num_dogs').value,
+                num_cats: document.getElementById('num_cats').value,
+                age_got: document.querySelector('input[name="age_got"]:checked').value,
+                personality: document.getElementById('personality').value,
+                neutered: document.querySelector('input[name="neutered"]:checked').value,
+                months_neutered: document.getElementById('months_neutered').value,
+                neutered_unit: document.getElementById('neutered_unit').value,
+                breed: document.querySelector('input[name="breed"]:checked').value,
+                which_breed: document.getElementById('which_breed').value,
+                where_got: document.querySelector('input[name="where_got"]:checked').value,
+                other_where_got: document.getElementById('other_where_got').value,
+                price: document.querySelector('input[name="price"]:checked').value,
+                reason: Array.from(document.querySelectorAll('input[name="reason"]:checked')).map(input => input.value),
+                other_reason: document.getElementById('other_reason').value,
+                characteristics_keep: document.getElementById('characteristics_keep').value,
+                what_liked_most: document.getElementById('what_liked_most').value,
+                didnt_like: document.getElementById('didnt_like').value,
+                vet: document.querySelector('input[name="vet"]:checked').value,
+                vet_times: document.getElementById('vet_times').value,
+                vet_reasons: document.getElementById('vet_reasons').value,
+                stop_living_with: document.getElementById('stop_living_with').value,
+                age_at_time: document.getElementById('age_at_time').value,
+                age_unit: document.getElementById('age_unit').value,
+                why_stopped: document.getElementById('why_stopped').value,
+                another_dog: document.querySelector('input[name="another_dog"]:checked').value,
+                why_another_dog: document.getElementById('why_another_dog').value,
+            };
+
+            fetch('/had_dog_form/create', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    Authorization: localStorage.getItem('user')
+                },
+                body: JSON.stringify(formData)
+            })
+                .then(response => response.json())
+                .then(data => {
+                    console.log('Success:', data);
+                    changePage();
+
+                })
+                .catch((error) => {
+                    console.error('Error:', error);
                 });
-
-                const data = await response.json();
-                console.log(data);
-
-                if (response.ok) {
-                    window.location.href = '/end';
-                } else {
-                    console.error('Error:', data);
-                }
-            } catch (error) {
-                console.error('Error:', error);
-            }
-        });
+        }
 
         showPage(currentPage);
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
