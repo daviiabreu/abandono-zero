@@ -84,9 +84,11 @@
         fetch('/contact', {
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json'
+                'Content-Type': 'application/json',
+                authorization: localStorage.getItem('user')
             },
             body: JSON.stringify({
+                id: "x",
                 full_name: answers[0][0],
                 social_name: answers[0][1],
                 phone: answers[0][2]

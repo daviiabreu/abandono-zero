@@ -11,6 +11,9 @@ module.exports = {
       required: true,
       unique: true
     },
+    id_user: {
+      model: 'user'
+    },
     name: {
       type: 'string',
       maxLength: 50,

@@ -49,7 +49,7 @@
                     </div>
                 </div>
                 <div class="main_question">
-                    <h3>Qual o seu sexo?</h3>
+                    <h3>Qual o seu gênero?</h3>
                 </div>
                 <br>
                 <div class="main_answer_box">
@@ -361,7 +361,7 @@
 
             <div class="main_footer">
                 <div class="button_style">
-                    <button type="button" class="btn btn-primary" id="okBtn">OK</button>
+                    <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
                 </div>
                 <div class="main_navigation">
                     <div class="btn-group" role="group" aria-label="Basic example">
@@ -468,7 +468,7 @@
 
         // showPage(currentPage);
 
-        let currentPage = 0;
+        var currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
         
         function showPage(page) {
@@ -484,13 +484,81 @@
             }
         }
 
-        document.getElementById('okBtn').addEventListener('click', () => {
-            if (currentPage === pages.length - 1) {
-                document.getElementById('null-form').submit();
-            } else {
-                changePage(1);
+        function getGender(){
+            const masc = document.getElementById('masculino');
+            const fem = document.getElementById('feminino');
+            const outro = document.getElementById('outro');
+
+            if(masc.checked){
+                return 'Masculino';
+            }else if(fem.checked){
+                return 'Feminino';
             }
-        });
+            return 'Outro';
+        }
+
+        function getEscolaridade(){
+            const educations = document.getElementsByName('escolaridade');
+            for(let i = 0; i < educations.length; i++){
+                if(educations[i].checked){
+                    return educations[i].value;
+                }
+            }
+        }
+
+        function getFamilyIncome(){
+            const incomes = document.getElementsByName('renda');
+            for(let i = 0; i < incomes.length; i++){
+                if(incomes[i].checked){
+                    return incomes[i].value;
+                }
+            }
+        }
+
+        function getHomeType(){
+            const homeTypes = document.getElementsByName('moradia');
+            for(let i = 0; i < homeTypes.length; i++){
+                if(homeTypes[i].checked){
+                    return homeTypes[i].value;
+                }
+            }
+        }
+
+        function getFamily(){
+            const families = document.getElementsByName('familiar');
+            for(let i = 0; i < families.length; i++){
+                if(families[i].checked){
+                    return families[i].value;
+                }
+            }
+        }
+
+        function getHomeMembers(){
+            const homeMembers = document.getElementsByName('pessoas');
+            for(let i = 0; i < homeMembers.length; i++){
+                if(homeMembers[i].checked){
+                    return homeMembers[i].value;
+                }
+            }
+        }
+
+        function getDogRelate(){
+            const relations = document.getElementsByName('relacao');
+            for(let i = 0; i < relations.length; i++){
+                if(relations[i].checked){
+                    return relations[i].value;
+                }
+            }
+        }
+
+
+        // document.getElementById('okBtn').addEventListener('click', () => {
+        //     if (currentPage === pages.length - 1) {
+        //         document.getElementById('resenha-form').submit();
+        //     } else {
+        //         changePage(1);
+        //     }
+        // });
 
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
@@ -500,29 +568,50 @@
             changePage(1);
         });
 
-        document.getElementById('null-form').addEventListener('submit', async (event) => {
+        document.getElementById('resenha-form').addEventListener('submit', async (event) => {
             event.preventDefault();
             
-            const why = document.getElementById('why').value;
-            const allergy = document.getElementById('allergy').value;
+            const age = document.getElementById('idade').value;
+            const gender = getGender();
+            const education = getEscolaridade();
+            const homeType = getHomeType();
+            const family = getFamily();
+            const familyIncome = getFamilyIncome();
+            const homeMembers = getHomeMembers();
+            const country = document.getElementById("pais").value;
+            const state = document.getElementById('estado').value;
+            const city = document.getElementById('cidade').value;
+            const neighborhood = document.getElementById('bairro').value;
+            const dogRelate = getDogRelate();
 
             try {
                 const response = await fetch('/userForms', {
                     method: 'POST',
                     headers: {
-                        'Content-Type': 'application/json'
+                        'Content-Type': 'application/json',
+                        Authorization: localStorage.getItem('user')
                     },
-                    body: JSON.stringify({ why, allergy })
+                    body: JSON.stringify({ 
+                        id: "x",
+                        age: age,
+                        gender: gender,
+                        education: education,
+                        homeType: homeType,
+                        family: family,
+                        familyIncome: familyIncome,
+                        homeMembers: homeMembers,
+                        country: country,
+                        state: state,
+                        city: city,
+                        neighborhood: neighborhood,
+                        dogRelate: dogRelate
+                    })
                 });
 
                 const data = await response.json();
                 console.log(data);
 
-                if (response.ok) {
-                    window.location.href = '/end';
-                } else {
-                    console.error('Error:', data);
-                }
+                window.location.href = "/end";
             } catch (error) {
                 console.error('Error:', error);
             }

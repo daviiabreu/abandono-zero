@@ -117,6 +117,7 @@
                         </label>
                     </div>
                 </div>
+                <button type="submit">TESTE</button>
             </div>
 
             <!-- Página 1 -->
@@ -237,9 +238,10 @@
                             </label>
                         </div>
                     </div>
+                </div>
 
                     <!-- Página 2 -->
-                    <div id="page-2" class="form-page">
+                <div id="page-2" class="form-page">
                         <div class="main_question">
                             <h3>Qual a raça?</h3>
                         </div>
@@ -475,10 +477,10 @@
                                 <h3>Você já teve um cão que não conseguiu manter em casa? Descreva a situação.</h3>
                             </div>
                             <br>
-                            <label for="involvedPeople"></label>
+                            <label for="cant_keep"></label>
                             <div class="main_answer_box">
                                 <div class="wave-group">
-                                    <input required id="involvedPeople" name="involvedPeople" type="text" class="input">
+                                    <input required id="cant_keep" name="cant_keep" type="text" class="input">
                                     <span class="bar"></span>
                                     <label class="label">
                                         <span class="label-char0" style="--index: 0">R</span>
@@ -556,9 +558,10 @@
                                     </label>
                                 </div>
                             </div>
+                            <button type="submit">Submit Teste</button>
                             <div class="main_footer">
                                 <div class="button_style">
-                                    <button type="button" class="btn btn-primary" id="okBtn">OK</button>
+                                    <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
                                 </div>
                                 <div class="main_navigation">
                                     <div class="btn-group" role="group" aria-label="Basic example">
@@ -607,33 +610,36 @@
             event.preventDefault();
 
             const formData = {
-                dogName: document.getElementById('dogName').value,
-                dogGender: document.querySelector('input[name="dogGender"]:checked').value,
-                ownership: document.getElementById('ownership').value,
+                id: "x",
+                name: document.getElementById('dogName').value,
+                gender: document.querySelector('input[name="dogGender"]:checked').value,
+                owner: document.getElementById('ownership').value,
                 neutered: document.querySelector('input[name="neutered"]:checked').value,
-                howLong: document.getElementById('howLong').value,
-                isFirstDog: document.querySelector('input[name="isFirstDog"]:checked').value,
+                how_long: document.getElementById('howLong').value,
+                is_first: document.querySelector('input[name="isFirstDog"]:checked').value,
                 otherPets: document.querySelector('input[name="otherPets"]:checked').value,
-                dogAge: document.querySelector('input[name="dogAge"]:checked').value,
+                dog_age: document.querySelector('input[name="dogAge"]:checked').value,
                 breed: document.querySelector('input[name="breed"]:checked').value,
-                whereGot: document.getElementById('whereGot').value,
+                where_got: document.getElementById('whereGot').value,
                 payed: document.querySelector('input[name="payed"]:checked').value,
-                ageGot: document.getElementById('ageGot').value,
-                dogPersonality: document.getElementById('dogPersonality').value,
-                whyDog: document.querySelector('input[name="whyDog"]:checked').value,
-                otherReasons: document.getElementById('otherReasons').value,
-                involvedPeople: document.getElementById('involvedPeople').value,
-                unableToKeep: document.getElementById('unableToKeep').value,
-                vetLastYear: document.querySelector('input[name="vetLastYear"]:checked').value,
+                age_got: document.getElementById('ageGot').value,
+                dog_personality: document.getElementById('dogPersonality').value,
+                why_dog: document.querySelector('input[name="whyDog"]:checked').value,
+                other_reasons: document.getElementById('otherReasons').value,
+                involved_people: document.getElementById('involvedPeople').value,
+                cant_keep_description: document.getElementById('cant_keep').value,
+                veterinary_last_years: document.querySelector('input[name="vetLastYear"]:checked').value,
                 vetVisits: document.getElementById('vetVisits').value,
-                aboutDog: document.getElementById('aboutDog').value
+                about: document.getElementById('aboutDog').value,
+                id_other_pet: "aXAFvsdD"
             };
 
             try {
                 const response = await fetch('/has_dog_form', {
                     method: 'POST',
                     headers: {
-                        'Content-Type': 'application/json'
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
                     },
                     body: JSON.stringify(formData)
                 });

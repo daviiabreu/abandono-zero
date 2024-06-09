@@ -11,8 +11,8 @@ module.exports = {
       required: true,
       unique: true
     },
-    id_users: {
-      model: 'User',
+    id_user: {
+      model: 'user',
     },
     why: {
       type: 'string',

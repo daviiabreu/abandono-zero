@@ -36,14 +36,14 @@
         </label>
       </div>
     </div>
-  </form>
     
     <br>
 
     <div class="main_footer">
       <div class="button_style">
-        <button type="button" class="btn btn-primary">OK</button>
+        <button type="submit" class="btn btn-primary">OK</button>
       </div>
+    </form>
 
       <div class="main_navigation">
         <div class="btn-group" role="group" aria-label="Basic example">
@@ -69,9 +69,13 @@
       const response = await fetch('/dontWantForm/create', {
         method: 'POST',
         headers: {
-          'Content-Type': 'application/json'
+          'Content-Type': 'application/json',
+          Authorization: localStorage.getItem('user')
         },
-        body: JSON.stringify({ why: why })
+        body: JSON.stringify({ 
+          id: "x", 
+          why: why 
+        })
       });
       
       const data = await response.json();

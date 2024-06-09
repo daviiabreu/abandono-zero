@@ -9,6 +9,11 @@ module.exports = {
       required: true,
       unique: true
     },
+
+    id_user: {
+      model: 'user'
+    },
+
     age: {
       type: 'number',
     },

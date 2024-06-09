@@ -11,7 +11,7 @@ module.exports = {
       unique: true
     },
     id_user: {
-      model: 'User',
+      model: 'user',
       //required: true
     },
     dog_size: {

@@ -31,7 +31,7 @@
             </div>
         </div>
 
-        <form id="null-form">
+        <form id="future-form">
             <!-- Página 1 -->
             <div id="page-1" class="form-page active">
                 <div class="main_question">
@@ -54,12 +54,12 @@
                 <div class="main_answer_box">
                     <div class="wave-group">
                         <div class="form-check">
-                            <input class="form-check-input" type="radio" name="renda" id="ate1412" value="Até R$ 1.412">
-                            <label class="form-check-label" for="ate1412">Curta</label>
+                            <input class="form-check-input" type="radio" name="pelagem" id="curto" value="Curta">
+                            <label class="form-check-label" for="curto">Curta</label>
                         </div>
                         <div class="form-check">
-                            <input class="form-check-input" type="radio" name="renda" id="ate1412" value="Até R$ 1.412">
-                            <label class="form-check-label" for="ate1412">Longa</label>
+                            <input class="form-check-input" type="radio" name="pelagem" id="longo" value="Longa">
+                            <label class="form-check-label" for="longo">Longa</label>
                         </div>
                     </div>
                 </div>
@@ -301,7 +301,7 @@
 
             <div class="main_footer">
                 <div class="button_style">
-                    <button type="button" class="btn btn-primary" id="okBtn">OK</button>
+                    <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
                 </div>
                 <div class="main_navigation">
                     <div class="btn-group" role="group" aria-label="Basic example">
@@ -330,13 +330,22 @@
             }
         }
 
-        document.getElementById('okBtn').addEventListener('click', () => {
-            if (currentPage === pages.length - 1) {
-                document.getElementById('null-form').submit();
-            } else {
-                changePage(1);
+        function getPelagem(){
+            const pelagens = document.getElementsByName('pelagem');
+            for(let i = 0; i < pelagens.length; i++){
+                if(pelagens[i].checked){
+                    return pelagens[i].value;
+                }
             }
-        });
+        }
+
+        // document.getElementById('okBtn').addEventListener('click', () => {
+        //     if (currentPage === pages.length - 1) {
+        //         document.getElementById('null-form').submit();
+        //     } else {
+        //         changePage(1);
+        //     }
+        // });
 
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
@@ -346,19 +355,48 @@
             changePage(1);
         });
 
-        document.getElementById('null-form').addEventListener('submit', async (event) => {
+        document.getElementById('future-form').addEventListener('submit', async (event) => {
             event.preventDefault();
             
-            const why = document.getElementById('why').value;
-            const allergy = document.getElementById('allergy').value;
+            const dog_size = document.getElementById('dog_size').value;
+            const fur = getPelagem();
+            const color_preference = document.getElementById('color_preference').value;
+            const gender = document.getElementById('gender').value;
+            const age = document.getElementById('age').value;
+            const breed = document.getElementById('breed').value;
+            const name = document.getElementById('dog_name').value;
+            const why_name = document.getElementById('name_reason').value;
+            const buy_or_adopt = document.getElementById('adopt_buy').value;
+            const when_include = document.getElementById('when_include').value;
+            const expected_personality = document.getElementById('expected_personality').value;
+            const dog_expenses = document.getElementById('dog_expenses').value;
+            const dog_expenses_value = document.getElementById('dog_expenses_value').value;
+            const why_have_dog = document.getElementById('why_have_dog').value;
 
             try {
                 const response = await fetch('/neverHadForm', {
                     method: 'POST',
                     headers: {
-                        'Content-Type': 'application/json'
+                        'Content-Type': 'application/json',
+                        Authorization: localStorage.getItem('user')
                     },
-                    body: JSON.stringify({ why, allergy })
+                    body: JSON.stringify({ 
+                        id: "x",
+                        dog_size: dog_size,
+                        fur: fur,
+                        color_preference: color_preference,
+                        gender: gender,
+                        age: age,
+                        breed: breed,
+                        name: name,
+                        why_name: why_name,
+                        buy_or_adopt: buy_or_adopt,
+                        when_include: when_include,
+                        expected_personality: expected_personality,
+                        dog_expenses: dog_expenses,
+                        dog_expenses_value: dog_expenses_value,
+                        why_have_dog: why_have_dog
+                    })
                 });
 
                 const data = await response.json();
