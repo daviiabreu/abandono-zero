@@ -54,9 +54,9 @@ module.exports.routes = {
   'PUT /had_dog_form/update/:id': 'HadDogFormsController.update',
 
   //DontWantFormsController
-  'POST /dontWantForm/create': 'DontWantFormController.create',
-  'GET /dontWantForm/getAll': 'DontWantFormController.getAll',
-  'PUT /dontWantForm/update/:id': 'DontWantFormController.update',
+  'POST /dontWantForm/create': 'DontWantFormsController.create',
+  'GET /dontWantForm/getAll': 'DontWantFormsController.getAll',
+  'PUT /dontWantForm/update/:id': 'DontWantFormsController.update',
 
   //WhyHaveDogController
   'POST /whyHaveDog/create': 'WhyHaveDogController.create',
