@@ -1139,7 +1139,7 @@ CREATE TABLE dont_want_forms (
 
 ## 3.6. WebAPI e endpoints
 
-Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
+Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto, para acessar a WebAPI basta utilizar da rota /pages.
   
 ### Endpoints
 
@@ -1158,6 +1158,11 @@ Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
 * Este endpoint deleta um usuário específico com o ID passado na URL.
 #### PUT /userForms/:id
 * Este endpoint atualiza os dados de um usuário específico com o ID passado na URL.
+#### GET /userForms/showAllResponses
+* Este endpoint retorna todas as respostas de todos os formulários.
+#### GET /telaAdm
+* Este endpoint retorna as informações dos formulários para a view.
+
 
 #### POST /users
 * Este endpoint cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
@@ -1239,6 +1244,8 @@ Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
 * Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 #### DELETE /neverHadForm/:id
 * Este endpoint deleta um neverHadForm específico com o ID passado na URL.
+
+
   
 ### Exemplos de Uso
   

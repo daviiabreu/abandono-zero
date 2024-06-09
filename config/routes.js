@@ -1,5 +1,6 @@
 module.exports.routes = {
   '/': { view: 'pages/homepage' },
+  '/pages': { view: 'pages/pages' },
   '/login': { view: 'pages/login' },
   '/formspast': {view: 'pages/past_form'},  
   '/formsresenha': { view: 'pages/forms_resenha' },
