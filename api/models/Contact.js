@@ -3,7 +3,6 @@ const { v4: uuidv4 } = require('uuid');
 module.exports = {
 
   attributes: {
-    tableName: 'contact',
     
     id: {
       type: 'string',
