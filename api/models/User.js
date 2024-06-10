@@ -18,12 +18,6 @@ module.exports = {
       maxLength: 200,
     },
 
-    password: {
-      type: 'string',
-      required: true,
-      protect: true,
-    },
-
     isAdmin: {
       type: 'boolean',
       defaultsTo: false,

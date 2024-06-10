@@ -943,15 +943,14 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 
 ```sql
 CREATE TABLE users (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     email VARCHAR(255) NOT NULL,
-    password VARCHAR(255) NOT NULL,
-    researcher BOOLEAN NOT NULL DEFAULT 0
+    isAdmin BOOLEAN NOT NULL DEFAULT 0
 );
 
 CREATE TABLE contact_user_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     full_name VARCHAR(255),
     social_name VARCHAR(150),
     phone INTEGER,
@@ -959,8 +958,8 @@ CREATE TABLE contact_user_forms (
 );
 
 CREATE TABLE user_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     age INTEGER(5),
     gender VARCHAR(10),
     education VARCHAR(100),
@@ -976,14 +975,14 @@ CREATE TABLE user_forms (
 );
 
 CREATE TABLE other_pets (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     cats INTEGER,
     dogs INTEGER,
     other INTEGER
 );
 
 CREATE TABLE why_dog (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     child_company BOOLEAN DEFAULT NULL,
     adult_company BOOLEAN DEFAULT NULL,
     appearance BOOLEAN DEFAULT NULL,
@@ -1000,22 +999,22 @@ CREATE TABLE why_dog (
 );
 
 CREATE TABLE has_dog_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_user INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_user VARCHAR(255),
     name VARCHAR(50),
     gender VARCHAR(50),
     owner VARCHAR(50),
     neutered BOOLEAN,
     how_long INTEGER COMMENT 'How long you have the dog',
     is_first BOOLEAN COMMENT 'Is it your first dog',
-    id_other_pets INTEGER,
+    id_other_pets VARCHAR(255),
     dog_age INTEGER,
     breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
     where_got VARCHAR(150),
     payed BOOLEAN,
     age_got INTEGER COMMENT 'What age was it when you got it? Months',
     dog_personality VARCHAR(255),
-    id_why_dog INTEGER,
+    id_why_dog VARCHAR(255),
     good_characteristics VARCHAR(255),
     involved_people VARCHAR(255),
     have_dog_cant_keep BOOLEAN,
@@ -1028,20 +1027,20 @@ CREATE TABLE has_dog_forms (
 );
 
 CREATE TABLE had_dog_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     name VARCHAR(50),
     owner VARCHAR(50),
     how_long_with INTEGER COMMENT 'years',
     is_first BOOLEAN,
-    id_other_pets INTEGER,
+    id_other_pets VARCHAR(255),
     age_got INTEGER,
     neutered BOOLEAN,
     months_neutered INTEGER,
     breed VARCHAR(50),
     where_got VARCHAR(150),
     price DECIMAL,
-    id_why_dog INTEGER,
+    id_why_dog VARCHAR(255),
     characteristics_keep VARCHAR(255),
     who_chose_name VARCHAR(50),
     what_liked_most VARCHAR(255) COMMENT 'first weeks',
@@ -1059,15 +1058,15 @@ CREATE TABLE had_dog_forms (
 );
 
 CREATE TABLE never_had_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     dog_size VARCHAR(10),
     fur VARCHAR(10),
     color_preference VARCHAR(20),
     gender VARCHAR(10),
     age INTEGER,
     breed VARCHAR(100),
-    id_why_have_dog INTEGER,
+    id_why_have_dog VARCHAR(255),
     name VARCHAR(50),
     why_name VARCHAR(50),
     buy BOOLEAN DEFAULT 0,
@@ -1081,7 +1080,7 @@ CREATE TABLE never_had_forms (
 );
 
 CREATE TABLE why_have_dog (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     child_company BOOLEAN DEFAULT NULL,
     adult_company BOOLEAN DEFAULT NULL,
     parents_had BOOLEAN DEFAULT NULL,
@@ -1093,8 +1092,8 @@ CREATE TABLE why_have_dog (
 );
 
 CREATE TABLE dont_want_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     why VARCHAR(255),
     FOREIGN KEY (id_users) REFERENCES users(id)
 );
