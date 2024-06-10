@@ -834,8 +834,8 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
 
  <div align="center">
-<sub>Figura 40 - Exemplo de tela de formulário</sub>
-<img src="../assets/images/documentos/forms_mobile.png" width="100%" height="auto">
+<sub>Figura 40 - Exemplo de tela de formulário (atualizado Sprint 4)</sub>
+<img src="../assets/images/formulario-atualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -845,7 +845,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo".
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com setas.
 
  <div align="center">
 <sub>Figura 42 - Tela de relátorio</sub>
