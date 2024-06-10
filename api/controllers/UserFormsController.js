@@ -12,8 +12,8 @@ module.exports = {
     sails.log(req.headers);
     try {
       const jwt = req.headers.authorization;
-      req.body.id = await sails.helpers.getUserId(jwt);
-      const newUserForm = await UserForm.create(req.body).fetch();
+      req.body.id_user = await sails.helpers.getUserId(jwt);
+      const newUserForm = await UserForm.create(req.body);
       return res.json({ message: "User form created successfully", userForm: newUserForm });
     } catch (err) {
       return res.serverError(err);

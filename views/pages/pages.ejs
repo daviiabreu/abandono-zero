@@ -263,7 +263,7 @@
                 event.preventDefault();
                 //Coleta os dados do formulário
                 const data = {
-                    //id: document.getElementById("id").value,
+                   id: "laaka",
                     age: document.getElementById("idade").value,
                     gender: document.getElementById("genero").value,
                     education: document.getElementById("educacao").value,
@@ -285,7 +285,7 @@
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
-                        'Authorization': token // Include the token in the headers
+                        'Authorization': token
                     },
                     body: JSON.stringify(data)
                 })
@@ -311,7 +311,7 @@
                     headers: {
                         'Content-Type': 'application/json'
                     },
-                    body: JSON.stringify({ email, password: senha })
+                    body: JSON.stringify({ email: email, password: senha })
                 })
                     .then(response => response.json())
                     .then(data => {
@@ -335,6 +335,7 @@
                     formularios.forEach(formulario => {
                         const row = document.createElement("tr");
                         row.innerHTML = `
+                <td>${formulario.id}</td>
                   <td>${formulario.age}</td>
                   <td>${formulario.gender}</td>
                   <td>${formulario.education}</td>

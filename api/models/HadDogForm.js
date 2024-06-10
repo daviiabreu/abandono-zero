@@ -2,6 +2,8 @@ const { v4: uuidv4 } = require('uuid');
 
 module.exports = {
 
+  tableName: "had_dog_forms",
+
   attributes: {
     id: {
       type: 'string',
@@ -10,7 +12,7 @@ module.exports = {
       unique: true
     },
     id_user: {
-      model: 'User',
+      model: 'user',
       //required: true
     },
     name: {

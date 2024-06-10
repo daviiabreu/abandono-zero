@@ -12,7 +12,8 @@ module.exports = {
 
     create: async function(req, res) {
         try {
-            const userId = await sails.helpers.getUserId(req.headers.authorization);
+            const jwt = req.headers.authorization;
+            const userId = await sails.helpers.getUserId(jwt);
             req.body.user_id = userId;
             // Usar await com a função create() retorna uma Promise que pode ser aguardada
             const hasDogForm = await HasDogForm.create(req.body).fetch();
