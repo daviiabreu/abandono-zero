@@ -9,8 +9,9 @@ module.exports = {
   
     create: async (req, res) => {
         try {
-          const userId = await sails.helpers.getUserId(req.headers.authorization);
-          req.body.user_id = userId;
+          const jwt = req.headers.authorization;
+          const userId = await sails.helpers.getUserId(jwt);
+          req.body.id_user = userId;
           const hadDogForm = await HadDogForm.create(req.body).fetch();
           return res.json(hadDogForm);
         } catch (err) {

@@ -398,31 +398,26 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 * _Model_: Camada de manipulação dos dados, controla a interação entre as outras camadas e o banco de dados
 Ele está sendo utilizado pela facilidade de escalabilidade
 
+&nbsp;&nbsp;&nbsp;&nbsp;Nos diagramas (Figuras 8 e 9), há outras duas camadas:
+ * Rotas: representam os métodos HTTP e os caminhos de URL, seus valores correspondem aos controladores e ações que devem ser executados quando essas rotas são acessadas.
+* _Services_: componentes que encapsulam a lógica de negócios que pode ser reutilizada em diferentes partes da aplicação.
+
 <div align="center">
 <sub>Figura 8 - MVC usuário</sub>
-<img src="../assets/images/documentos/arquiteturaUm.drawio.png" width="100%" height="auto">
+<img src="../assets/images/documentos/MVCDois.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores(2024)</sup>
 
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 8) realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 8) realiza o fluxo de dados das views de cadastro, de login, do Formulário Resenha e do Formulário de Contatos para as respectivas entidades. Seus métodos agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 <div align="center">
-<sub>Figura 9 - MVC administrador</sub>
-<img src="../assets/images/documentos/DiagramaDois.drawio.png" width="100%" height="auto">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
-
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 9) realiza o fluxo de dados da views de administrador para o banco de dados completo. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados e leem os dados já gravados a fim de os disponibilizar ao usuário.
-
-
-<div align="center">
-<sub>Figura 10 - MVC formulário</sub>
-<img src="../assets/images/documentos/DiagramaTres.drawio.png" width="100%" height="auto">
+<sub>Figura 9 - MVC formulário</sub>
+<img src="../assets/images/documentos/MVCUm.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores(2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 10) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 9) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os dados da aplicação serão armazenados em um Banco de Dados PostgreSQL, o qual será conectado à camada Model da arquitetura MVC, ao disponibilizar a essa camada os dados estruturados nela. Para que o usuário acesse a camada View, ele utilizará um browser, o que facilita o acesso, por ser uma ferramenta comumente disponível e por não precisar realizar a instalação de aplicações extras. Isso será disposto da seguinte forma:
 
@@ -456,9 +451,9 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 |Controller|Descrição|Métodos|
 |---|---|---|
 |&nbsp;&nbsp;&nbsp;&nbsp;Contacts|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário de contatos para a entidade Contact.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;Auth|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para o Firebase.|&nbsp;&nbsp;&nbsp;&nbsp;EmailCadatro e emailLogin.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Auth|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para o Firebase.|&nbsp;&nbsp;&nbsp;&nbsp;EmailCadatro, emailLogin, forgotPassword e verifyLogin.|
 |&nbsp;&nbsp;&nbsp;&nbsp;Users|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;UserForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário resenha para a entidade UserForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;UserForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário resenha para a entidade UserForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll, getById, renderPage e showAllResponses.|
 |&nbsp;&nbsp;&nbsp;&nbsp;HasDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário presente para a entidade HasDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
 |&nbsp;&nbsp;&nbsp;&nbsp;HadDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário passado para a entidade HadDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
 |&nbsp;&nbsp;&nbsp;&nbsp;NeverHadForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário futuro para a entidade NeverHadForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
@@ -492,50 +487,50 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, toda a estrutura do site está completa, sendo possível imaginar como toda a interação entre as camadas funcionarão. Com isso, é mais fácil de desenvolver o código da aplicação.
 
 ## 3.2. Wireframes
-&nbsp;&nbsp;&nbsp;&nbsp; Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 11 a 32) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
+&nbsp;&nbsp;&nbsp;&nbsp; Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 10 a 31) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
 
 <div align="center">
-<sub>Figura 11 - Wireframe da Homepage</sub> <br>
+<sub>Figura 10 - Wireframe da Homepage</sub> <br>
 <img src="../assets/images/documentos/Wireframe_Mobile_Um.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa disposição da tela inicial (Figura 11) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa disposição da tela inicial (Figura 10) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
 
 <div align="center">
-<sub>Figura 12 - Wireframe da barra de navegação</sub>
+<sub>Figura 11 - Wireframe da barra de navegação</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Dois.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa página (Figura 12) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa página (Figura 11) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
-<sub>Figura 13 - Wireframe da tela de login</sub>
+<sub>Figura 12 - Wireframe da tela de login</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Tres.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (Figura 13) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (Figura 12) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
-<sub>Figura 14 - Wireframe da tela de cadastro</sub>
+<sub>Figura 13 - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Quatro.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; A tela de cadastro (Figura 14) segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; A tela de cadastro (Figura 13) segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
-<sub>Figura 15 - Wireframe da tela de descrição dos idealizadores</sub>
+<sub>Figura 14 - Wireframe da tela de descrição dos idealizadores</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Cinco.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O campo “Sobre” (Figura 15) possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+&nbsp;&nbsp;&nbsp;&nbsp; O campo “Sobre” (Figura 14) possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
 
 <div align="center">
-<sub>Figura 16 - Wireframe da tela de cadastro</sub>
+<sub>Figura 15 - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Seis.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -543,7 +538,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
 
 <div align="center">
-<sub>Figura 17 - Wireframe da tela de formulário de cadastro</sub>
+<sub>Figura 16 - Wireframe da tela de formulário de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Mobile_Sete.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -551,7 +546,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;Essa página abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
-<sub>Figura 18 - Wireframe da tela do questionário</sub>
+<sub>Figura 17 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0008.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -559,27 +554,27 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;Essa tela contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
-<sub>Figura 19 - Wireframe da tela do questionário</sub>
+<sub>Figura 18 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0011.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (Figuras 16 a 19) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (Figuras 15 a 18) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site.
 
  &nbsp;&nbsp;&nbsp;&nbsp;Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
-<sub>Figura 20 - Wireframe da tela visível ao administrador</sub>
+<sub>Figura 19 - Wireframe da tela visível ao administrador</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0013.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa tela (Figura 20) segue a proposta minimalista das demais telas enquanto apresenta os contatos relacionados ao projeto.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela (Figura 19) segue a proposta minimalista das demais telas enquanto apresenta os contatos relacionados ao projeto.
 
 <div align="center">
-<sub>Figura 21 - Wireframe da tela visível ao administrador</sub>
+<sub>Figura 20 - Wireframe da tela visível ao administrador</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0009.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -587,25 +582,25 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
-<sub>Figura 22 - Wireframe da tela visível ao administrador</sub>
+<sub>Figura 21 - Wireframe da tela visível ao administrador</sub>
 <img src="../assets/images/documentos/Untitled (2)_page-0010.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essas telas (Figuras 21 e 22) é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
+&nbsp;&nbsp;&nbsp;&nbsp; Essas telas (Figuras 20 e 21) é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para desktop (Figuras 23 a 32), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+&nbsp;&nbsp;&nbsp;&nbsp; Para desktop (Figuras 22 a 31), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
 
 <div align="center">
-<sub>Figura 23 - Wireframe da homepage e da tela de descrição dos idealizadores</sub>
+<sub>Figura 22 - Wireframe da homepage e da tela de descrição dos idealizadores</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Um.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Este é o rodapé do nosso site (Figura 23), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+&nbsp;&nbsp;&nbsp;&nbsp; Este é o rodapé do nosso site (Figura 22), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
 
 <div align="center">
-<sub>Figura 24 - Wireframe da tela de login</sub>
+<sub>Figura 23 - Wireframe da tela de login</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Dois.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -613,7 +608,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
 
 <div align="center">
-<sub>Figura 25 - Wireframe da tela de cadastro</sub>
+<sub>Figura 24 - Wireframe da tela de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Tres.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -622,7 +617,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
-<sub>Figura 26 - Wireframe </sub>
+<sub>Figura 25 - Wireframe </sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Quatro.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -631,7 +626,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 
 <div align="center">
-<sub>Figura 27 - Wireframe do formulário de cadastro</sub>
+<sub>Figura 26 - Wireframe do formulário de cadastro</sub>
 <img src="../assets/images/documentos/Wireframe_Desktop_Cinco.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -639,7 +634,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp;Para desktop, ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
 
 <div align="center">
-<sub>Figura 28 - Wireframe da tela do questionário</sub>
+<sub>Figura 27 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0008.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -648,30 +643,30 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 
 <div align="center">
-<sub>Figura 29 - Wireframe da tela do questionário</sub>
+<sub>Figura 28 - Wireframe da tela do questionário</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0007.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 30 - Wireframe da tela do administrador</sub>
+<sub>Figura 29 - Wireframe da tela do administrador</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0011.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 31 - Wireframe da tela do administrador</sub>
+<sub>Figura 30 - Wireframe da tela do administrador</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0012.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 32 - Wireframe da tela de Contatos</sub>
+<sub>Figura 31 - Wireframe da tela de Contatos</sub>
 <img src="../assets/images/documentos/Untitled (5)_page-0013.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Na Figura 23, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 25, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 27 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a _User Story_ 3.
+&nbsp;&nbsp;&nbsp;&nbsp; Na Figura 22, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 24, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 26 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a _User Story_ 3.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Portanto, por meio do _wireframe_ é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
 
@@ -681,7 +676,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.1 Cores
 
-&nbsp;&nbsp;&nbsp;&nbsp;No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir (Figura 33), é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
+&nbsp;&nbsp;&nbsp;&nbsp;No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir (Figura 32), é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
 
 **Alice Blue | #D9F0FF | rgb(217, 240, 255)**
 
@@ -704,7 +699,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu site, criando um espaço intrigante e cativante para os visitantes.
 
 <div align="center">
-<sub>Figura 33 - Paleta de cores</sub>
+<sub>Figura 32 - Paleta de cores</sub>
 <img src="../assets/images/documentos/Colors.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -713,26 +708,26 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp; A tipografia desempenha um papel fundamental na experiência do usuário em um site. Ela não apenas comunica o conteúdo textual, mas também influencia a legibilidade, a acessibilidade e a estética geral da página. A escolha da fonte certa pode transmitir a personalidade da marca, estabelecer a hierarquia visual do conteúdo e até mesmo influenciar as emoções dos visitantes.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências) (Figura 34). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
+&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências) (Figura 33). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
 
 <div align="center">
-<sub>Figura 34 - Roboto</sub>
+<sub>Figura 33 - Roboto</sub>
 <img src="../assets/images/documentos/Roboto.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 35). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
+&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 34). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
 <div align="center">
-<sub>Figura 35 - Cabin</sub>
+<sub>Figura 34 - Cabin</sub>
 <img src="../assets/images/documentos/Cabin.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 36). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 35). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 <div align="center">
-<sub>Figura 36 - Poppins</sub>
+<sub>Figura 35 - Poppins</sub>
 <img src="../assets/images/documentos/Poppins.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -774,15 +769,15 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp;Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A figura 32 representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
+&nbsp;&nbsp;&nbsp;&nbsp;A Figura x representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
 
 <div align="center">
-<sub>Figura 32 - Logo</sub>
+<sub>Figura x - Logo</sub>
 <img src="../assets/images/documentos/logoInspa.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelo INSPA (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura 33) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
+&nbsp;&nbsp;&nbsp;&nbsp;As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura x) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
 
 <div align="center">
 <sub>Figura 33 - Imagem que ilustra o INSPA</sub>
@@ -839,8 +834,8 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 &nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
 
  <div align="center">
-<sub>Figura 40 - Exemplo de tela de formulário</sub>
-<img src="../assets/images/documentos/forms_mobile.png" width="100%" height="auto">
+<sub>Figura 40 - Exemplo de tela de formulário (atualizado Sprint 4)</sub>
+<img src="../assets/images/formulario-atualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -850,7 +845,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha booleana, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com os botões "anterior" e "próximo".
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com setas.
 
  <div align="center">
 <sub>Figura 42 - Tela de relátorio</sub>
@@ -948,15 +943,14 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 
 ```sql
 CREATE TABLE users (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     email VARCHAR(255) NOT NULL,
-    password VARCHAR(255) NOT NULL,
-    researcher BOOLEAN NOT NULL DEFAULT 0
+    isAdmin BOOLEAN NOT NULL DEFAULT 0
 );
 
 CREATE TABLE contact_user_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     full_name VARCHAR(255),
     social_name VARCHAR(150),
     phone INTEGER,
@@ -964,8 +958,8 @@ CREATE TABLE contact_user_forms (
 );
 
 CREATE TABLE user_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     age INTEGER(5),
     gender VARCHAR(10),
     education VARCHAR(100),
@@ -981,14 +975,14 @@ CREATE TABLE user_forms (
 );
 
 CREATE TABLE other_pets (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     cats INTEGER,
     dogs INTEGER,
     other INTEGER
 );
 
 CREATE TABLE why_dog (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     child_company BOOLEAN DEFAULT NULL,
     adult_company BOOLEAN DEFAULT NULL,
     appearance BOOLEAN DEFAULT NULL,
@@ -1005,22 +999,22 @@ CREATE TABLE why_dog (
 );
 
 CREATE TABLE has_dog_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_user INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_user VARCHAR(255),
     name VARCHAR(50),
     gender VARCHAR(50),
     owner VARCHAR(50),
     neutered BOOLEAN,
     how_long INTEGER COMMENT 'How long you have the dog',
     is_first BOOLEAN COMMENT 'Is it your first dog',
-    id_other_pets INTEGER,
+    id_other_pets VARCHAR(255),
     dog_age INTEGER,
     breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
     where_got VARCHAR(150),
     payed BOOLEAN,
     age_got INTEGER COMMENT 'What age was it when you got it? Months',
     dog_personality VARCHAR(255),
-    id_why_dog INTEGER,
+    id_why_dog VARCHAR(255),
     good_characteristics VARCHAR(255),
     involved_people VARCHAR(255),
     have_dog_cant_keep BOOLEAN,
@@ -1033,20 +1027,20 @@ CREATE TABLE has_dog_forms (
 );
 
 CREATE TABLE had_dog_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     name VARCHAR(50),
     owner VARCHAR(50),
     how_long_with INTEGER COMMENT 'years',
     is_first BOOLEAN,
-    id_other_pets INTEGER,
+    id_other_pets VARCHAR(255),
     age_got INTEGER,
     neutered BOOLEAN,
     months_neutered INTEGER,
     breed VARCHAR(50),
     where_got VARCHAR(150),
     price DECIMAL,
-    id_why_dog INTEGER,
+    id_why_dog VARCHAR(255),
     characteristics_keep VARCHAR(255),
     who_chose_name VARCHAR(50),
     what_liked_most VARCHAR(255) COMMENT 'first weeks',
@@ -1064,15 +1058,15 @@ CREATE TABLE had_dog_forms (
 );
 
 CREATE TABLE never_had_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     dog_size VARCHAR(10),
     fur VARCHAR(10),
     color_preference VARCHAR(20),
     gender VARCHAR(10),
     age INTEGER,
     breed VARCHAR(100),
-    id_why_have_dog INTEGER,
+    id_why_have_dog VARCHAR(255),
     name VARCHAR(50),
     why_name VARCHAR(50),
     buy BOOLEAN DEFAULT 0,
@@ -1086,7 +1080,7 @@ CREATE TABLE never_had_forms (
 );
 
 CREATE TABLE why_have_dog (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
+    id VARCHAR(255) PRIMARY KEY,
     child_company BOOLEAN DEFAULT NULL,
     adult_company BOOLEAN DEFAULT NULL,
     parents_had BOOLEAN DEFAULT NULL,
@@ -1098,8 +1092,8 @@ CREATE TABLE why_have_dog (
 );
 
 CREATE TABLE dont_want_forms (
-    id INTEGER AUTO_INCREMENT PRIMARY KEY,
-    id_users INTEGER,
+    id VARCHAR(255) PRIMARY KEY,
+    id_users VARCHAR(255),
     why VARCHAR(255),
     FOREIGN KEY (id_users) REFERENCES users(id)
 );
@@ -1139,7 +1133,7 @@ CREATE TABLE dont_want_forms (
 
 ## 3.6. WebAPI e endpoints
 
-Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
+Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto, para acessar a WebAPI basta utilizar da rota /pages.
   
 ### Endpoints
 
@@ -1158,6 +1152,11 @@ Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
 * Este endpoint deleta um usuário específico com o ID passado na URL.
 #### PUT /userForms/:id
 * Este endpoint atualiza os dados de um usuário específico com o ID passado na URL.
+#### GET /userForms/showAllResponses
+* Este endpoint retorna todas as respostas de todos os formulários.
+#### GET /telaAdm
+* Este endpoint retorna as informações dos formulários para a view.
+
 
 #### POST /users
 * Este endpoint cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
@@ -1239,6 +1238,8 @@ Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto.
 * Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 #### DELETE /neverHadForm/:id
 * Este endpoint deleta um neverHadForm específico com o ID passado na URL.
+
+
   
 ### Exemplos de Uso
   
@@ -1506,7 +1507,72 @@ module.exports = {
 
 ## 4.2. Segunda versão da aplicação web (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da sua segunda versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão web, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o front-end e o back-end, além de melhorias na organização e estilização das telas já produzidas.
+
+<div align="center">
+<sub>Figura 56 - Tela de login</sub>
+<img src="../assets/images/documentos/login.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela de login já estilizada e funcional, seguindo os feedbacks na review da sprint 3.
+
+<div align="center">
+<sub>Figura 57 - Nova tela dos formulários</sub>
+<img src="../assets/images/documentos/nullform.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela dos formulários, que recebemos pontos de melhoria na ultima review e providenciamos a nova estilização e funcionalidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Na segunda versão da aplicação, um dos principais aprimoramentos foi a inclusão de uma tela de administração, destinada a fornecer aos administradores do sistema ferramentas adicionais para gerenciar e analisar os dados coletados.
+
+<div align="center">
+<sub>Figura 58 - Tela dos administradores </sub>
+<img src="../assets/images/documentos/telaAdm.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tela do administrador foi cuidadosamente projetada para ser intuitiva e eficiente, proporcionando acesso fácil a diversas funcionalidades essenciais. Uma dessas funcionalidades foi a capacidade de baixar os dados em formato JSON para análise posterior ou integração com outras ferramentas.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ao acessar a tela de administração, os usuários autorizados podem visualizar uma visão geral dos dados coletados, incluindo estatísticas-chave e insights importantes. Além disso, eles têm a opção de exportar todos os dados ou filtrar por critérios específicos antes de baixar o arquivo JSON.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa funcionalidade de exportação em JSON oferece aos administradores flexibilidade e controle sobre como os dados são utilizados e compartilhados. Eles podem, por exemplo, realizar análises personalizadas, importar os dados em outros sistemas ou compartilhá-los com partes interessadas relevantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, alguns testes unitários foram realizados no código, abaixo encontra-se um exemplo:
+
+JS
+const assert = require("assert");
+const sinon = require("sinon");
+const controller = require("../../api/controllers/ContactsController");
+const { mockAsync, RESPONSE, USER } = require("../util");
+
+describe("ContactsController", () => {
+  it("Deve formatar o número de telefone", async () => {
+    //arrange
+    const formatPhoneNumberStub = mockAsync(
+      sails.helpers,
+      "format-number",
+      "99999999999"
+    );
+    const databaseStub = mockAsync(Contact, "create", true);
+    const req = {
+      body: USER,
+    };
+
+    //act
+    const result = await controller.create(req, RESPONSE);
+
+    //assert
+    assert.deepStrictEqual(result, true);
+    assert.strictEqual(databaseStub.calledOnce, true);
+  });
+});
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; *Dificuldades:* A realização dos testes e as alterações do front protagonizaram as dificuldades enfrentadas pela equipe nessa sprint, mas conseguimos entregar a segunda versão da aplicação web.
 
 ## 4.3. Terceira versão da aplicação web (sprint 4)
 

@@ -8,14 +8,15 @@
 module.exports = {
   create: async (req, res) => {
     try {
-      if (req.body.reason) {
-        req.body.reason = await sails.helpers.toLowerCase(req.body.reason);
-      }      
-      
-      const userId = await sails.helpers.getUserId(req.headers.authorization);
-      req.body.user_id = userId;
+      // if (req.body.why) {
+      //   req.body.why = await sails.helpers.toLowerCase(req.body.why);
+      // }      
+      const jwt = req.headers.authorization;
+      req.body.id_user = await sails.helpers.getUserId(jwt);
 
-      const dontWantForm = await DontWantForm.create(req.body).fetch();
+      sails.log(req.body);
+
+      const dontWantForm = await DontWantForm.create(req.body)/*.fetch()*/;
       return res.json(dontWantForm);
 
     } catch (err) {

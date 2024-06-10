@@ -207,8 +207,9 @@
       <div class="right-side-content">
         <a class="navbar-brand" href="#">
           <img
-            src="\images\cachorrinho.png"
-            alt="Logo Abandono Zero"
+            id="dog-image"
+            src="images/cachorro-olhoaberto.png"
+            alt="Imagem cachorro de olho aberto"
             class="d-inline-block align-top"
             width="500"
             height="500"
@@ -218,6 +219,34 @@
     </div>
   </div>
 </div>
+
+<script>
+const passwordField = document.getElementById('password');
+const dogImage = document.getElementById('dog-image');
+let isFieldActive = false;
+
+passwordField.addEventListener('mouseenter', function() {
+if (!isFieldActive) {
+  dogImage.src = 'images/cachorrinho.png';
+}
+});
+
+passwordField.addEventListener('mouseleave', function() {
+if (!isFieldActive) {
+  dogImage.src = 'images/cachorro-olhoaberto.png';
+}
+});
+
+passwordField.addEventListener('focus', function() {
+isFieldActive = true;
+dogImage.src = 'images/cachorrinho.png';
+});
+
+passwordField.addEventListener('blur', function() {
+isFieldActive = false;
+dogImage.src = 'images/cachorro-olhoaberto.png';
+});
+</script>
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
@@ -248,6 +277,8 @@
     }else {
       alert('Email ou senha incorretos!');
     }
-    alert(result.message);
   })
 </script>
+
+
+
