@@ -1,8 +1,7 @@
-// test/lifecycle.test.js
 var sails = require("sails");
 
 before(function (done) {
-  this.timeout(10000);
+  this.timeout(5000);
 
   sails.lift(
     {
@@ -10,7 +9,10 @@ before(function (done) {
       log: { level: "warn" },
     },
     function (err) {
-      if (err) return done(err);
+      if (err) {
+        return done(err);
+      }
+
       return done();
     }
   );

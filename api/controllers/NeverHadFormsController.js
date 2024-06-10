@@ -12,7 +12,7 @@ module.exports = {
             const jwt = req.headers.authorization;
             const userId = await sails.helpers.getUserId(jwt);
             req.body.id_user = userId;
-            const neverHadForm = await NeverHadForm.create(req.body).fetch();
+            const neverHadForm = await NeverHadForm.create(req.body)/*.fetch()*/;
             return res.json(neverHadForm);
         } catch (err) {
             return res.serverError(err);
@@ -40,7 +40,7 @@ module.exports = {
 
     update: async function (req, res) {
         try {
-            const updatedNeverHadForm = await NeverHadForm.updateOne({ id: req.params.id }).set(req.body);
+            const updatedNeverHadForm = await NeverHadForm.updateOne({ id: req.params.id })/*.set(req.body)*/;
             if (!updatedNeverHadForm) return res.notFound();
             return res.json(updatedNeverHadForm);
         } catch (err) {
