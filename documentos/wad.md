@@ -1507,7 +1507,72 @@ module.exports = {
 
 ## 4.2. Segunda versão da aplicação web (sprint 3)
 
-*Descreva e ilustre aqui o desenvolvimento da sua segunda versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão web, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o front-end e o back-end, além de melhorias na organização e estilização das telas já produzidas.
+
+<div align="center">
+<sub>Figura 56 - Tela de login</sub>
+<img src="../assets/images/documentos/login.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela de login já estilizada e funcional, seguindo os feedbacks na review da sprint 3.
+
+<div align="center">
+<sub>Figura 57 - Nova tela dos formulários</sub>
+<img src="../assets/images/documentos/nullform.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela dos formulários, que recebemos pontos de melhoria na ultima review e providenciamos a nova estilização e funcionalidade.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Na segunda versão da aplicação, um dos principais aprimoramentos foi a inclusão de uma tela de administração, destinada a fornecer aos administradores do sistema ferramentas adicionais para gerenciar e analisar os dados coletados.
+
+<div align="center">
+<sub>Figura 58 - Tela dos administradores </sub>
+<img src="../assets/images/documentos/telaAdm.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;A tela do administrador foi cuidadosamente projetada para ser intuitiva e eficiente, proporcionando acesso fácil a diversas funcionalidades essenciais. Uma dessas funcionalidades foi a capacidade de baixar os dados em formato JSON para análise posterior ou integração com outras ferramentas.
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;Ao acessar a tela de administração, os usuários autorizados podem visualizar uma visão geral dos dados coletados, incluindo estatísticas-chave e insights importantes. Além disso, eles têm a opção de exportar todos os dados ou filtrar por critérios específicos antes de baixar o arquivo JSON.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essa funcionalidade de exportação em JSON oferece aos administradores flexibilidade e controle sobre como os dados são utilizados e compartilhados. Eles podem, por exemplo, realizar análises personalizadas, importar os dados em outros sistemas ou compartilhá-los com partes interessadas relevantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, alguns testes unitários foram realizados no código, abaixo encontra-se um exemplo:
+
+JS
+const assert = require("assert");
+const sinon = require("sinon");
+const controller = require("../../api/controllers/ContactsController");
+const { mockAsync, RESPONSE, USER } = require("../util");
+
+describe("ContactsController", () => {
+  it("Deve formatar o número de telefone", async () => {
+    //arrange
+    const formatPhoneNumberStub = mockAsync(
+      sails.helpers,
+      "format-number",
+      "99999999999"
+    );
+    const databaseStub = mockAsync(Contact, "create", true);
+    const req = {
+      body: USER,
+    };
+
+    //act
+    const result = await controller.create(req, RESPONSE);
+
+    //assert
+    assert.deepStrictEqual(result, true);
+    assert.strictEqual(databaseStub.calledOnce, true);
+  });
+});
+
+
+
+&nbsp;&nbsp;&nbsp;&nbsp; *Dificuldades:* A realização dos testes e as alterações do front protagonizaram as dificuldades enfrentadas pela equipe nessa sprint, mas conseguimos entregar a segunda versão da aplicação web.
 
 ## 4.3. Terceira versão da aplicação web (sprint 4)
 
