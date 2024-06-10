@@ -9,6 +9,8 @@ module.exports = {
     emailLogin: async function (req, res){
         let emailAddress = req.body.emailAddress;
         let password = req.body.password
+        console.log(emailAddress)
+        console.log(password)
 
         try {
             const result = await auth.signInWithEmailAndPassword(auth.getAuth(), emailAddress, password);
@@ -19,7 +21,6 @@ module.exports = {
             console.log(err);
             return res.status(500).json({err: err.message});
         }
-
 
     },
 
@@ -61,7 +62,6 @@ module.exports = {
             res.sendStatus(403);
         }
     }
-    
 };
   
 

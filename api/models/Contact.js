@@ -3,14 +3,15 @@ const { v4: uuidv4 } = require('uuid');
 module.exports = {
 
   attributes: {
+    
     id: {
       type: 'string',
       columnName: 'id',
       required: true,
       unique: true
     },
-    id_users: {
-      model: 'User',
+    id_user: {
+      model: 'user',
       //required: true,
     },
     full_name: {
