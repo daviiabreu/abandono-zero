@@ -1,38 +1,7 @@
 const assert = require("assert");
 const controller = require("../../api/controllers/NeverHadFormsController");
-const sinon = require("sinon");
+const { mockAsync, NEVERHADFORM, RESPONSE } = require("../util");
 
-const NEVERHADFORM = {
-  id: "e0d4b6ab-039c-4dbf-b780-f1de4a32201a",
-  id_user: "cce825bf-09d5-4c8e-a9be-9f4f4a9dba5d",
-  dog_size: "small",
-  fur: "xxx",
-  color_preference: "red",
-  gender: "male",
-  age: 5,
-  breed: "Spitz",
-  id_why_have_dog: "959aa0fa-2bd6-4a54-8586-6efc1f9317fb",
-  name: "Zoio",
-  why_name: "kcsn osos aoidsojv asoidoa",
-  buy_or_adopt: "buy",
-  when_include: 12,
-  expected_personality: "cute",
-  dog_expenses: "Yes",
-  dog_expenses_value: 5000
-}
-
-const mockAsync = (model, module, result = null) => {
-  return sinon.stub(model, module).resolves(result);
-};
-
-const RESPONSE = {
-  json: function (data) {
-    return data;
-  },
-  serverError: function (error) {
-    throw error;
-  }
-};
 
 
 describe("NeverHadFormsController", () => {
@@ -41,12 +10,13 @@ describe("NeverHadFormsController", () => {
     const databaseStub = mockAsync(NeverHadForm, "create", true);
     const req = {
       body: NEVERHADFORM,
+      headers: { authorization: "eyASCacascSACoIJNdcuiascAP" }
     };
 
     const result = await controller.create(req, RESPONSE);
 
     assert.strictEqual(databaseStub.calledOnce, true);
-    assert.deepStrictEqual(result, NEVERHADFORM);
+    assert.deepStrictEqual(result, true);
   });
 
   it("Deve retornar todos os formulários criados", async() => {
