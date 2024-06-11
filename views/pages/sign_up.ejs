@@ -63,7 +63,7 @@
     box-shadow: 3px 5px 4px rgba(10, 32, 54, 0.25);
     border-radius: 16px;
   }
-  .img {
+  .dog-img {
     display: flex;
     justify-content: center;
   }
@@ -112,6 +112,12 @@
   .nav-icon-telephone {
     filter: invert(100%);
     margin-left: 32px; /* Espaçamento entre o ícone e o texto */
+  }
+  @media (max-width: 768px) {
+    .img,
+    .right-side-content {
+      display: none;
+    }
   }
 </style>
 <header class="cabecalho">
@@ -204,7 +210,7 @@
           <img
             src="\images\cachorrinho.png"
             alt="Logo Abandono Zero"
-            class="d-inline-block align-top"
+            class="img"
             width="500"
             height="500"
           />
@@ -219,19 +225,21 @@
 
 <script>
   // Adiciona um evento de envio ao formulário
-  const formSignup = document.getElementById('add-user-form');
-  formSignup.addEventListener('submit', async (event) => {
+  const formSignup = document.getElementById("add-user-form");
+  formSignup.addEventListener("submit", async (event) => {
     event.preventDefault();
 
-    const emailAddress = document.getElementById('email').value;
-    const password = document.getElementById('password').value;
-    const passwordConfirmation = document.getElementById('passwordConfirmation').value;
+    const emailAddress = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const passwordConfirmation = document.getElementById(
+      "passwordConfirmation"
+    ).value;
 
     var erro;
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if(!emailAddress || !password || !passwordConfirmation){
+    if (!emailAddress || !password || !passwordConfirmation) {
       erro = "Por favor, preencha todos os campos para continuar!";
     } else if (!emailRegex.test(emailAddress)) {
       erro = "Formato de email inválido.";
@@ -239,11 +247,11 @@
     } else if (password !== passwordConfirmation) {
       erro = "Senhas diferentes";
       return;
-    } else if (password.length < 6){
-      erro = 'A senha deve conter no mínimo 6 caracteres';
+    } else if (password.length < 6) {
+      erro = "A senha deve conter no mínimo 6 caracteres";
       return;
     } else {
-      erro = 'Tente novamente mais tarde.'
+      erro = "Tente novamente mais tarde.";
     }
 
     const emailequal = document.getElementById("email").value;
@@ -252,34 +260,32 @@
       return;
     }
 
-    const response = await fetch('/authCadastro', {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json'},
+    const response = await fetch("/authCadastro", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         emailAddress: emailAddress,
-        password: password
-      })
+        password: password,
+      }),
     });
 
-      const result = await response.json();
-      alert("Usuário criado com sucesso!");
-      localStorage.setItem('user', result);
-      window.location.href = "/formsresenha";
+    const result = await response.json();
+    alert("Usuário criado com sucesso!");
+    localStorage.setItem("user", result);
+    window.location.href = "/formsresenha";
 
-      const addToDB = await fetch('/users', {
-      method: 'POST',
+    const addToDB = await fetch("/users", {
+      method: "POST",
       headers: {
-        'Content-Type': 'application/json',
-        Authentication: result
+        "Content-Type": "application/json",
+        Authentication: result,
       },
       body: JSON.stringify({
         emailAddress: emailAddress,
-        isAdmin: false
-      })
+        isAdmin: false,
+      }),
     });
 
     const adicionaDB = await addToDB.json();
-
   });
-
 </script>

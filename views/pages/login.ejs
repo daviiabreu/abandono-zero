@@ -112,8 +112,8 @@
     padding: 5px 10px;
     box-shadow: 3px 5px 4px rgba(10, 32, 54, 0.25);
     border-radius: 16px;
-    margin-top: 10px;
-    margin-left: 205px;
+    display: inline;
+    margin-left: 32px;
   }
   .nav-item {
     display: flex;
@@ -124,6 +124,12 @@
   .nav-icon-telephone {
     filter: invert(100%);
     margin-left: 32px; /* Espaçamento entre o ícone e o texto */
+  }
+  @media (max-width: 768px) {
+    .img,
+    .right-side-content {
+      display: none;
+    }
   }
 </style>
 <header class="cabecalho">
@@ -210,7 +216,7 @@
             id="dog-image"
             src="images/cachorro-olhoaberto.png"
             alt="Imagem cachorro de olho aberto"
-            class="d-inline-block align-top"
+            class="img"
             width="500"
             height="500"
           />
@@ -221,64 +227,59 @@
 </div>
 
 <script>
-const passwordField = document.getElementById('password');
-const dogImage = document.getElementById('dog-image');
-let isFieldActive = false;
+  const passwordField = document.getElementById("password");
+  const dogImage = document.getElementById("dog-image");
+  let isFieldActive = false;
 
-passwordField.addEventListener('mouseenter', function() {
-if (!isFieldActive) {
-  dogImage.src = 'images/cachorrinho.png';
-}
-});
+  passwordField.addEventListener("mouseenter", function () {
+    if (!isFieldActive) {
+      dogImage.src = "images/cachorrinho.png";
+    }
+  });
 
-passwordField.addEventListener('mouseleave', function() {
-if (!isFieldActive) {
-  dogImage.src = 'images/cachorro-olhoaberto.png';
-}
-});
+  passwordField.addEventListener("mouseleave", function () {
+    if (!isFieldActive) {
+      dogImage.src = "images/cachorro-olhoaberto.png";
+    }
+  });
 
-passwordField.addEventListener('focus', function() {
-isFieldActive = true;
-dogImage.src = 'images/cachorrinho.png';
-});
+  passwordField.addEventListener("focus", function () {
+    isFieldActive = true;
+    dogImage.src = "images/cachorrinho.png";
+  });
 
-passwordField.addEventListener('blur', function() {
-isFieldActive = false;
-dogImage.src = 'images/cachorro-olhoaberto.png';
-});
+  passwordField.addEventListener("blur", function () {
+    isFieldActive = false;
+    dogImage.src = "images/cachorro-olhoaberto.png";
+  });
 </script>
 
 <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
 
 <script>
-  const formLogin = document.getElementById('form-login');
-  formLogin.addEventListener('submit', async (event) => {
+  const formLogin = document.getElementById("form-login");
+  formLogin.addEventListener("submit", async (event) => {
     event.preventDefault();
-    const emailAddress = document.getElementById('email').value;
-    const password = document.getElementById('password').value;
+    const emailAddress = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
 
-
-
-    const response = await fetch('/authLogin', {
-      method: 'POST',
+    const response = await fetch("/authLogin", {
+      method: "POST",
       headers: {
-        'Content-Type': 'application/json'
+        "Content-Type": "application/json",
       },
       body: JSON.stringify({
         emailAddress: emailAddress,
-        password: password
-      })
-    })
+        password: password,
+      }),
+    });
     const result = await response.json();
-    if(result){
-      localStorage.setItem('user', result);
-      window.location.href = '/formsresenha';
-    }else {
-      alert('Email ou senha incorretos!');
+    if (result) {
+      localStorage.setItem("user", result);
+      window.location.href = "/formsresenha";
+    } else {
+      alert("Email ou senha incorretos!");
     }
-  })
+  });
 </script>
-
-
-
