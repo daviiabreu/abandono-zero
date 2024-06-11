@@ -9,8 +9,6 @@ module.exports = {
     emailLogin: async function (req, res){
         let emailAddress = req.body.emailAddress;
         let password = req.body.password
-        console.log(emailAddress)
-        console.log(password)
 
         try {
             const result = await auth.signInWithEmailAndPassword(auth.getAuth(), emailAddress, password);

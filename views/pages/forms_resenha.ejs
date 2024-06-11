@@ -551,6 +551,26 @@
             }
         }
 
+        function nextForm(){
+            const relation = getDogRelate();
+            switch(relation){
+                case "Tenho cachorro": 
+                    return "/forms-presente";
+                    break;
+                case "Já tive cachorro": 
+                    return "/formspast";
+                    break;
+                case "Quero ter cachorro": 
+                    return "/forms-future";
+                    break;
+                case "Não quero":
+                    return "/nullform";
+                    break;
+                default: 
+                    return "/end";
+            }
+        }
+
 
         // document.getElementById('okBtn').addEventListener('click', () => {
         //     if (currentPage === pages.length - 1) {
@@ -611,7 +631,7 @@
                 const data = await response.json();
                 console.log(data);
 
-                window.location.href = "/end";
+                window.location.href = nextForm();
             } catch (error) {
                 console.error('Error:', error);
             }
