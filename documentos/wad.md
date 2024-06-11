@@ -1588,6 +1588,211 @@ describe("ContactsController", () => {
 
 *Liste e descreva os testes automatizados planejados para sua solução. Posicione aqui também o relatório de testes (através de link ou transcrito para estrutura markdown)*
 
+Os testes servem para verificar as funcionalidades do código, a partir deles, é possível identificar o que está acontecendo no projeto, buscando verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController
+
+```
+const assert = require('assert');
+const sinon = require('sinon');
+const controller = require('../../api/controllers/DontWantFormsController');
+const { mockAsync, RESPONSE, REASON } = require('../util');
+const sails = require('sails');
+
+describe('DontWantFormsController', () => {
+
+    afterEach(() => {
+        sinon.restore();
+    });
+
+    describe('create', () => {
+        it('Deve criar a resposta com sucesso', async () => {
+            // Arrange
+            const createStub = mockAsync(DontWantForm, "create", REASON);
+            const getUserIdStub = sinon.stub(sails.helpers, 'getUserId').resolves(REASON.id);
+            const req = {
+                body: REASON,
+                headers: {
+                    authorization: "fff"
+                }
+            };
+
+            // Act   
+            const result = await controller.create(req, RESPONSE);
+
+            // Assert
+            assert.deepStrictEqual(result, REASON);
+            assert.strictEqual(createStub.calledOnce, true);
+            assert.strictEqual(getUserIdStub.calledOnce, true);
+        });
+
+        it('Deve retornar erro ao criar a resposta', async () => {
+            // Arrange
+            const createStub = mockAsync(DontWantForm, "create").rejects(new Error('Error'));
+            const getUserIdStub = sinon.stub(sails.helpers, 'getUserId').resolves(REASON.id);
+            const req = {
+                body: REASON,
+                headers: {
+                    authorization: "fff"
+                }
+            };
+
+            // Act & Assert
+            await assert.rejects(async () => {
+                await controller.create(req, RESPONSE);
+            }, Error);
+        });
+    });
+
+    describe('getAll', () => {
+        it('Deve retornar todos os DontWantForms', async () => {
+            // Arrange
+            const findStub = mockAsync(DontWantForm, "find", [REASON]);
+            const req = {};
+            const res = {
+                view: sinon.spy(),
+                serverError: sinon.spy()
+            };
+
+            // Act   
+            await controller.getAll(req, res);
+
+            // Assert
+            assert(findStub.calledOnce);
+            assert(res.view.calledOnceWith("dontwantforms/list", { dontWantForms: [REASON] }));
+        });
+
+        it('Deve retornar erro ao buscar DontWantForms', async () => {
+            // Arrange
+            const findStub = mockAsync(DontWantForm, "find").rejects(new Error('Error'));
+            const req = {};
+            const res = {
+                view: sinon.spy(),
+                serverError: sinon.spy()
+            };
+
+            // Act   
+            await controller.getAll(req, res);
+
+            // Assert
+            assert(findStub.calledOnce);
+            assert(res.serverError.calledOnce);
+        });
+    });
+
+    describe('update', () => {
+        it('Deve atualizar DontWantForm com sucesso', async () => {
+            // Arrange
+            const updateStub = mockAsync(DontWantForm, "update", true);
+            const toLowerCaseStub = sinon.stub(sails.helpers, 'toLowerCase').resolves('reason');
+            const req = {
+                params: { id: REASON.id },
+                body: { reason: 'REASON' }
+            };
+            const res = {
+                json: sinon.spy(),
+                serverError: sinon.spy()
+            };
+
+            // Act   
+            await controller.update(req, res);
+
+            // Assert
+            assert(updateStub.calledOnceWith({ id: req.params.id }, req.body));
+            assert(res.json.calledOnceWith({ message: "DontWantForm updated successfully" }));
+        });
+
+        it('Deve retornar erro ao atualizar DontWantForm', async () => {
+            // Arrange
+            const updateStub = mockAsync(DontWantForm, "update").rejects(new Error('Error'));
+            const toLowerCaseStub = sinon.stub(sails.helpers, 'toLowerCase').resolves('reason');
+            const req = {
+                params: { id: REASON.id },
+                body: { reason: 'REASON' }
+            };
+            const res = {
+                json: sinon.spy(),
+                serverError: sinon.spy()
+            };
+
+            // Act   
+            await controller.update(req, res);
+
+            // Assert
+            assert(updateStub.calledOnce);
+            assert(res.serverError.calledOnce);
+        });
+    });
+});
+
+```
+
+Segue a cobertura de testes completa do projeto:
+
+| File                              | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
+|-----------------------------------|---------|----------|---------|---------|-------------------------
+| All files                         |   50.53 |     13.6 |   51.48 |   50.85 | 
+| controllers                       |   83.56 |    52.17 |      96 |   85.66 | 
+|  AuthController.js                |   93.93 |       50 |     100 |   93.93 | 60-62
+|  ContactsController.js            |   39.13 |        0 |   66.66 |      45 | 12-19,30-32,39-40      
+|  DontWantFormsController.js       |     100 |       50 |     100 |     100 | 38
+|  HadDogFormsController.js         |     100 |      100 |     100 |     100 | 
+|  HasDogFormsController.js         |      68 |        0 |     100 |      68 | 20,32,43-47,58-62      
+|  NeverHadFormsController.js       |      90 |       50 |     100 |     100 | 34-54
+|  OtherPetsController.js           |    86.2 |    66.66 |     100 |   88.46 | 8,36-37
+|  UserFormsController.js           |      80 |       75 |     100 |   79.48 | 16,36,55,65,75,84,88-89
+|  UsersController.js               |   84.61 |       75 |     100 |   84.61 | 7,46-51
+|  WhyDogsController.js             |    86.2 |    66.66 |     100 |   88.46 | 15,43-44
+|  WhyHaveDogController.js          |     100 |      100 |     100 |     100 | 
+| controllers/account               |   13.72 |        0 |       0 |   13.72 | 
+|  logout.js                        |   16.66 |        0 |       0 |   16.66 | 38-49
+|  update-billing-card.js           |   33.33 |        0 |       0 |   33.33 | 57-66
+|  update-password.js               |   33.33 |      100 |       0 |   33.33 | 24-27
+|  update-profile.js                |    3.03 |        0 |       0 |    3.03 | 35-146
+|  view-account-overview.js         |      50 |        0 |       0 |      50 | 23
+|  view-edit-password.js            |      50 |      100 |       0 |      50 | 21
+|  view-edit-profile.js             |      50 |      100 |       0 |      50 | 21
+| controllers/dashboard             |      50 |      100 |       0 |      50 | 
+|  view-welcome.js                  |      50 |      100 |       0 |      50 | 22
+| controllers/entrance              |   10.41 |        0 |       0 |   10.41 | 
+|  confirm-email.js                 |    3.12 |        0 |       0 |    3.12 | 52-154
+|  login.js                         |    8.33 |        0 |       0 |    8.33 | 77-114
+|  send-password-recovery-email.js  |   14.28 |        0 |       0 |   14.28 | 35-53
+|  signup.js                        |    8.33 |        0 |       0 |    8.33 | 71-122
+|  update-password-and-login.js     |    9.09 |        0 |       0 |    9.09 | 44-74
+|  view-confirmed-email.js          |      50 |      100 |       0 |      50 | 22
+|  view-forgot-password.js          |      25 |        0 |       0 |      25 | 27-31
+|  view-login.js                    |      25 |        0 |       0 |      25 | 26-30
+|  view-new-password.js             |    12.5 |        0 |       0 |    12.5 | 37-50
+|  view-signup.js                   |      25 |        0 |       0 |      25 | 26-30
+| controllers/legal                 |      50 |      100 |       0 |      50 | 
+|  view-privacy.js                  |      50 |      100 |       0 |      50 | 22                      
+|  view-terms.js                    |      50 |      100 |       0 |      50 | 22
+| helpers                           |   27.14 |     8.82 |   16.66 |   27.14 | 
+|  broadcast-session-change.js      |     100 |      100 |     100 |     100 | 
+|  capitalize.js                    |   33.33 |      100 |       0 |   33.33 | 10-11
+|  format-number.js                 |   16.66 |        0 |       0 |   16.66 | 17-27
+|  get-user-id.js                   |   77.77 |       50 |     100 |   77.77 | 32,37
+|  redact-user.js                   |      25 |        0 |       0 |      25 | 24-26
+|  sanitizeHelper.js                |   33.33 |      100 |       0 |   33.33 | 17-18
+|  send-template-email.js           |    2.77 |        0 |       0 |    2.77 | 79-276
+|  to-lower-case.js                 |   33.33 |      100 |       0 |   33.33 | 19-20
+| hooks/custom                      |   31.08 |    18.18 |      40 |   31.94 | 
+|  index.js                         |   31.08 |    18.18 |      40 |   31.94 | 28,77-248
+| models                            |   47.61 |      100 |       0 |   47.61 | 
+|  Contact.js                       |      50 |      100 |       0 |      50 | 33-34
+|  DontWantForm.js                  |      50 |      100 |       0 |      50 | 24-25
+|  HadDogForm.js                    |   33.33 |      100 |       0 |   33.33 | 120-124
+|  HasDogForm.js                    |      50 |      100 |       0 |      50 | 93-94
+|  NeverHadForm.js                  |      50 |      100 |       0 |      50 | 72-73
+|  OtherPet.js                      |      50 |      100 |       0 |      50 | 30-31
+|  User.js                          |      50 |      100 |       0 |      50 | 28-29
+|  UserForm.js                      |      50 |      100 |       0 |      50 | 67-68
+|  WhyDog.js                        |      50 |      100 |       0 |      50 | 56-57
+|  WhyHaveDog.js                    |      50 |      100 |       0 |      50 | 41-42
+| policies                          |      20 |        0 |       0 |      20 | 
+|  is-logged-in.js                  |      25 |        0 |       0 |      25 | 18-24
+|  is-super-admin.js                |   16.
+
+
 ## 5.2. Testes de usabilidade (sprint 5)
 
 ### 5.2.1 Registros de testes e melhorias
