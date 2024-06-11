@@ -1,17 +1,10 @@
-/**
- * WhyDogController.js
- *
- * @description :: Server-side actions for handling incoming requests.
- * @help        :: See https://sailsjs.com/docs/concepts/actions
- */
-
 module.exports = {
 
     create: async function (req, res) {
         try {
             const userId = await sails.helpers.getUserId(req.headers.authorization);
             req.body.user_id = userId;
-            const otherPet = await OtherPet.create(req.body).fetch();
+            const otherPet = await OtherPet.create(req.body).fetch(); // Corrigido
             return res.json(otherPet);
         } catch (err) {
             return res.serverError(err);
@@ -29,7 +22,7 @@ module.exports = {
 
     getById: async function (req, res) {
         try {
-            const otherPet = await otherPet.findOne({ id: req.params.id });
+            const otherPet = await OtherPet.findOne({ id: req.params.id }); // Corrigido
             if (!otherPet) return res.notFound();
             return res.json(otherPet);
         } catch (err) {
@@ -39,7 +32,7 @@ module.exports = {
 
     update: async function (req, res) {
         try {
-            const updatedOtherPet = await OtherPet.updateOne({ id: req.params.id }).set(req.body);
+            const updatedOtherPet = await OtherPet.updateOne({ id: req.params.id }).set(req.body); // Corrigido
             if (!updatedOtherPet) return res.notFound();
             return res.json(updatedOtherPet);
         } catch (err) {
@@ -49,9 +42,9 @@ module.exports = {
 
     delete: async function (req, res) {
         try {
-            const deletedOtherPet = await otherPet.destroyOne({ id: req.params.id });
+            const deletedOtherPet = await OtherPet.destroyOne({ id: req.params.id }); // Corrigido
             if (!deletedOtherPet) return res.notFound();
-            return res.json({ message: "Why_dog entry deleted successfully" });
+            return res.json({ message: "OtherPet entry deleted successfully" }); // Corrigido
         } catch (err) {
             return res.serverError(err);
         }
