@@ -9,8 +9,6 @@ module.exports = {
     emailLogin: async function (req, res){
         let emailAddress = req.body.emailAddress;
         let password = req.body.password
-        console.log(emailAddress)
-        console.log(password)
 
         try {
             const result = await auth.signInWithEmailAndPassword(auth.getAuth(), emailAddress, password);
@@ -52,16 +50,17 @@ module.exports = {
 
     verifyLogin: async function(req, res){
         const token = req.body.token;
-        try{
+        try {
             const id = await sails.helpers.getUserId(token);
-            if(!id){
-                res.sendStatus(403);
+            if (!id) {
+                return res.sendStatus(403);
             }
-            return id
-        } catch(error){
-            res.sendStatus(403);
+            return res.json({ userId: id });
+        } catch (error) {
+            return res.sendStatus(403);
         }
     }
+    
 };
   
 
