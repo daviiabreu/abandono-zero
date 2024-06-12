@@ -10,7 +10,7 @@ module.exports = {
     try {
       const userId = await sails.helpers.getUserId(req.headers.authorization);
       req.body.user_id = userId;
-      const whyHaveDog = await WhyHaveDog.create(req.body);
+      const whyHaveDog = await WhyHaveDog.create(req.body).fetch();
       return res.json(whyHaveDog);
     } catch (err) {
       return res.serverError(err);

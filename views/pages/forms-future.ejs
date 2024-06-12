@@ -133,20 +133,14 @@
                 <label for="why_have_dog">Motivo:</label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <select required id="why_have_dog" name="why_have_dog" class="input">
-                            <option value="">Selecione</option>
-                            <option value="Companhia para crianças">Companhia para crianças</option>
-                            <option value="Acompanhamento para adulto(s)">Acompanhamento para adulto(s)</option>
-                            <option value="Seus pais tinham/tem">Seus pais tinham/tem</option>
-                            <option value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças
-                            </option>
-                            <option value="Porque amigos já tem">Porque amigos já tem</option>
-                            <option value="Para proteção da residência, de pessoas">Para proteção da residência, de
-                                pessoas</option>
-                            <option value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias
-                                sociais</option>
-                            <option value="Outros">Outros</option>
-                        </select>
+                        <input type="checkbox" id="child_company" value="Companhia para crianças">Companhia para crianças</input><br>
+                        <input type="checkbox" id="adult_company" value="Acompanhamento para adulto(s)">Acompanhamento para adulto(s)</input><br>
+                        <input type="checkbox" id="parents_had" value="Seus pais tinham/tem">Seus pais tinham/tem</input><br>
+                        <input type="checkbox" id="teach_responsibility" value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças</input><br>
+                        <input type="checkbox" id="friends_have" value="Porque amigos já tem">Porque amigos já tem</input><br>
+                        <input type="checkbox" id="protection" value="Para proteção da residência, de pessoas">Para proteção da residência, de pessoas</input><br>
+                        <input type="checkbox" id="tv" value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias sociais</input><br>
+                        <input type="checkbox" id="other_reason" value="Outros">Outros</input>
                     </div>
                 </div>
                 <br>
@@ -338,7 +332,6 @@
                 }
             }
         }
-
         // document.getElementById('okBtn').addEventListener('click', () => {
         //     if (currentPage === pages.length - 1) {
         //         document.getElementById('null-form').submit();
@@ -371,7 +364,34 @@
             const expected_personality = document.getElementById('expected_personality').value;
             const dog_expenses = document.getElementById('dog_expenses').value;
             const dog_expenses_value = document.getElementById('dog_expenses_value').value;
-            const why_have_dog = document.getElementById('why_have_dog').value;
+            var idWhyHaveDog;
+            try{
+                const r = await fetch('/whyHaveDog/create', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        authorization: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: "x",
+                        child_company: document.getElementById('child_company').checked,
+                        adult_company: document.getElementById('adult_company').checked,
+                        parents_had: document.getElementById('parents_had').checked,
+                        teach_responsibility: document.getElementById('teach_responsibility').checked,
+                        friends_have: document.getElementById('friends_have').checked,
+                        protection: document.getElementById('protection').checked,
+                        tv: document.getElementById('tv').checked,
+                        other: document.getElementById('other_reason').value
+                    })
+                });
+
+                const d = await r.json();
+                idWhyHaveDog = d.id;
+            }catch(err){
+                console.log(err);
+            }
+ 
+
 
             try {
                 const response = await fetch('/neverHadForm', {
@@ -395,7 +415,7 @@
                         expected_personality: expected_personality,
                         dog_expenses: dog_expenses,
                         dog_expenses_value: dog_expenses_value,
-                        why_have_dog: why_have_dog
+                        id_why_have_dog: idWhyHaveDog
                     })
                 });
 
