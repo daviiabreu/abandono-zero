@@ -41,7 +41,7 @@
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 5)
+# <a name="c1"></a>1. Introdução
 
 &nbsp;&nbsp;&nbsp;&nbsp; A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
 
@@ -171,7 +171,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação web proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
 
-### 2.1.6. Matriz de Riscos (sprint 1)
+### 2.1.6. Matriz de Riscos
 
 &nbsp;&nbsp;&nbsp;&nbsp; A matriz de riscos desempenha um papel crucial na gestão de projetos e no gerenciamento de riscos, sendo uma ferramenta visual que facilita a identificação, classificação e avaliação dos riscos e oportunidades em um projeto. Tipicamente, os riscos são organizados com base em sua probabilidade e impacto, oferecendo uma visão clara dos desafios principais que podem impactar o sucesso do projeto. Ao priorizar esforços de mitigação e desenvolver estratégias, as equipes de projeto podem lidar de forma eficaz com os riscos identificados. Em suma, a matriz de riscos é essencial para tomar decisões informadas e garantir que os projetos estejam prontos para enfrentar obstáculos ou aproveitar oportunidades (Figura 4).
 
@@ -277,7 +277,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
 
-## 2.3. User Stories (sprints 1 a 5)
+## 2.3. User Stories
 
 &nbsp;&nbsp;&nbsp;&nbsp; O _User Stories_ é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
@@ -388,9 +388,9 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 </div>
 
 
-# <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
+# <a name="c3"></a>3. Projeto da Aplicação Web 
 
-## 3.1. Arquitetura (sprints 1)
+## 3.1. Arquitetura
 
 &nbsp;&nbsp;&nbsp;&nbsp; MVC é um padrão de arquitetura de _software_ que é dividida em 3 camadas:
  * _View_: É a camada de interação com usuário, tudo que o usuário consegue enxergar está presente nessa camada
@@ -670,7 +670,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 &nbsp;&nbsp;&nbsp;&nbsp; Portanto, por meio do _wireframe_ é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
 
-## 3.3. Guia de estilos (sprints 2 e 3)
+## 3.3. Guia de estilos
 
 &nbsp;&nbsp;&nbsp;&nbsp;Um guia de estilos, segundo [[18]](#7-referências-sprints-1-a-5), é um conjunto de diretrizes de design que definem como um determinado produto, projeto ou marca deve ser apresentado. Ele é usado para garantir consistência e coesão em projetos, comunicações e produtos. Assim, o guia não é apenas um conjunto de diretrizes estáticas, mas sim um recurso dinâmico que orienta o processo de design em todas as etapas do projeto. Portanto, deve-se usar os elementos do Guia de Estilos para todo o desenvolvimento do projeto, a fim de garantir a consistência entre as diversas interfaces. Dessa forma, deve-se utilizar cores, fontes, ícones e imagens presentes nesta seção de acordo com a inteção na construção de cada interface e com a descrição aqui documentada.
 
@@ -745,24 +745,24 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 | Ícones | Descrição |
 | ------- | -------- |
-| <img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">   | A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória. |
-| <img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">   | A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.   | 
-| <img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">   | A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.   | 
-| <img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">   |  A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais _clean_.   | 
-| <img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">   | A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.   | 
-|<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">  | A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados. | 
-| <img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">   | A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.| 
-|  <img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">  | A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto. | 
-|  <img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">  | A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home". | 
-| <img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto. | 
-| <img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto"> |  A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.| 
-| <img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto"> | A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site. | 
-| <img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto"> | A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje. | 
-| <img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto"> | A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados. | 
-| <img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto"> |  A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães. | 
-| <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
-| <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
-| <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
+| <img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória. |
+| <img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.   | 
+| <img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.   | 
+| <img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">   |  A figura ao lado representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais _clean_.   | 
+| <img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">   | A figura ao lado representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.   | 
+|<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.| 
+|  <img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto. | 
+|  <img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home". | 
+| <img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto. | 
+| <img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto"> |  A figura ao lado representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.| 
+| <img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site. | 
+| <img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje. | 
+| <img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto"> |  A figura ao lado representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães. | 
+| <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
+| <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
+| <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
 
 <sup>Fonte: Material produzido pelos autores(2024) </sup>
 </div>
@@ -797,7 +797,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido por Portal Clinica Veterinária (2023)</sup>
 </div>
 
-## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
+## 3.4 Protótipo de alta fidelidade
 
  &nbsp;&nbsp;&nbsp;&nbsp;Ao contrário do protótipo de baixa fidelidade, que busca apenas mostrar posicionamento e informações gerais, o protótipo de alta fidelidade procura detalhar o máximo possível do produto final, representando fielmente o que vai ser entregue. Com isso, o parceiro de projeto darão um feedback mais preciso sobre os estilos, cores e fontes.
 
@@ -910,7 +910,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-## 3.5. Modelagem do banco de dados (sprints 2 e 3)
+## 3.5. Modelagem do banco de dados
 
 ### 3.5.1. Modelo relacional
 &nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[17]](#7-referências-sprints-1-a-5).
@@ -1305,7 +1305,7 @@ DELETE /otherPet/821437
 
 # <a name="c4"></a>4. Desenvolvimento da Aplicação Web
 
-## 4.1. Primeira versão da aplicação web (sprint 2)
+## 4.1. Primeira versão da aplicação web
 
 &nbsp;&nbsp;&nbsp;&nbsp;A primeira etapa da criação da aplicação foi a escolha das tecnologias, foram elas:
 * Sails: Framework que busca facilitar o desenvolvimento do site. O sails já possui muita coisa pronta, isso auxilia o desenvolvedor a programar com menos dificuldades.
@@ -1519,7 +1519,7 @@ module.exports = {
 * Estilização completa de todas as telas do website.
 * Navegação entre as telas.
 
-## 4.2. Segunda versão da aplicação web (sprint 3)
+## 4.2. Segunda versão da aplicação web
 
 &nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão web, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o front-end e o back-end, além de melhorias na organização e estilização das telas já produzidas.
 
@@ -1588,27 +1588,27 @@ describe("ContactsController", () => {
 
 &nbsp;&nbsp;&nbsp;&nbsp; *Dificuldades:* A realização dos testes e as alterações do front protagonizaram as dificuldades enfrentadas pela equipe nessa sprint, mas conseguimos entregar a segunda versão da aplicação web.
 
-## 4.3. Terceira versão da aplicação web (sprint 4)
+## 4.3. Terceira versão da aplicação web
 
 *Descreva e ilustre aqui o desenvolvimento da sua terceira versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
 
-## 4.4. Versão final da aplicação web (sprint 5)
+## 4.4. Versão final da aplicação web 
 
 *Descreva e ilustre aqui o desenvolvimento da última versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Relatório de testes automatizados (sprint 4)
+## 5.1. Relatório de testes automatizados
 
 *Liste e descreva os testes automatizados planejados para sua solução. Posicione aqui também o relatório de testes (através de link ou transcrito para estrutura markdown)*
 
-## 5.2. Testes de usabilidade (sprint 5)
+## 5.2. Testes de usabilidade 
 
 ### 5.2.1 Registros de testes e melhorias
 
 *Posicione aqui as tabelas com enunciados de tarefas, etapas e resultados de testes de usabilidade. Ou utilize um link para seu relatório de testes (mantenha o link sempre público para visualização)*
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+# <a name="c6"></a>6. Conclusões e trabalhos futuros
 
 *Escreva de que formas a solução da aplicação web atingiu os objetivos descritos na seção 2 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
 
@@ -1616,7 +1616,7 @@ describe("ContactsController", () => {
 
 *Relacione também quaisquer outras ideias que o grupo tenha para melhorias futuras*
 
-# <a name="c7"></a>7. Referências (sprints 1 a 5)
+# <a name="c7"></a>7. Referências
 
 [1] TAPI módulo 2 2024, parceiro INSPA
 
