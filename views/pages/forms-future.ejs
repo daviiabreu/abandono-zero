@@ -8,12 +8,85 @@
     <link href="assets/styles/forms-future.css" rel="stylesheet" />
     <title>Formulário Futuro</title>
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            background-image: url('../assets/images/fundo.png');
+        }
+
+        .progress {
+            margin-top: 20px;
+        }
+
+        .main {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .main_alert {
+            margin-bottom: 20px;
+        }
+
         .form-page {
             display: none;
         }
 
         .form-page.active {
             display: block;
+        }
+
+        .main_question {
+            margin-bottom: 20px;
+        }
+
+        .main_answer_box {
+            margin-bottom: 20px;
+        }
+
+        .wave-group {
+            position: relative;
+        }
+
+        .input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .label {
+            position: absolute;
+            top: 0;
+            left: 10px;
+            color: #999;
+            font-size: 12px;
+            transition: all 0.2s;
+        }
+
+        .input:focus+.label,
+        .input:not(:placeholder-shown)+.label {
+            top: -20px;
+            left: 5px;
+            font-size: 10px;
+            color: #007bff;
+        }
+
+        .main_footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 10px; 
         }
     </style>
 </head>
@@ -69,16 +142,6 @@
                     <div class="wave-group">
                         <input required id="color_preference" name="color_preference" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -98,16 +161,6 @@
                     <div class="wave-group">
                         <input required id="age" name="age" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -155,16 +208,6 @@
                     <div class="wave-group">
                         <input id="other_reason" name="other_reason" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -184,16 +227,6 @@
                     <div class="wave-group">
                         <input id="dog_name" name="dog_name" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -202,22 +235,13 @@
                     <div class="wave-group">
                         <input id="name_reason" name="name_reason" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
             </div>
 
             <!-- Página 3 -->
             <div id="page-3" class="form-page">
+                <div
                 <div class="main_question">
                     <h3>Informações adicionais sobre a adoção/compra</h3>
                 </div>
@@ -238,16 +262,6 @@
                     <div class="wave-group">
                         <input required id="when_include" name="when_include" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -256,16 +270,6 @@
                     <div class="wave-group">
                         <input required id="expected_personality" name="expected_personality" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
                 <br>
@@ -285,28 +289,16 @@
                     <div class="wave-group">
                         <input required id="dog_expenses_value" name="dog_expenses_value" type="text" class="input">
                         <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
                     </div>
                 </div>
             </div>
 
             <div class="main_footer">
-                <div class="button_style">
-                    <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
-                </div>
                 <div class="main_navigation">
                     <div class="btn-group" role="group" aria-label="Basic example">
-                        <button type="button" class="btn btn-primary" id="prevBtn">∧</button>
-                        <button type="button" class="btn btn-primary" id="nextBtn">∨</button>
+                        <button type="button" class="btn btn-primary" id="prevBtn">Anterior</button>
+                        <button type="button" class="btn btn-primary" id="nextBtn">Próximo</button>
+                        <button type="submit" class="btn btn-primary" id="okBtn">Enviar</button>
                     </div>
                 </div>
             </div>
@@ -321,6 +313,20 @@
             pages.forEach((pageElement, index) => {
                 pageElement.classList.toggle('active', index === page);
             });
+            if (page === pages.length - 1) {
+                document.getElementById('okBtn').style.display = 'block';
+                document.getElementById('nextBtn').style.display = 'none';
+             } else {
+                document.getElementById('okBtn').style.display = 'none';
+                document.getElementById('nextBtn').style.display = 'block';
+            }
+
+        if(page === 0){
+            document.getElementById('prevBtn').style.display = 'none';
+        }
+        else{
+            document.getElementById('prevBtn').style.display = 'block';
+        }
         }
 
         function changePage(direction) {
