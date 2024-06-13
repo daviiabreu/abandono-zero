@@ -841,7 +841,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
  <div align="center">
 <sub>Figura 41 - Exemplo de tela de formulário</sub>
-<img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
+<img src="../assets/images/forms2mobileatualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -857,7 +857,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Figura 43 - Tela de dashboard</sub>
-<img src="../assets/images/documentos/dashboard_mobile.png" width="100%" height="auto">
+<img src="../assets/images/dashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
