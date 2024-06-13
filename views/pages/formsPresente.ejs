@@ -495,10 +495,10 @@
             changePage(1);
         });
 
-        var selected = "";
+        var selected;
         function radioSave(name) {
-            var options = document.getElementsByName(name);
-            for(var i = 0; i < options.length; i++) {
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
                 if(options[i].checked) {
                     selected = options[i].value;
                     break;
@@ -511,17 +511,16 @@
             return radioSave(name) === "Sim";
         }
 
+        var chose = [];
         function checkboxSave (name){
-            var options = document.getElementsByName(name);
-            var selected = [];
-            for(var i = 0; i < options.length; i++) {
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
                 if(options[i].checked) {
-                    selected[i] = true;
+                    chose[i] = true;
                 } else {
-                    selected[i] = false;
+                    chose[i] = false;
                 }
             }
-            return selected;
         }
 
         
@@ -561,19 +560,19 @@
                     },
                     body: JSON.stringify({
                         id: 's',
-                        child_company: selected[0],
-                        adult_company: selected[1],
-                        appearance: selected[2],
-                        dog_company: selected[3],
-                        teach_responsibility: selected[4],
-                        friends: selected[5],
-                        protection: selected[6],
-                        help_old_owner: selected[7],
-                        save_life: selected[8],
-                        cuteness: selected[9],
-                        he_chose_me: selected[10],
-                        gift: selected[11],
-                        other: selected[12]
+                        child_company: chose[0],
+                        adult_company: chose[1],
+                        appearance: chose[2],
+                        dog_company: chose[3],
+                        teach_responsibility: chose[4],
+                        friends: chose[5],
+                        protection: chose[6],
+                        help_old_owner: chose[7],
+                        save_life: chose[8],
+                        cuteness: chose[9],
+                        he_chose_me: chose[10],
+                        gift: chose[11],
+                        other: chose[12]
                     })
                 });
 
