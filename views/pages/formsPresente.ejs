@@ -1,238 +1,97 @@
 <!DOCTYPE html>
 <html lang="pt">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/styles/formsPresente.css" rel="stylesheet" />
-    <title>Formulário Multipáginas</title>
-    <style>
-        .form-page {
-            display: none;
-        }
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/styles/formsPresente.css" rel="stylesheet" />
+        <title>Formulário Multipáginas</title>
+        <style>
+            .form-page {
+                display: none;
+            }
 
-        .form-page.active {
-            display: block;
-        }
-    </style>
-</head>
+            .form-page.active {
+                display: block;
+            }
+        </style>
+    </head>
 
-<body>
-    <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0"
-        aria-valuemax="100" style="height: 5px">
-        <div class="progress-bar" style="width: 50%"></div>
-    </div>
-
-    <div class="main">
-        <div class="main_alert">
-            <div class="alert alert-primary" role="alert">
-                Atenção! Esse formulário é para coleta de informações sobre seu pet.
-            </div>
+    <body>
+        <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="25" aria-valuemin="0"
+            aria-valuemax="100" style="height: 5px">
+            <div class="progress-bar" style="width: 50%"></div>
         </div>
 
-        <form id="pet-form">
-            <!-- Página 0 -->
-            <div id="page-0" class="form-page active">
-                <div class="main_question">
-                    <h3>Qual o nome do seu cachorro?</h3>
+        <div class="main">
+            <div class="main_alert">
+                <div class="alert alert-primary" role="alert">
+                    Atenção! Esse formulário é para coleta de informações sobre seu pet.
                 </div>
-                <br>
-                <label for="dogName"></label>
-                <div class="main_answer_box">
-                    <div class="wave-group">
-                        <input required id="dogName" name="dogName" type="text" class="input">
-                        <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
-                    <h3>Qual o gênero do cachorro?</h3>
-                </div>
-                <br>
-                <div class="main_answer_box">
-                    <div class="radio-container">
-                        <label class="container" for="dogGender_m">
-                            <input type="radio" id="dogGender_m" name="dogGender" value="Macho">
-                            <div class="checkmark"></div>
-                            Macho
-                        </label>
-                        <label class="container" for="dogGender_f">
-                            <input type="radio" id="dogGender_f" name="dogGender" value="Fêmea">
-                            <div class="checkmark"></div>
-                            Fêmea
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
-                    <h3>Pertence a você ou outro membro da família?</h3>
-                </div>
-                <br>
-                <label for="ownership"></label>
-                <div class="main_answer_box">
-                    <div class="wave-group">
-                        <input required id="ownership" name="ownership" type="text" class="input">
-                        <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
-                    <h3>O cachorro é castrado?</h3>
-                </div>
-                <br>
-                <div class="main_answer_box">
-                    <div class="radio-container">
-                        <label class="container" for="neutered_yes">
-                            <input type="radio" id="neutered_yes" name="neutered" value="Sim">
-                            <div class="checkmark"></div>
-                            Sim
-                        </label>
-                        <label class="container" for="neutered_no">
-                            <input type="radio" id="neutered_no" name="neutered" value="Não">
-                            <div class="checkmark"></div>
-                            Não
-                        </label>
-                        <label class="container" for="neutered_dk">
-                            <input type="radio" id="neutered_dk" name="neutered" value="Não sei">
-                            <div class="checkmark"></div>
-                            Não sei
-                        </label>
-                    </div>
-                </div>
-                <button type="submit">TESTE</button>
             </div>
 
-            <!-- Página 1 -->
-            <div id="page-1" class="form-page">
-                <div class="main_question">
-                    <h3>O cachorro está com você a quanto tempo?</h3>
-                </div>
-                <br>
-                <label for="howLong"></label>
-                <div class="main_answer_box">
-                    <div class="wave-group">
-                        <input required id="howLong" name="howLong" type="number" min="1" max="100" class="input">
-                        <span class="bar"></span>
-                        <label class="label">
-                            <span class="label-char0" style="--index: 0">R</span>
-                            <span class="label-char1" style="--index: 1">e</span>
-                            <span class="label-char2" style="--index: 2">s</span>
-                            <span class="label-char3" style="--index: 3">p</span>
-                            <span class="label-char4" style="--index: 4">o</span>
-                            <span class="label-char5" style="--index: 5">s</span>
-                            <span class="label-char6" style="--index: 6">t</span>
-                            <span class="label-char7" style="--index: 7">a</span>
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
-                    <h3>É o seu primeiro cão?</h3>
-                </div>
-                <br>
-                <div class="main_answer_box">
-                    <div class="radio-container">
-                        <label class="container" for="isFirstDog_yes">
-                            <input type="radio" id="isFirstDog_yes" name="isFirstDog" value="Sim">
-                            <div class="checkmark"></div>
-                            Sim
-                        </label>
-                        <label class="container" for="isFirstDog_no">
-                            <input type="radio" id="isFirstDog_no" name="isFirstDog" value="Não">
-                            <div class="checkmark"></div>
-                            Não
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
-                    <h3>Quantos outros pets vivem na casa?</h3>
-                </div>
-                <br>
-                <div class="main_answer_box">
-                    <div class="radio-container">
-                        <label class="container" for="otherPets_1">
-                            <input type="radio" id="otherPets_1" name="otherPets" value="1">
-                            <div class="checkmark"></div>
-                            1
-                        </label>
-                        <label class="container" for="otherPets_2">
-                            <input type="radio" id="otherPets_2" name="otherPets" value="2">
-                            <div class="checkmark"></div>
-                            2
-                        </label>
-                        <label class="container" for="otherPets_3">
-                            <input type="radio" id="otherPets_3" name="otherPets" value="3">
-                            <div class="checkmark"></div>
-                            3
-                        </label>
-                        <label class="container" for="otherPets_4">
-                            <input type="radio" id="otherPets_4" name="otherPets" value="4">
-                            <div class="checkmark"></div>
-                            4
-                        </label>
-                        <label class="container" for="otherPets_5">
-                            <input type="radio" id="otherPets_5" name="otherPets" value="5 ou mais">
-                            <div class="checkmark"></div>
-                            5 ou mais
-                        </label>
-                    </div>
-                </div>
-                <div class="main_question">
+            <form id="pet-form">
+                <!-- Página 0 -->
+                <div id="page-0" class="form-page active">
                     <div class="main_question">
-                        <h3>Qual a idade do cachorro?</h3>
+                        <h3>Qual o nome do seu cachorro?</h3>
+                    </div>
+                    <br>
+                    <label for="dogName"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="dogName" name="dogName" type="text" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>Qual o gênero do cachorro?</h3>
                     </div>
                     <br>
                     <div class="main_answer_box">
                         <div class="radio-container">
-                            <label class="container" for="dogAge_1">
-                                <input type="radio" id="dogAge_1" name="dogAge" value="menor que 3 meses">
+                            <label class="container" for="dogGender_m">
+                                <input type="radio" id="dogGender_m" name="dogGender" value="Macho">
                                 <div class="checkmark"></div>
-                                menor que 3 meses
+                                Macho
                             </label>
-                            <label class="container" for="dogAge_2">
-                                <input type="radio" id="dogAge_2" name="dogAge" value="de 3 a 6 meses">
+                            <label class="container" for="dogGender_f">
+                                <input type="radio" id="dogGender_f" name="dogGender" value="Fêmea">
                                 <div class="checkmark"></div>
-                                de 3 a 6 meses
+                                Fêmea
                             </label>
-                            <label class="container" for="dogAge_3">
-                                <input type="radio" id="dogAge_3" name="dogAge" value="de 6 a 9 meses">
+                        </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>Pertence a você ou outro membro da família?</h3>
+                    </div>
+                    <br>
+                    <label for="ownership"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="ownership" name="ownership" type="text" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>O cachorro é castrado?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="neutered_yes">
+                                <input type="radio" id="neutered_yes" name="neutered" value="Sim">
                                 <div class="checkmark"></div>
-                                de 6 a 9 meses
+                                Sim
                             </label>
-                            <label class="container" for="dogAge_4">
-                                <input type="radio" id="dogAge_4" name="dogAge" value="de 9 a 12 meses">
+                            <label class="container" for="neutered_no">
+                                <input type="radio" id="neutered_no" name="neutered" value="Não">
                                 <div class="checkmark"></div>
-                                de 9 a 12 meses
+                                Não
                             </label>
-                            <label class="container" for="dogAge_5">
-                                <input type="radio" id="dogAge_5" name="dogAge" value="de 1 a 2 anos">
-                                <div class="checkmark"></div>
-                                de 1 a 2 anos
-                            </label>
-                            <label class="container" for="dogAge_6">
-                                <input type="radio" id="dogAge_6" name="dogAge" value="2 anos ou mais">
-                                <div class="checkmark"></div>
-                                2 anos ou mais
-                            </label>
-                            <label class="container" for="dogAge_7">
-                                <input type="radio" id="dogAge_7" name="dogAge" value="Não sei">
+                            <label class="container" for="neutered_dk">
+                                <input type="radio" id="neutered_dk" name="neutered" value="Não sei">
                                 <div class="checkmark"></div>
                                 Não sei
                             </label>
@@ -240,338 +99,376 @@
                     </div>
                 </div>
 
-                    <!-- Página 2 -->
-                <div id="page-2" class="form-page">
+                <!-- Página 1 -->
+                <div id="page-1" class="form-page">
+                    <div class="main_question">
+                        <h3>O cachorro está com você a quanto tempo?</h3>
+                    </div>
+                    <br>
+                    <label for="howLong"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="howLong" name="howLong" type="number" min="1" max="100" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>É o seu primeiro cão?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="isFirstDog_yes">
+                                <input type="radio" id="isFirstDog_yes" name="isFirstDog" value="Sim">
+                                <div class="checkmark"></div>
+                                Sim
+                            </label>
+                            <label class="container" for="isFirstDog_no">
+                                <input type="radio" id="isFirstDog_no" name="isFirstDog" value="Não">
+                                <div class="checkmark"></div>
+                                Não
+                            </label>
+                        </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>Quantos outros pets vivem na casa?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="otherPets_1">
+                                <input type="radio" id="otherPets_1" name="otherPets" value="1">
+                                <div class="checkmark"></div>
+                                0
+                            </label>
+                            <label class="container" for="otherPets_1">
+                                <input type="radio" id="otherPets_1" name="otherPets" value="1">
+                                <div class="checkmark"></div>
+                                1
+                            </label>
+                            <label class="container" for="otherPets_2">
+                                <input type="radio" id="otherPets_2" name="otherPets" value="2">
+                                <div class="checkmark"></div>
+                                2
+                            </label>
+                            <label class="container" for="otherPets_3">
+                                <input type="radio" id="otherPets_3" name="otherPets" value="3">
+                                <div class="checkmark"></div>
+                                3
+                            </label>
+                            <label class="container" for="otherPets_4">
+                                <input type="radio" id="otherPets_4" name="otherPets" value="4">
+                                <div class="checkmark"></div>
+                                4
+                            </label>
+                            <label class="container" for="otherPets_5">
+                                <input type="radio" id="otherPets_5" name="otherPets" value="5 ou mais">
+                                <div class="checkmark"></div>
+                                5 ou mais
+                            </label>
+                        </div>
+                    </div>
+                    <div class="main_question">
                         <div class="main_question">
-                            <h3>Qual a raça?</h3>
+                            <h3>Qual a idade do cachorro?</h3>
                         </div>
                         <br>
                         <div class="main_answer_box">
                             <div class="radio-container">
-                                <label class="container" for="breed_defined">
-                                    <input type="radio" id="breed_defined" name="breed" value="Definida">
+                                <label class="container" for="dogAge_1">
+                                    <input type="radio" id="dogAge_1" name="dogAge" value="menor que 3 meses">
                                     <div class="checkmark"></div>
-                                    Definida
+                                    menor que 3 meses
                                 </label>
-                                <label class="container" for="breed_undefined">
-                                    <input type="radio" id="breed_undefined" name="breed" value="Não definida">
+                                <label class="container" for="dogAge_2">
+                                    <input type="radio" id="dogAge_2" name="dogAge" value="de 3 a 6 meses">
                                     <div class="checkmark"></div>
-                                    Não definida
+                                    de 3 a 6 meses
                                 </label>
-                                <label class="container" for="breed_mix">
-                                    <input type="radio" id="breed_mix" name="breed" value="Mistura de raças">
+                                <label class="container" for="dogAge_3">
+                                    <input type="radio" id="dogAge_3" name="dogAge" value="de 6 a 9 meses">
                                     <div class="checkmark"></div>
-                                    Mistura de raças
+                                    de 6 a 9 meses
                                 </label>
-                            </div>
-                        </div>
-                        <div class="main_question">
-                            <h3>Conte sobre onde você conseguiu o cachorro (Abrigo, conhecido, loja de animais, etc).
-                            </h3>
-                        </div>
-                        <br>
-                        <label for="whereGot"></label>
-                        <div class="main_answer_box">
-                            <div class="wave-group">
-                                <input required id="whereGot" name="whereGot" type="text" class="input">
-                                <span class="bar"></span>
-                                <label class="label">
-                                    <span class="label-char0" style="--index: 0">R</span>
-                                    <span class="label-char1" style="--index: 1">e</span>
-                                    <span class="label-char2" style="--index: 2">s</span>
-                                    <span class="label-char3" style="--index: 3">p</span>
-                                    <span class="label-char4" style="--index: 4">o</span>
-                                    <span class="label-char5" style="--index: 5">s</span>
-                                    <span class="label-char6" style="--index: 6">t</span>
-                                    <span class="label-char7" style="--index: 7">a</span>
-                                </label>
-                            </div>
-                        </div>
-                        <div class="main_question">
-                            <h3>Você pagou para adquirir o cachorro?</h3>
-                        </div>
-                        <br>
-                        <div class="main_answer_box">
-                            <div class="radio-container">
-                                <label class="container" for="payed_yes">
-                                    <input type="radio" id="payed_yes" name="payed" value="Sim">
+                                <label class="container" for="dogAge_4">
+                                    <input type="radio" id="dogAge_4" name="dogAge" value="de 9 a 12 meses">
                                     <div class="checkmark"></div>
-                                    Sim
+                                    de 9 a 12 meses
                                 </label>
-                                <label class="container" for="payed_no">
-                                    <input type="radio" id="payed_no" name="payed" value="Não">
+                                <label class="container" for="dogAge_5">
+                                    <input type="radio" id="dogAge_5" name="dogAge" value="de 1 a 2 anos">
                                     <div class="checkmark"></div>
-                                    Não
+                                    de 1 a 2 anos
                                 </label>
-                            </div>
-                        </div>
-
-                        <div class="main_question">
-                            <h3>Qual idade o cachorro tinha quando você o pegou?</h3>
-                        </div>
-                        <br>
-                        <label for="ageGot"></label>
-                        <div class="main_answer_box">
-                            <div class="wave-group">
-                                <input required id="ageGot" name="ageGot" type="number" min="1" max="100" class="input">
-                                <span class="bar"></span>
-                                <label class="label">
-                                    <span class="label-char0" style="--index: 0">R</span>
-                                    <span class="label-char1" style="--index: 1">e</span>
-                                    <span class="label-char2" style="--index: 2">s</span>
-                                    <span class="label-char3" style="--index: 3">p</span>
-                                    <span class="label-char4" style="--index: 4">o</span>
-                                    <span class="label-char5" style="--index: 5">s</span>
-                                    <span class="label-char6" style="--index: 6">t</span>
-                                    <span class="label-char7" style="--index: 7">a</span>
+                                <label class="container" for="dogAge_6">
+                                    <input type="radio" id="dogAge_6" name="dogAge" value="2 anos ou mais">
+                                    <div class="checkmark"></div>
+                                    2 anos ou mais
+                                </label>
+                                <label class="container" for="dogAge_7">
+                                    <input type="radio" id="dogAge_7" name="dogAge" value="Não sei">
+                                    <div class="checkmark"></div>
+                                    Não sei
                                 </label>
                             </div>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Página 3 -->
-                    <div id="page-3" class="form-page">
-                        <div class="main_question">
-                            <h3>Como você descreveria a personalidade do seu cachorro?</h3>
+                        <!-- Página 2 -->
+                <div id="page-2" class="form-page">
+                    <div class="main_question">
+                        <h3>Qual a raça?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="breed_defined">
+                                <input type="radio" id="breed_defined" name="breed" value="Definida">
+                                <div class="checkmark"></div>
+                                Definida
+                            </label>
+                            <label class="container" for="breed_undefined">
+                                <input type="radio" id="breed_undefined" name="breed" value="Não definida">
+                                <div class="checkmark"></div>
+                                Não definida
+                            </label>
+                            <label class="container" for="breed_mix">
+                                <input type="radio" id="breed_mix" name="breed" value="Mistura de raças">
+                                <div class="checkmark"></div>
+                                Mistura de raças
+                            </label>
                         </div>
-                        <br>
-                        <label for="dogPersonality"></label>
-                        <div class="main_answer_box">
-                            <div class="wave-group">
-                                <input required id="dogPersonality" name="dogPersonality" type="text" class="input">
-                                <span class="bar"></span>
-                                <label class="label">
-                                    <span class="label-char0" style="--index: 0">R</span>
-                                    <span class="label-char1" style="--index: 1">e</span>
-                                    <span class="label-char2" style="--index: 2">s</span>
-                                    <span class="label-char3" style="--index: 3">p</span>
-                                    <span class="label-char4" style="--index: 4">o</span>
-                                    <span class="label-char5" style="--index: 5">s</span>
-                                    <span class="label-char6" style="--index: 6">t</span>
-                                    <span class="label-char7" style="--index: 7">a</span>
-                                </label>
-                            </div>
+                    </div>
+                    <div class="main_question">
+                        <h3>Conte sobre onde você conseguiu o cachorro (Abrigo, conhecido, loja de animais, etc).
+                        </h3>
+                    </div>
+                    <br>
+                    <label for="whereGot"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="whereGot" name="whereGot" type="text" class="input">
+                            <span class="bar"></span>
                         </div>
-                        <div class="main_question">
-                            <h3>Porque você tem esse cachorro?</h3>
+                    </div>
+                    <div class="main_question">
+                        <h3>Você pagou para adquirir o cachorro?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="payed_yes">
+                                <input type="radio" id="payed_yes" name="payed" value="Sim">
+                                <div class="checkmark"></div>
+                                Sim
+                            </label>
+                            <label class="container" for="payed_no">
+                                <input type="radio" id="payed_no" name="payed" value="Não">
+                                <div class="checkmark"></div>
+                                Não
+                            </label>
                         </div>
-                        <br>
-                        <div class="main_answer_box">
-                            <div class="radio-container">
-                                <label class="container" for="whyDog_1">
-                                    <input type="radio" id="whyDog_1" name="whyDog" value="Companhia para crianças">
-                                    <div class="checkmark"></div>
-                                    Companhia para crianças
-                                </label>
-                                <label class="container" for="whyDog_2">
-                                    <input type="radio" id="whyDog_2" name="whyDog"
-                                        value="Acompanhamento para adulto(s)">
-                                    <div class="checkmark"></div>
-                                    Acompanhamento para adulto(s)
-                                </label>
-                                <label class="container" for="whyDog_3">
-                                    <input type="radio" id="whyDog_3" name="whyDog" value="Por sua aparência">
-                                    <div class="checkmark"></div>
-                                    Por sua aparência
-                                </label>
-                                <label class="container" for="whyDog_4">
-                                    <input type="radio" id="whyDog_4" name="whyDog"
-                                        value="Companhia para um cachorro que já mora na casa">
-                                    <div class="checkmark"></div>
-                                    Companhia para um cachorro que já mora na casa
-                                </label>
-                                <label class="container" for="whyDog_5">
-                                    <input type="radio" id="whyDog_5" name="whyDog"
-                                        value="Ensinar responsabilidade às crianças">
-                                    <div class="checkmark"></div>
-                                    Ensinar responsabilidade às crianças
-                                </label>
-                                <label class="container" for="whyDog_6">
-                                    <input type="radio" id="whyDog_6" name="whyDog" value="Porque amigos já tinham">
-                                    <div class="checkmark"></div>
-                                    Porque amigos já tinham
-                                </label>
-                                <label class="container" for="whyDog_7">
-                                    <input type="radio" id="whyDog_7" name="whyDog"
-                                        value="Para proteção da residência, de pessoas">
-                                    <div class="checkmark"></div>
-                                    Para proteção da residência, de pessoas
-                                </label>
-                                <label class="container" for="whyDog_8">
-                                    <input type="radio" id="whyDog_8" name="whyDog"
-                                        value="Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro">
-                                    <div class="checkmark"></div>
-                                    Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro
-                                </label>
-                                <label class="container" for="whyDog_9">
-                                    <input type="radio" id="whyDog_9" name="whyDog" value="Para salvar sua vida">
-                                    <div class="checkmark"></div>
-                                    Para salvar sua vida
-                                </label>
-                                <label class="container" for="whyDog_10">
-                                    <input type="radio" id="whyDog_10" name="whyDog"
-                                        value="Ele/ela era fofo e estava disponível ou foi um encantamento imediato">
-                                    <div class="checkmark"></div>
-                                    Ele/ela era fofo e estava disponível ou foi um encantamento imediato
-                                </label>
-                                <label class="container" for="whyDog_11">
-                                    <input type="radio" id="whyDog_11" name="whyDog" value="Ele me escolheu">
-                                    <div class="checkmark"></div>
-                                    Ele me escolheu
-                                </label>
-                                <label class="container" for="whyDog_12">
-                                    <input type="radio" id="whyDog_12" name="whyDog" value="Ele/ela foi um presente">
-                                    <div class="checkmark"></div>
-                                    Ele/ela foi um presente
-                                </label>
-                            </div>
-                        </div>
+                    </div>
 
-                        <div class="main_question">
-                            <h3>Caso você tenha outros motivos, descreva:</h3>
+                    <div class="main_question">
+                        <h3>Qual idade o cachorro tinha quando você o pegou?</h3>
+                    </div>
+                    <br>
+                    <label for="ageGot"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="ageGot" name="ageGot" type="number" min="1" max="100" class="input">
+                            <span class="bar"></span>
                         </div>
-                        <br>
-                        <label for="otherReasons"></label>
-                        <div class="main_answer_box">
-                            <div class="wave-group">
-                                <input required id="otherReasons" name="otherReasons" type="text" class="input">
-                                <span class="bar"></span>
-                                <label class="label">
-                                    <span class="label-char0" style="--index: 0">R</span>
-                                    <span class="label-char1" style="--index: 1">e</span>
-                                    <span class="label-char2" style="--index: 2">s</span>
-                                    <span class="label-char3" style="--index: 3">p</span>
-                                    <span class="label-char4" style="--index: 4">o</span>
-                                    <span class="label-char5" style="--index: 5">s</span>
-                                    <span class="label-char6" style="--index: 6">t</span>
-                                    <span class="label-char7" style="--index: 7">a</span>
-                                </label>
-                            </div>
+                    </div>
+                </div>
+
+                <!-- Página 3 -->
+                <div id="page-3" class="form-page">
+                    <div class="main_question">
+                        <h3>Como você descreveria a personalidade do seu cachorro?</h3>
+                    </div>
+                    <br>
+                    <label for="dogPersonality"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="dogPersonality" name="dogPersonality" type="text" class="input">
+                            <span class="bar"></span>
                         </div>
-
-                        <div class="main_question">
-                            <h3>Quem esteve presente na decisão de pegar o cachorro</h3>
+                    </div>
+                    <div class="main_question">
+                        <h3>Porque você tem esse cachorro?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="whyDog_1">
+                                <input type="checkbox" id="whyDog_1" name="whyDog" value="Companhia para crianças">
+                                <div class="checkmark"></div>
+                                Companhia para crianças
+                            </label>
+                            <label class="container" for="whyDog_2">
+                                <input type="checkbox" id="whyDog_2" name="whyDog"
+                                    value="Acompanhamento para adulto(s)">
+                                <div class="checkmark"></div>
+                                Acompanhamento para adulto(s)
+                            </label>
+                            <label class="container" for="whyDog_3">
+                                <input type="checkbox" id="whyDog_3" name="whyDog" value="Por sua aparência">
+                                <div class="checkmark"></div>
+                                Por sua aparência
+                            </label>
+                            <label class="container" for="whyDog_4">
+                                <input type="checkbox" id="whyDog_4" name="whyDog"
+                                    value="Companhia para um cachorro que já mora na casa">
+                                <div class="checkmark"></div>
+                                Companhia para um cachorro que já mora na casa
+                            </label>
+                            <label class="container" for="whyDog_5">
+                                <input type="checkbox" id="whyDog_5" name="whyDog"
+                                    value="Ensinar responsabilidade às crianças">
+                                <div class="checkmark"></div>
+                                Ensinar responsabilidade às crianças
+                            </label>
+                            <label class="container" for="whyDog_6">
+                                <input type="checkbox" id="whyDog_6" name="whyDog" value="Porque amigos já tinham">
+                                <div class="checkmark"></div>
+                                Porque amigos já tinham
+                            </label>
+                            <label class="container" for="whyDog_7">
+                                <input type="checkbox" id="whyDog_7" name="whyDog"
+                                    value="Para proteção da residência, de pessoas">
+                                <div class="checkmark"></div>
+                                Para proteção da residência, de pessoas
+                            </label>
+                            <label class="container" for="whyDog_8">
+                                <input type="checkbox" id="whyDog_8" name="whyDog"
+                                    value="Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro">
+                                <div class="checkmark"></div>
+                                Para ajudar um amigo/conhecido que não conseguiu ficar com o cachorro
+                            </label>
+                            <label class="container" for="whyDog_9">
+                                <input type="checkbox" id="whyDog_9" name="whyDog" value="Para salvar sua vida">
+                                <div class="checkmark"></div>
+                                Para salvar sua vida
+                            </label>
+                            <label class="container" for="whyDog_10">
+                                <input type="checkbox" id="whyDog_10" name="whyDog"
+                                    value="Ele/ela era fofo e estava disponível ou foi um encantamento imediato">
+                                <div class="checkmark"></div>
+                                Ele/ela era fofo e estava disponível ou foi um encantamento imediato
+                            </label>
+                            <label class="container" for="whyDog_11">
+                                <input type="checkbox" id="whyDog_11" name="whyDog" value="Ele me escolheu">
+                                <div class="checkmark"></div>
+                                Ele me escolheu
+                            </label>
+                            <label class="container" for="whyDog_12">
+                                <input type="checkbox" id="whyDog_12" name="whyDog" value="Ele/ela foi um presente">
+                                <div class="checkmark"></div>
+                                Ele/ela foi um presente
+                            </label>
                         </div>
-                        <br>
-                        <label for="involvedPeople"></label>
-                        <div class="main_answer_box">
-                            <div class="wave-group">
-                                <input required id="involvedPeople" name="involvedPeople" type="text" class="input">
-                                <span class="bar"></span>
-                                <label class="label">
-                                    <span class="label-char0" style="--index: 0">R</span>
-                                    <span class="label-char1" style="--index: 1">e</span>
-                                    <span class="label-char2" style="--index: 2">s</span>
-                                    <span class="label-char3" style="--index: 3">p</span>
-                                    <span class="label-char4" style="--index: 4">o</span>
-                                    <span class="label-char5" style="--index: 5">s</span>
-                                    <span class="label-char6" style="--index: 6">t</span>
-                                    <span class="label-char7" style="--index: 7">a</span>
-                                </label>
-                            </div>
+                    </div>
+
+                    <div class="main_question">
+                        <h3>Caso você tenha outros motivos, descreva:</h3>
+                    </div>
+                    <br>
+                    <label for="otherReasons"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="otherReasons" name="otherReasons" type="text" class="input">
+                            <span class="bar"></span>
                         </div>
+                    </div>
 
-                        <!-- Página 4 -->
-                        <div id="page-4" class="form-page">
-                            <div class="main_question">
-                                <h3>Você já teve um cão que não conseguiu manter em casa? Descreva a situação.</h3>
-                            </div>
-                            <br>
-                            <label for="cant_keep"></label>
-                            <div class="main_answer_box">
-                                <div class="wave-group">
-                                    <input required id="cant_keep" name="cant_keep" type="text" class="input">
-                                    <span class="bar"></span>
-                                    <label class="label">
-                                        <span class="label-char0" style="--index: 0">R</span>
-                                        <span class="label-char1" style="--index: 1">e</span>
-                                        <span class="label-char2" style="--index: 2">s</span>
-                                        <span class="label-char3" style="--index: 3">p</span>
-                                        <span class="label-char4" style="--index: 4">o</span>
-                                        <span class="label-char5" style="--index: 5">s</span>
-                                        <span class="label-char6" style="--index: 6">t</span>
-                                        <span class="label-char7" style="--index: 7">a</span>
-                                    </label>
-                                </div>
-                            </div>
+                    <div class="main_question">
+                        <h3>Quem esteve presente na decisão de pegar o cachorro</h3>
+                    </div>
+                    <br>
+                    <label for="involvedPeople"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="involvedPeople" name="involvedPeople" type="text" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                </div>
 
-                            <div class="main_question">
-                                <h3>Você levou o cachorro ao veterinário no último ano?</h3>
-                            </div>
-                            <br>
-                            <div class="main_answer_box">
-                                <div class="radio-container">
-                                    <label class="container" for="vetLastYear_yes">
-                                        <input type="radio" id="vetLastYear_yes" name="vetLastYear" value="Sim">
-                                        <div class="checkmark"></div>
-                                        Sim
-                                    </label>
-                                    <label class="container" for="vetLastYear_no">
-                                        <input type="radio" id="vetLastYear_no" name="vetLastYear" value="Não">
-                                        <div class="checkmark"></div>
-                                        Não
-                                    </label>
-                                </div>
-                            </div>
+                <!-- Página 4 -->
+                <div id="page-4" class="form-page">
+                    <div class="main_question">
+                        <h3>Você já teve um cão que não conseguiu manter em casa? Descreva a situação.</h3>
+                    </div>
+                    <br>
+                    <label for="cant_keep"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="cant_keep" name="cant_keep" type="text" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
 
-                            <div class="main_question">
-                                <h3>Quantas vezes já levou o cão ao veterinário?</h3>
-                            </div>
-                            <br>
-                            <label for="vetVisits"></label>
-                            <div class="main_answer_box">
-                                <div class="wave-group">
-                                    <input required id="vetVisits" name="vetVisits" type="number" min="1" max="100"
-                                        class="input">
-                                    <span class="bar"></span>
-                                    <label class="label">
-                                        <span class="label-char0" style="--index: 0">R</span>
-                                        <span class="label-char1" style="--index: 1">e</span>
-                                        <span class="label-char2" style="--index: 2">s</span>
-                                        <span class="label-char3" style="--index: 3">p</span>
-                                        <span class="label-char4" style="--index: 4">o</span>
-                                        <span class="label-char5" style="--index: 5">s</span>
-                                        <span class="label-char6" style="--index: 6">t</span>
-                                        <span class="label-char7" style="--index: 7">a</span>
-                                    </label>
-                                </div>
-                            </div>
+                    <div class="main_question">
+                        <h3>Você levou o cachorro ao veterinário no último ano?</h3>
+                    </div>
+                    <br>
+                    <div class="main_answer_box">
+                        <div class="radio-container">
+                            <label class="container" for="vetLastYear_yes">
+                                <input type="radio" id="vetLastYear_yes" name="vetLastYear" value="Sim">
+                                <div class="checkmark"></div>
+                                Sim
+                            </label>
+                            <label class="container" for="vetLastYear_no">
+                                <input type="radio" id="vetLastYear_no" name="vetLastYear" value="Não">
+                                <div class="checkmark"></div>
+                                Não
+                            </label>
+                        </div>
+                    </div>
 
-                            <div class="main_question">
-                                <h3>Se outra pessoa fosse adotar o seu cachorro, o que você diria sobre ele?</h3>
-                            </div>
-                            <br>
-                            <label for="aboutDog"></label>
-                            <div class="main_answer_box">
-                                <div class="wave-group">
-                                    <input required id="aboutDog" name="aboutDog" type="text" class="input">
-                                    <span class="bar"></span>
-                                    <label class="label">
-                                        <span class="label-char0" style="--index: 0">R</span>
-                                        <span class="label-char1" style="--index: 1">e</span>
-                                        <span class="label-char2" style="--index: 2">s</span>
-                                        <span class="label-char3" style="--index: 3">p</span>
-                                        <span class="label-char4" style="--index: 4">o</span>
-                                        <span class="label-char5" style="--index: 5">s</span>
-                                        <span class="label-char6" style="--index: 6">t</span>
-                                        <span class="label-char7" style="--index: 7">a</span>
-                                    </label>
-                                </div>
-                            </div>
-                            <button type="submit">Submit Teste</button>
-                            <div class="main_footer">
-                                <div class="button_style">
-                                    <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
-                                </div>
-                                <div class="main_navigation">
-                                    <div class="btn-group" role="group" aria-label="Basic example">
-                                        <button type="button" class="btn btn-primary" id="prevBtn">∧</button>
-                                        <button type="button" class="btn btn-primary" id="nextBtn">∨</button>
-                                    </div>
-                                </div>
-                            </div>
-        </form>
-    </div>
+                    <div class="main_question">
+                        <h3>Quantas vezes já levou o cão ao veterinário?</h3>
+                    </div>
+                    <br>
+                    <label for="vetVisits"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="vetVisits" name="vetVisits" type="number" min="1" max="100"
+                                class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+
+                    <div class="main_question">
+                        <h3>Se outra pessoa fosse adotar o seu cachorro, o que você diria sobre ele?</h3>
+                    </div>
+                    <br>
+                    <label for="aboutDog"></label>
+                    <div class="main_answer_box">
+                        <div class="wave-group">
+                            <input required id="aboutDog" name="aboutDog" type="text" class="input">
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main_footer">
+                    <div class="button_style">
+                        <button type="submit" class="btn btn-primary" id="okBtn">OK</button>
+                    </div>
+                    <div class="main_navigation">
+                        <div class="btn-group" role="group" aria-label="Basic example">
+                            <button type="button" class="btn btn-primary" id="prevBtn">∧</button>
+                            <button type="button" class="btn btn-primary" id="nextBtn">∨</button>
+                        </div>
+                    </div>
+                </div>      
+            </form>
+        </div>
 
     <script>
         let currentPage = 0;
@@ -590,14 +487,6 @@
             }
         }
 
-        document.getElementById('okBtn').addEventListener('click', () => {
-            if (currentPage === pages.length - 1) {
-                document.getElementById('pet-form').submit();
-            } else {
-                changePage(1);
-            }
-        });
-
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
         });
@@ -606,33 +495,94 @@
             changePage(1);
         });
 
+        var selected;
+        function radioSave(name) {
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    selected = options[i].value;
+                    break;
+                }
+            }
+            return selected;
+        }
+
+        function booleanSave(name){
+            return radioSave(name) === "Sim";
+        }
+
+        var chose = [];
+        function checkboxSave (name){
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    chose[i] = true;
+                } else {
+                    chose[i] = false;
+                }
+            }
+        }
+
+        
+
         document.getElementById('pet-form').addEventListener('submit', async (event) => {
             event.preventDefault();
 
-            const formData = {
-                id: "x",
-                name: document.getElementById('dogName').value,
-                gender: document.querySelector('input[name="dogGender"]:checked').value,
-                owner: document.getElementById('ownership').value,
-                neutered: document.querySelector('input[name="neutered"]:checked').value,
-                how_long: document.getElementById('howLong').value,
-                is_first: document.querySelector('input[name="isFirstDog"]:checked').value,
-                otherPets: document.querySelector('input[name="otherPets"]:checked').value,
-                dog_age: document.querySelector('input[name="dogAge"]:checked').value,
-                breed: document.querySelector('input[name="breed"]:checked').value,
-                where_got: document.getElementById('whereGot').value,
-                payed: document.querySelector('input[name="payed"]:checked').value,
-                age_got: document.getElementById('ageGot').value,
-                dog_personality: document.getElementById('dogPersonality').value,
-                why_dog: document.querySelector('input[name="whyDog"]:checked').value,
-                other_reasons: document.getElementById('otherReasons').value,
-                involved_people: document.getElementById('involvedPeople').value,
-                cant_keep_description: document.getElementById('cant_keep').value,
-                veterinary_last_years: document.querySelector('input[name="vetLastYear"]:checked').value,
-                vetVisits: document.getElementById('vetVisits').value,
-                about: document.getElementById('aboutDog').value,
-                id_other_pet: "aXAFvsdD"
-            };
+            const name = document.getElementById('dogName').value;
+            const gender = radioSave('dogGender');
+            const owner = document.getElementById('ownership').value;
+            const neutered = radioSave('neutered');
+            const how_long = document.getElementById('howLong').value;
+            const is_first = booleanSave('isFirstDog');
+            const otherPets = radioSave('otherPets');
+            const dog_age = radioSave('dogAge');
+            const breed = radioSave('breed');
+            const where_got = document.getElementById('whereGot').value;
+            const payed = booleanSave('payed');
+            const age_got = document.getElementById('ageGot').value;
+            const dog_personality = document.getElementById('dogPersonality').value;
+            const other_reasons = document.getElementById('otherReasons').value;
+            const involved_people = document.getElementById('involvedPeople').value;
+            const cant_keep_description = document.getElementById('cant_keep').value;
+            const veterinary_last_years =  booleanSave('vetLastYear');
+            const vetVisits = document.getElementById('vetVisits').value;
+            const about = document.getElementById('aboutDog').value;
+
+            checkboxSave('whyDog');
+
+            try {
+                var idWhyDog;
+                const response = await fetch('/whyDog', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: 's',
+                        child_company: chose[0],
+                        adult_company: chose[1],
+                        appearance: chose[2],
+                        dog_company: chose[3],
+                        teach_responsibility: chose[4],
+                        friends: chose[5],
+                        protection: chose[6],
+                        help_old_owner: chose[7],
+                        save_life: chose[8],
+                        cuteness: chose[9],
+                        he_chose_me: chose[10],
+                        gift: chose[11],
+                        other: chose[12]
+                    })
+                });
+
+                const data = await response.json();
+                console.log(data);
+                idWhyDog = data.id;
+
+            } catch (error) {
+                console.error('Error:', error);
+            }
 
             try {
                 const response = await fetch('/has_dog_form', {
@@ -641,17 +591,37 @@
                         'Content-Type': 'application/json',
                         Authentication: localStorage.getItem('user')
                     },
-                    body: JSON.stringify(formData)
+                    body: JSON.stringify({
+                        id: "x",
+                        name: name,
+                        gender: gender,
+                        owner: owner,
+                        neutered: neutered,
+                        how_long: how_long,
+                        is_first: is_first,
+                        other_pet: otherPets,
+                        dog_age: dog_age,
+                        breed: breed,
+                        where_got: where_got,
+                        payed: payed,
+                        age_got: age_got,
+                        dog_personality: dog_personality,
+                        id_why_dog: idWhyDog,
+                        good_caracteristics: other_reasons,
+                        involved_people: involved_people,
+                        cant_keep_description: cant_keep_description,
+                        veterinary_last_years: veterinary_last_years,
+                        vetVisits: vetVisits,
+                        about: about,
+                        id_user: "egdwe"
+                    })
                 });
 
                 const data = await response.json();
                 console.log(data);
 
-                if (response.ok) {
-                    window.location.href = '/end';
-                } else {
-                    console.error('Error:', data);
-                }
+                //window.location.href = '/end';
+
             } catch (error) {
                 console.error('Error:', error);
             }
@@ -661,6 +631,6 @@
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-</body>
+    </body>
 
 </html>
