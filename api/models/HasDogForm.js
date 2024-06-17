@@ -37,8 +37,8 @@ module.exports = {
       type: 'string',
       maxLength: 150
     },
-    id_other_pet: {
-      model: 'otherPet'
+    other_pets: {
+      type: 'number'
     },
     dog_age: {
       type: 'string',
@@ -62,9 +62,8 @@ module.exports = {
     dog_personality: {
       type: 'string'
     },
-    why_dog: {
-      type: 'string',
-      maxLength: 150
+    id_why_dog: {
+      model: 'WhyDog'
     },
     good_caracteristics: {
       type: 'string',
@@ -81,6 +80,9 @@ module.exports = {
     veterinary_last_years: {
       type: 'string',
       maxLength: 150
+    },
+    vetVisits : {
+      type: 'number'
     },
     about: {
       type: 'string',

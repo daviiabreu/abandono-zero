@@ -841,7 +841,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
  <div align="center">
 <sub>Figura 41 - Exemplo de tela de formulário</sub>
-<img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
+<img src="../assets/images/forms2mobileatualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -857,7 +857,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 <div align="center">
 <sub>Figura 43 - Tela de dashboard</sub>
-<img src="../assets/images/documentos/dashboard_mobile.png" width="100%" height="auto">
+<img src="../assets/images/dashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -1101,7 +1101,7 @@ CREATE TABLE dont_want_forms (
 
 ```
 
-### 3.5.2. Consultas SQL e lógica proposicional (sprint 3)
+### 3.5.2. Consultas SQL e lógica proposicional
 
 &nbsp;&nbsp;&nbsp;&nbsp;A lógica proposicional é uma área da lógica que lida com proposições, que são sentenças declarativas que podem ser verdadeiras ou falsas. Ela utiliza operadores lógicos (como AND, OR, NOT) para combinar ou modificar proposições, formando novas proposições mais complexas. Esses operadores permitem construir expressões lógicas que podem ser avaliadas quanto à sua veracidade [[19]](#7-referências-sprints-1-a-5).
 
@@ -1111,24 +1111,38 @@ CREATE TABLE dont_want_forms (
 
 #1 | ---
 --- | ---
-**Expressão SQL** | SELECT * FROM WhyDog <br> WHERE (child_company = true) <br> AND teach_responsibility = true) <br> OR save_life = true; 
+**Expressão SQL** | SELECT * FROM WhyDog <br> WHERE child_company = true <br> AND teach_responsibility = true <br> OR save_life = true; 
 **Proposições lógicas** | $A$: O motivo é pela companhia para crianças  (child_company = true)  <br> $B$: O motivo é para ensinar responsabilidade  (teach_responsibility = true) <br> $C$: O motivo é para salvar sua vida (save_life = true)
 **Expressão lógica proposicional** | $(A \land B) \lor C$
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
 
 #2 | ---
 --- | ---
-**Expressão SQL** | SELECT * FROM suppliers <br>WHERE (state = 'California') <br>AND supplier_id <> 900) <br>OR (supplier_id = 100); 
-**Proposições lógicas** | $A$: O estado é 'California' (state = 'California') <br> $B$: O ID do fornecedor não é 900 (supplier_id ≠ 900) <br> $C$: O ID do fornecedor é 100 (supplier_id = 100)
-**Expressão lógica proposicional** | $(A \land B) \lor C$
-**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>T</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+**Expressão SQL** | SELECT * FROM never_had_forms <br>WHERE breed IS NULL <br>AND adopt = true <br>OR dog_expenses_value < 1000; 
+**Proposições lógicas** | $A$: A raça não está preenchida (>WHERE breed IS NULL) <br> $B$: O campo de adoção está preenchido (adopt = true) <br> $C$: A expectativa de gastos com o cão é menor do que 1000 (dog_expenses_value < 1000)
+**Expressão lógica proposicional** | $A \land (B \lor C$)
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(B \lor C)$</th> <th>$A \land (B \lor C)$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
 
 #3 | ---
 --- | ---
 **Expressão SQL** | SELECT * FROM user_forms u <br> JOIN has_dog_forms h <br> ON u.id = h.id_user <br> JOIN why_dog wd <br> ON u.id = wd.id <br> LEFT JOIN other_pets op ON u.id = op.id <br> WHERE u.age > 30 <br> AND wd.child_company = TRUE <br> AND op.cats IS NULL;
 **Proposições lógicas** | $A$: A idade do usuário é maior que 30 (u.age > 30) <br> $B$: O respondente tem/teve cachorro(s) (JOIN why_dog wd) <br> $C$: O respondente teve cachorro(s) por conta de companhia para uma criança (wd.child_company = TRUE) <br> $D$: O usuário não têm gatos (op.cats IS NULL)
-**Expressão lógica proposicional** | $A \Rightarrow (B \land C \land \neg D)$
-**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$ <th> $\neg D$</th> <th>$B \land C \land \neg D$</th> <th>$A \Rightarrow (B \land C \land \neg D)$</th> </tr> </thead> <tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td></tr><tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr><tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td><td>F</td></tr><tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> </tbody> </table>
+**Expressão lógica proposicional** | $A \land (B \land C \land D)$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$</th> <th>$B \land C \land D$</th> <th>$A \land (B \land C \land D)$</th> </tr> </thead><tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td></tr> </tbody> </table>
+
+#4 | ---
+--- | ---
+**Expressão SQL** | UPDATE contact_user_forms <br> SET phone = 90000000 + phone <br>WHERE phone IS NOT NULL <br>AND id < 400
+**Proposições lógicas** | $A$: O número de telefone está preenchido (phone IS NOT NULL) <br> $B$: O ID usuário é menor do que 400 (id < 400)
+**Expressão lógica proposicional** | $A \land B$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$A \land B$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> </tbody> </table>
+
+#5 | ---
+--- | ---
+**Expressão SQL** | DELETE * FROM has_dog_forms <br> WHERE neutered = true <br>AND gender = "Macho" <br> AND veterinary_last_years = false <br> OR cant_keep_description IS NOT NULL
+**Proposições lógicas** | $A$: O cachorro é castrado (neutered = true) <br> $B$: O cachorro é macho (gender = "Macho")  <br> $C$: O cachorro não foi ao veterinário nos últimos anos (veterinary_last_years = false) <br> $D$: Os donos não conseguiram ficar com o cachorro (cant_keep_description IS NOT NULL)
+**Expressão lógica proposicional** | $(A \land B) \land (C \lor D)$
+**Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$(A \land B)$</th> <th>$(C \lor D)$</th> <th>$(A \land B) \land (C \lor D)$</th> </tr></thead><tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
 
 
 ## 3.6. WebAPI e endpoints
@@ -1586,11 +1600,9 @@ describe("ContactsController", () => {
 
 ## 5.1. Relatório de testes automatizados (sprint 4)
 
-*Liste e descreva os testes automatizados planejados para sua solução. Posicione aqui também o relatório de testes (através de link ou transcrito para estrutura markdown)*
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes automizados garantem confiança na qualidade do software, além disso, servem para verificar as funcionalidades do código, a partir deles também é possível identificar o que está acontecendo no projeto, buscando assim verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController:
 
-Os testes servem para verificar as funcionalidades do código, a partir deles, é possível identificar o que está acontecendo no projeto, buscando verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController
-
-```
+```JS
 const assert = require('assert');
 const sinon = require('sinon');
 const controller = require('../../api/controllers/DontWantFormsController');
@@ -1725,7 +1737,149 @@ describe('DontWantFormsController', () => {
 
 ```
 
-Segue a cobertura de testes completa do projeto:
+&nbsp;&nbsp;&nbsp;&nbsp;Estrutura dos Testes
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes foram organizados da seguinte forma:
+
+- afterEach:
+
+&nbsp;&nbsp;&nbsp;&nbsp;Restaura o estado original dos objetos stub após cada teste
+
+&nbsp;&nbsp;&nbsp;&nbsp;Métodos Testados:
+
+- create
+
+- getAll
+
+- update
+
+&nbsp;&nbsp;&nbsp;&nbsp;Resultados dos Testes
+
+- Método: create
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+
+- Descrição: Deve criar a resposta com sucesso.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.create foi configurado para resolver REASON.
+
+- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+
+- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+
+- Execução: Chamado controller.create.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O resultado deve ser igual a REASON.
+- O stub createStub deve ser chamado uma vez.
+- O stub getUserIdStub deve ser chamado uma vez.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+
+- Descrição: Deve retornar erro ao criar a resposta.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.create foi configurado para rejeitar com um erro.
+
+- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+
+- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+
+- Execução: Chamado controller.create.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- Deve lançar um erro.
+- Método: getAll
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso
+
+- Descrição: Deve retornar todos os DontWantForms.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.find foi configurado para resolver uma lista contendo REASON.
+
+- Requisição req vazia.
+- Resposta res com métodos view e serverError espiados.
+- Execução: Chamado controller.getAll.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub findStub deve ser chamado uma vez.
+- O método res.view deve ser chamado uma vez com os parâmetros corretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+
+- Descrição: Deve retornar erro ao buscar DontWantForms.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.find foi configurado para rejeitar com um erro.
+
+- Requisição req vazia.
+
+- Resposta res com métodos view e serverError espiados.
+
+- Execução: Chamado controller.getAll.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub findStub deve ser chamado uma vez.
+- O método res.serverError deve ser chamado uma vez.
+- Método: update
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+
+- Descrição: Deve atualizar DontWantForm com sucesso.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.update foi configurado para resolver true.
+
+- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+
+- Requisição req contendo id no parâmetro e reason no corpo.
+
+- Resposta res com métodos json e serverError espiados.
+
+- Execução: Chamado controller.update.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub updateStub deve ser chamado uma vez com os parâmetros corretos.
+
+- O método res.json deve ser chamado uma vez com os parâmetros corretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha
+
+- Descrição: Deve retornar erro ao atualizar DontWantForm.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.update foi configurado para rejeitar com um erro.
+
+- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+
+- Requisição req contendo id no parâmetro e reason no corpo.
+
+- Resposta res com métodos json e serverError espiados.
+
+- Execução: Chamado controller.update.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub updateStub deve ser chamado uma vez.
+
+- O método res.serverError deve ser chamado uma vez.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Este relatório, portanto, resume os objetivos, cenários, execuções e asserções dos testes unitários para o "DontWantFormsController", detalhando o comportamento esperado em cada caso de sucesso e falha.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Segue a cobertura de testes completa do projeto:
 
 | File                              | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
 |-----------------------------------|---------|----------|---------|---------|-------------------------
@@ -1790,8 +1944,8 @@ Segue a cobertura de testes completa do projeto:
 |  WhyHaveDog.js                    |      50 |      100 |       0 |      50 | 41-42
 | policies                          |      20 |        0 |       0 |      20 | 
 |  is-logged-in.js                  |      25 |        0 |       0 |      25 | 18-24
-|  is-super-admin.js                |   16.
 
+&nbsp;&nbsp;&nbsp;&nbsp;Na cobertura de teste são especificados em cada linha um controller e os respectivos resultados obtidos, que são esses: Percentual de declarações executadas (% Stmts), percentual de ramificações avaliadas (% Branch), percentual de funções testadas (% Funcs).
 
 ## 5.2. Testes de usabilidade (sprint 5)
 
