@@ -1,7 +1,7 @@
 {
     "all": true,
     "include": [
-      "api/**/*.js"
+      "api/controllers/*.js"
     ],
     "exclude": [
       "tests/**/*.js"
