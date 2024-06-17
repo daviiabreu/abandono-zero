@@ -3,6 +3,7 @@ module.exports = {
     create: async function (req, res) {
       try {
           const phoneNumber = req.body.phone;
+          console.log(phoneNumber);
           // Invocar o helper para formatar o número de telefone
           const formattedNumber = await sails.helpers.formatNumber.with({
               phoneNumber: phoneNumber

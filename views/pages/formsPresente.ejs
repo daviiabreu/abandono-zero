@@ -421,198 +421,139 @@
         showPage(currentPage);
 
 
-        function getGender(){
-            const genders = document.getElementsByName('dogGender');
-            for(let i = 0; i < genders.length; i++){
-                if(genders[i].checked){
-                    return genders[i].value;
+        var selected;
+        function radioSave(name) {
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    selected = options[i].value;
+                    break;
+                }
+            }
+            return selected;
+        }
+
+        function booleanSave(name){
+            return radioSave(name) === "Sim";
+        }
+
+        var chose = [];
+        function checkboxSave (name){
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    chose[i] = true;
+                } else {
+                    chose[i] = false;
                 }
             }
         }
 
-        function getNeutered(){
-            const neutered = document.getElementsByName('neutered');
-            for(let i = 0; i < neutered.length; i++){
-                if(neutered[i].checked){
-                    switch(neutered[i].value){
-                        case 'sim':
-                            return true;
-                        case 'nao': 
-                            return false;
-                        default: 
-                            return null;
-                    }
-                }
-            }
-        }
-
-        function getFirstDog(){
-            const firstDogs = document.getElementsByName('isFirstDog');
-            for(let i = 0; i < firstDogs.length; i++){
-                if(firstDogs[i].checked){
-                    switch(firstDogs[i].value){
-                        case 'sim':
-                            return true;
-                        case 'nao': 
-                            return false;
-                        default: 
-                            return null;
-                    }
-                }
-            }
-        }
-
-        function getOtherPets(){
-            const otherPets = document.getElementsByName('otherPets');
-            for(let i = 0; i < otherPets.length; i++){
-                if(otherPets[i].checked){
-                    return otherPets[i].value;
-                }
-            }
-        }
-
-        function getDogAge(){
-            const ages = document.getElementsByName('dogAge');
-            for(let i = 0; i < ages.length; i++){
-                if(ages[i].checked){
-                    return ages[i].value;
-                }
-            }
-        }
-
-        function getPayed(){
-            const payed = document.getElementsByName('payed');
-            for(let i = 0; i < payed.length; i++){
-                if(payed[i].checked){
-                    switch(payed[i].value){
-                        case 'sim':
-                            return true;
-                        case 'nao': 
-                            return false;
-                        default: 
-                            return null;
-                    }
-                }
-            }
-        }
-
-        function getVetLastYear(){
-            const vet = document.getElementsByName('vetLastYear');
-            for(let i = 0; i < vet.length; i++){
-                if(vet[i].checked){
-                    switch(vet[i].value){
-                        case 'sim':
-                            return true;
-                        case 'nao': 
-                            return false;
-                        default: 
-                            return null;
-                    }
-                }
-            }
-        }
-
-
-        
-
-
-        form.addEventListener('submit', async event => {
+        document.getElementById('pet-form').addEventListener('submit', async (event) => {
             event.preventDefault();
-            alert("Sending Form!");
-
-            const child_company = document.getElementById('whyDog_1').checked;
-            const adult_company = document.getElementById('whyDog_2').checked;
-            const appearance = document.getElementById('whyDog_3').checked;
-            const dog_company = document.getElementById('whyDog_4').checked;
-            const teach_responsiblity = document.getElementById('whyDog_5').checked;
-            const friends = document.getElementById('whyDog_6').checked;
-            const protection = document.getElementById('whyDog_7').checked;
-            const help_old_owner = document.getElementById('whyDog_8').checked;
-            const save_life = document.getElementById('whyDog_9').checked;
-            const cuteness = document.getElementById('whyDog_10').checked;
-            const he_chose_me = document.getElementById('whyDog_11').checked;
-            const gift = document.getElementById('whyDog_12').checked;
-            const other = document.getElementById('otherReasons').value;
-
-            const r = await fetch('/whyDog', {
-                method: 'POST',
-                headers: {
-                    'content-type': 'application/json',
-                    authorization: localStorage.getItem('user')
-                },
-                body: JSON.stringify({
-                    child_company: child_company,
-                    adult_company: adult_company,
-                    appearance: appearance,
-                    dog_company: dog_company,
-                    teach_responsiblity: teach_responsiblity,
-                    friends: friends,
-                    protection: protection,
-                    help_old_owner: help_old_owner,
-                    save_life: save_life,
-                    cuteness: cuteness,
-                    he_chose_me: he_chose_me,
-                    gift: gift,
-                    other: other
-                })
-            });
-
-            const d = await r.json();
-            idWhyDog = d.id;
-
-
-
 
             const name = document.getElementById('dogName').value;
-            const gender = getGender();
-            const owner = document.getElementById('owner').value;
-            const neutered = getNeutered();
-            const how_long = document.getElementById('howLong').value;  
-            const is_first = getFirstDog();
-            const other_pets = getOtherPets();
-            const dog_age = getDogAge();
-            const breed = getBreed();
+            const gender = radioSave('dogGender');
+            const owner = document.getElementById('ownership').value;
+            const neutered = radioSave('neutered');
+            const how_long = document.getElementById('howLong').value;
+            const is_first = booleanSave('isFirstDog');
+            const otherPets = radioSave('otherPets');
+            const dog_age = radioSave('dogAge');
+            const breed = radioSave('breed');
             const where_got = document.getElementById('whereGot').value;
-            const payed = getPayed();
+            const payed = booleanSave('payed');
             const age_got = document.getElementById('ageGot').value;
             const dog_personality = document.getElementById('dogPersonality').value;
+            const other_reasons = document.getElementById('otherReasons').value;
+            const involved_people = document.getElementById('involvedPeople').value;
             const cant_keep_description = document.getElementById('cant_keep').value;
-            const veterinary_last_year = getVetLastYear();
-            const vet_visits = document.getElementById('vetVisits').value;
+            const veterinary_last_years =  booleanSave('vetLastYear');
+            const vetVisits = document.getElementById('vetVisits').value;
             const about = document.getElementById('aboutDog').value;
 
-            const response = await fetch('/has_dog_form', {
-                method: 'POST',
-                headers: {
-                    'content-type': 'application/json',
-                    authorization: localStorage.getItem('user')
-                },
-                body: JSON.stringify({
-                    name: name,
-                    gender: gender,
-                    owner: owner,
-                    neutered: neutered,
-                    how_long: how_long,
-                    is_first: is_first,
-                    other_pets: other_pets,
-                    dog_age: dog_age,
-                    breed: breed,
-                    where_got: where_got,
-                    payed: payed,
-                    age_got: age_got,
-                    dog_personality: dog_personality,
-                    id_why_dog: idWhyDog,
-                    vet_visits: vet_visits,
-                    about: about
+            checkboxSave('whyDog');
 
-                })
-            });
+            try {
+                var idWhyDog;
+                const response = await fetch('/whyDog', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: 's',
+                        child_company: chose[0],
+                        adult_company: chose[1],
+                        appearance: chose[2],
+                        dog_company: chose[3],
+                        teach_responsibility: chose[4],
+                        friends: chose[5],
+                        protection: chose[6],
+                        help_old_owner: chose[7],
+                        save_life: chose[8],
+                        cuteness: chose[9],
+                        he_chose_me: chose[10],
+                        gift: chose[11],
+                        other: chose[12]
+                    })
+                });
 
-            const data = await response.json();
-            console.log(data);
+                const data = await response.json();
+                console.log(data);
+                idWhyDog = data.id;
 
+            } catch (error) {
+                console.error('Error:', error);
+            }
 
+            try {
+                const response = await fetch('/has_dog_form', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: "x",
+                        name: name,
+                        gender: gender,
+                        owner: owner,
+                        neutered: neutered,
+                        how_long: how_long,
+                        is_first: is_first,
+                        other_pet: otherPets,
+                        dog_age: dog_age,
+                        breed: breed,
+                        where_got: where_got,
+                        payed: payed,
+                        age_got: age_got,
+                        dog_personality: dog_personality,
+                        id_why_dog: idWhyDog,
+                        good_caracteristics: other_reasons,
+                        involved_people: involved_people,
+                        cant_keep_description: cant_keep_description,
+                        veterinary_last_years: veterinary_last_years,
+                        vetVisits: vetVisits,
+                        about: about,
+                        id_user: "egdwe"
+                    })
+                });
+
+                const data = await response.json();
+                console.log(data);
+
+                //window.location.href = '/end';
+
+            } catch (error) {
+                console.error('Error:', error);
+            }
         });
+
+        showPage(currentPage);
+
+
 
     </script>
 </body>
