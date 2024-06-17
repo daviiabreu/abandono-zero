@@ -10,12 +10,7 @@
     <style>
         body {
             font-family: Arial, sans-serif;
-            background-color: #f7f7f7;
-            background-image: url('../assets/images/fundo.png');
-        }
-
-        .progress {
-            margin-top: 20px;
+            background: linear-gradient(150deg, #6f73d2 50%, #ffffff 100%);
         }
 
         .main {
@@ -27,10 +22,6 @@
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
 
-        .main_alert {
-            margin-bottom: 20px;
-        }
-
         .form-page {
             display: none;
         }
@@ -39,16 +30,8 @@
             display: block;
         }
 
-        .main_question {
-            margin-bottom: 20px;
-        }
-
         .main_answer_box {
             margin-bottom: 20px;
-        }
-
-        .wave-group {
-            position: relative;
         }
 
         .input {
@@ -59,33 +42,17 @@
             border-radius: 5px;
         }
 
-        .label {
-            position: absolute;
-            top: 0;
-            left: 10px;
-            color: #999;
-            font-size: 12px;
-            transition: all 0.2s;
-        }
-
-        .input:focus+.label,
-        .input:not(:placeholder-shown)+.label {
-            top: -20px;
-            left: 5px;
-            font-size: 10px;
-            color: #007bff;
-        }
-
         .main_footer {
             display: flex;
-            justify-content: space-between;
+            justify-content: right;
             align-items: center;
             margin-top: 20px;
+            flex-direction: column;
         }
 
         .btn-group {
             display: flex;
-            justify-content: center;
+            justify-content:left;
             gap: 10px; 
         }
     </style>
@@ -186,20 +153,14 @@
                 <label for="why_have_dog">Motivo:</label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <select required id="why_have_dog" name="why_have_dog" class="input">
-                            <option value="">Selecione</option>
-                            <option value="Companhia para crianças">Companhia para crianças</option>
-                            <option value="Acompanhamento para adulto(s)">Acompanhamento para adulto(s)</option>
-                            <option value="Seus pais tinham/tem">Seus pais tinham/tem</option>
-                            <option value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças
-                            </option>
-                            <option value="Porque amigos já tem">Porque amigos já tem</option>
-                            <option value="Para proteção da residência, de pessoas">Para proteção da residência, de
-                                pessoas</option>
-                            <option value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias
-                                sociais</option>
-                            <option value="Outros">Outros</option>
-                        </select>
+                        <input type="checkbox" id="child_company" value="Companhia para crianças">Companhia para crianças</input><br>
+                        <input type="checkbox" id="adult_company" value="Acompanhamento para adulto(s)">Acompanhamento para adulto(s)</input><br>
+                        <input type="checkbox" id="parents_had" value="Seus pais tinham/tem">Seus pais tinham/tem</input><br>
+                        <input type="checkbox" id="teach_responsibility" value="Ensinar responsabilidade às crianças">Ensinar responsabilidade às crianças</input><br>
+                        <input type="checkbox" id="friends_have" value="Porque amigos já tem">Porque amigos já tem</input><br>
+                        <input type="checkbox" id="protection" value="Para proteção da residência, de pessoas">Para proteção da residência, de pessoas</input><br>
+                        <input type="checkbox" id="tv" value="Conheceu na TV, filmes, mídias sociais">Conheceu na TV, filmes, mídias sociais</input><br>
+                        <input type="checkbox" id="other_reason" value="Outros">Outros</input>
                     </div>
                 </div>
                 <br>
@@ -241,7 +202,7 @@
 
             <!-- Página 3 -->
             <div id="page-3" class="form-page">
-                <div
+                
                 <div class="main_question">
                     <h3>Informações adicionais sobre a adoção/compra</h3>
                 </div>
@@ -293,14 +254,10 @@
                 </div>
             </div>
 
-            <div class="main_footer">
-                <div class="main_navigation">
-                    <div class="btn-group" role="group" aria-label="Basic example">
-                        <button type="button" class="btn btn-primary" id="prevBtn">Anterior</button>
-                        <button type="button" class="btn btn-primary" id="nextBtn">Próximo</button>
-                        <button type="submit" class="btn btn-primary" id="okBtn">Enviar</button>
-                    </div>
-                </div>
+            <div class="btn-group">
+                <button type="button" id="prevBtn" class="btn btn-secondary">Anterior</button>
+                <button type="button" id="nextBtn" class="btn btn-primary">Próximo</button>
+                <button type="submit" id="okBtn" class="btn btn-success" style="display:none;">Enviar</button>
             </div>
         </form>
     </div>
@@ -345,14 +302,6 @@
             }
         }
 
-        // document.getElementById('okBtn').addEventListener('click', () => {
-        //     if (currentPage === pages.length - 1) {
-        //         document.getElementById('null-form').submit();
-        //     } else {
-        //         changePage(1);
-        //     }
-        // });
-
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
         });
@@ -363,6 +312,7 @@
 
         document.getElementById('future-form').addEventListener('submit', async (event) => {
             event.preventDefault();
+            console.log('sasasasasasa')
             
             const dog_size = document.getElementById('dog_size').value;
             const fur = getPelagem();
