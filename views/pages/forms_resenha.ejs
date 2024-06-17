@@ -469,7 +469,7 @@
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
-                        Authorization: localStorage.getItem('user')
+                        authorization: localStorage.getItem('user')
                     },
                     body: JSON.stringify({ 
                         id: "x",
@@ -484,7 +484,7 @@
                         state: state,
                         city: city,
                         neighborhood: neighborhood,
-                        dogRelate: dogRelate
+                        dogRelate: dogRelate,
                     })
                 });
 
