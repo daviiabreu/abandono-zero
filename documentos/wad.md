@@ -2016,15 +2016,27 @@ describe('DontWantFormsController', () => {
 
 ### 5.2.1 Registros de testes e melhorias
 
-*Posicione aqui as tabelas com enunciados de tarefas, etapas e resultados de testes de usabilidade. Ou utilize um link para seu relatório de testes (mantenha o link sempre público para visualização)*
+
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros
 
-*Escreva de que formas a solução da aplicação web atingiu os objetivos descritos na seção 2 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
+&nbsp;&nbsp;&nbsp;&nbsp;Com a conclusão do MVP da aplicação web, podemos pensar em alguns pontos de melhoria e funcionalidades adicionais para futuros trabalhos. 
 
-*Relacione os pontos de melhorias evidenciados nos testes com planos de ações para serem implementadas. O grupo não precisa implementá-las, pode deixar registrado aqui o plano para ações futuras*
+&nbsp;&nbsp;&nbsp;&nbsp;O aprimoramento da experiência do usuário (UX/UI) é uma área importante de se atuar, onde a aplicação pode ser estilizada de maneira a reter cada vez mais o usuário, garantindo que o respondente se sinta mais a vontade à responder as perguntas, sem muitos “churns”. Além disso, manter a interface visualmente atraente e fácil de usar em diferentes dispositivos e tamanhos de tela é um ponto chave para os formulários, especialmente. Além disso, um ponto passível de melhora é a acessibilidade para garantir que a aplicação seja utilizável por todos, incluindo pessoas com deficiências visuais, auditivas ou motoras, adotando padrões como o WCAG (*Web Content Accessibility Guidelines*).
 
-*Relacione também quaisquer outras ideias que o grupo tenha para melhorias futuras*
+&nbsp;&nbsp;&nbsp;&nbsp;Outra área importante é o desenvolvimento de mais funcionalidades para a administração da aplicação. A criação de um painel mais completo de controle avançado para administradores, com gráficos e análises detalhadas dos dados coletados é um ponto que pode ser abordado futuramente.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A integração com outras plataformas também representa uma oportunidade. Conectar a aplicação a APIs externas pode enriquecer os dados, incluindo informações de bases públicas sobre adoção e abandono de animais, redes sociais e outras fontes relevantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A segurança e privacidade dos dados dos usuários são aspectos que demandam constante aprimoramento. Implementar práticas avançadas de segurança, como criptografia de dados sensíveis, autenticação multifator e auditorias regulares de segurança, é fundamental. Assegurar a conformidade com a Lei Geral de Proteção de Dados (LGPD), incluindo políticas claras de privacidade e mecanismos de consentimento explícito dos usuários.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Expandir a base de dados é um objetivo estratégico para transformar a aplicação em uma verdadeira plataforma de Big Data, que é uma grande oportunidade que este projeto tem e que já foi cogitada pelo pessoal do INSPA.
+
+&nbsp;&nbsp;&nbsp;&nbsp;A análise avançada de dados, utilizando técnicas de mineração de dados, aprendizado de máquina e análise preditiva, permitirá identificar padrões ocultos nos dados. Nesse sentido, pode se utilizar de inteligência artificial, implementar modelos de machine learning para prever tendências e padrões relacionados à adoção e abandono de animais pode fornecer informações para intervenções preventivas.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além disso, o desenvolvimento de chatbots e assistentes virtuaispoderá oferecer suporte em tempo real aos usuários,auxiliando no preenchimento de formulários erespondendo a perguntas frequentes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Por fim, expandir a aplicação geograficamente e adaptá-la para suportar múltiplos idiomas permitirá atingir um público mais amplo e aumentar a base de usuários.
 
 # <a name="c7"></a>7. Referências
 
