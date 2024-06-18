@@ -312,7 +312,6 @@
 
         document.getElementById('future-form').addEventListener('submit', async (event) => {
             event.preventDefault();
-            console.log('sasasasasasa')
             
             const dog_size = document.getElementById('dog_size').value;
             const fur = getPelagem();
@@ -327,7 +326,32 @@
             const expected_personality = document.getElementById('expected_personality').value;
             const dog_expenses = document.getElementById('dog_expenses').value;
             const dog_expenses_value = document.getElementById('dog_expenses_value').value;
-            const why_have_dog = document.getElementById('why_have_dog').value;
+            var idWhyHaveDog;
+            try{
+                const r = await fetch('/whyHaveDog/create', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        authorization: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: "x",
+                        child_company: document.getElementById('child_company').checked,
+                        adult_company: document.getElementById('adult_company').checked,
+                        parents_had: document.getElementById('parents_had').checked,
+                        teach_responsibility: document.getElementById('teach_responsibility').checked,
+                        friends_have: document.getElementById('friends_have').checked,
+                        protection: document.getElementById('protection').checked,
+                        tv: document.getElementById('tv').checked,
+                        other: document.getElementById('other_reason').value
+                    })
+                });
+
+                const d = await r.json();
+                idWhyHaveDog = d.id;
+            }catch(err){
+                console.log(err);
+            }
 
             try {
                 const response = await fetch('/neverHadForm', {
@@ -351,7 +375,7 @@
                         expected_personality: expected_personality,
                         dog_expenses: dog_expenses,
                         dog_expenses_value: dog_expenses_value,
-                        why_have_dog: why_have_dog
+                        id_why_have_dog: idWhyHaveDog
                     })
                 });
 
