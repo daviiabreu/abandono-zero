@@ -733,6 +733,12 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+<div align="center">
+<sub>Figura 33 - Exemplos Roboto</sub>
+<img src="../assets/images/documentos/RobotoExample.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do *site*, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 34). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do *site*. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
 <div align="center">
@@ -741,11 +747,23 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+<div align="center">
+<sub>Figura 34 - Cabin Examples</sub>
+<img src="../assets/images/documentos/CabinExample.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 35). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao *design* do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 <div align="center">
 <sub>Figura 35 - Poppins</sub>
 <img src="../assets/images/documentos/Poppins.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 35 - Poppins Examples</sub>
+<img src="../assets/images/documentos/PoppinsExample.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -1645,7 +1663,7 @@ describe("ContactsController", () => {
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Relatório de testes automatizados (sprint 4)
+## 5.1. Relatório de testes automatizados
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os testes automizados garantem confiança na qualidade do software, além disso, servem para verificar as funcionalidades do código, a partir deles também é possível identificar o que está acontecendo no projeto, buscando assim verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController:
 
