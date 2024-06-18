@@ -6,7 +6,7 @@ module.exports.models = {
     createdAt: { type: 'number', autoCreatedAt: true, },
     updatedAt: { type: 'number', autoUpdatedAt: true, },
 
-    id: { type: 'number', autoIncrement: true, },
+    //id: { type: 'number', autoIncrement: true, },
   },
 
   dataEncryptionKeys: {

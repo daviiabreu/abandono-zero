@@ -27,18 +27,17 @@ module.exports = {
       maxLength: 50,
     },
     neutered: {
-      type: 'string',
-      maxLength: 50,
+      type: 'boolean',
     },
     how_long: {
       type: 'number',
     },
     is_first: {
-      type: 'string',
-      maxLength: 150
+      type: 'boolean',
     },
     other_pets: {
-      type: 'number'
+      type: 'string',
+      maxLength: 50
     },
     dog_age: {
       type: 'string',
@@ -53,8 +52,7 @@ module.exports = {
       maxLength: 150
     },
     payed: {
-      type: 'string',
-      maxLength: 150
+      type: 'boolean'
     },
     age_got: {
       type: 'number'
@@ -65,14 +63,6 @@ module.exports = {
     id_why_dog: {
       model: 'WhyDog'
     },
-    good_caracteristics: {
-      type: 'string',
-      maxLength: 150
-    },
-    involved_people: {
-      type: 'string',
-      maxLength: 150
-    },
     cant_keep_description: {
       type: 'string',
       maxLength: 150
@@ -81,7 +71,7 @@ module.exports = {
       type: 'string',
       maxLength: 150
     },
-    vetVisits : {
+    vet_visits : {
       type: 'number'
     },
     about: {
