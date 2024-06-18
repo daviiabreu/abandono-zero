@@ -18,7 +18,7 @@
             margin: 40px auto;
             background: #fff;
             padding: 20px;
-            border-radius: 10px;
+            border-radius: 16px;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
 
@@ -55,6 +55,22 @@
             justify-content:left;
             gap: 10px; 
         }
+
+        #prevBtn {
+            border-radius: 14px;
+        }
+
+        #nextBtn {
+            border-radius: 14px;
+        }
+
+        #okBtn {
+            border-radius: 14px;
+        }
+
+        .input {
+            border-radius: 8px;
+        }
     </style>
 </head>
 
@@ -67,7 +83,7 @@
     <div class="main">
 
         <div class="main_alert">
-            <div class="alert alert-primary" role="alert">
+            <div class="alert alert-primary" role="alert" style="border-radius: 14px;">
                 Atenção! Esse formulário é para coleta de informações sobre seu pet.
             </div>
         </div>
@@ -77,7 +93,7 @@
                 <label for="name">Qual a sua idade?</label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <input required id="idade" name="idade" type="text" class="input" placeholder="Qual a sua idade?">
+                        <input required id="idade" name="idade" type="text" class="input" placeholder="Qual a sua idade?" style="border-radius: 8px;">
                         <span class="bar"></span>
                     </div>
                 </div>
@@ -251,7 +267,7 @@
                 <label for="pais"></label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <input required id="pais" name="pais" type="text" class="input">
+                        <input required id="pais" name="pais" type="text" class="input" placeholder="Ex: Brasil">
                         <span class="bar"></span>
                     </div>
                 </div>
@@ -259,7 +275,7 @@
                 <label for="estado"></label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <input required id="estado" name="estado" type="text" class="input">
+                        <input required id="estado" name="estado" type="text" class="input" placeholder="Ex: Rio de Janeiro">
                         <span class="bar"></span>
                     </div>
                 </div>
@@ -267,7 +283,7 @@
                 <label for="cidade"></label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <input required id="cidade" name="cidade" type="text" class="input">
+                        <input required id="cidade" name="cidade" type="text" class="input" placeholder="Ex: Araraquara">
                         <span class="bar"></span>
                     </div>
                 </div>
@@ -275,7 +291,7 @@
                 <label for="bairro"></label>
                 <div class="main_answer_box">
                     <div class="wave-group">
-                        <input required id="bairro" name="bairro" type="text" class="input">
+                        <input required id="bairro" name="bairro" type="text" class="input" placeholder="Ex: Vila Madalena">
                         <span class="bar"></span>
                     </div>
                 </div>
