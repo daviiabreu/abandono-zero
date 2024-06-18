@@ -2,14 +2,14 @@ module.exports = {
   
     create: async function (req, res) {
       try {
-          const phoneNumber = req.body.phone;
-          // Invocar o helper para formatar o número de telefone
-          const formattedNumber = await sails.helpers.formatNumber.with({
-              phoneNumber: phoneNumber
-          });
+        //   const phoneNumber = req.body.phone;
+        //   // Invocar o helper para formatar o número de telefone
+        //   const formattedNumber = await sails.helpers.formatNumber.with({
+        //       phoneNumber: phoneNumber
+        //   });
 
           // Atualizar o corpo da solicitação com o número de telefone formatado
-          req.body.phone = formattedNumber;
+        //   req.body.phone = formattedNumber;
           const jwt = req.headers.authorization;
           const userId = await sails.helpers.getUserId(jwt);
           req.body.id_user = userId;
