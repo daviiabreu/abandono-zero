@@ -12,7 +12,7 @@ module.exports = {
             const jwt = req.headers.authorization;
             const userId = await sails.helpers.getUserId(jwt);
             req.body.id_user = userId;
-            const neverHadForm = await NeverHadForm.create(req.body)/*.fetch()*/;
+            const neverHadForm = await NeverHadForm.create(req.body).fetch();
             return res.json(neverHadForm);
         } catch (err) {
             return res.serverError(err);

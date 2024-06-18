@@ -858,7 +858,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
  <div align="center">
 <sub>Figura 41 - Exemplo de tela de formulário</sub>
-<img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
+<img src="../assets/images/forms2mobileatualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -874,7 +874,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 <div align="center">
 <sub>Figura 43 - Tela de dashboard</sub>
-<img src="../assets/images/documentos/dashboard_mobile.png" width="100%" height="auto">
+<img src="../assets/images/dashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -1645,11 +1645,11 @@ describe("ContactsController", () => {
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Relatório de testes automatizados
+## 5.1. Relatório de testes automatizados (sprint 4)
 
-Os testes servem para verificar as funcionalidades do código, a partir deles, é possível identificar o que está acontecendo no projeto, buscando verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes automizados garantem confiança na qualidade do software, além disso, servem para verificar as funcionalidades do código, a partir deles também é possível identificar o que está acontecendo no projeto, buscando assim verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController:
 
-```
+```JS
 const assert = require('assert');
 const sinon = require('sinon');
 const controller = require('../../api/controllers/DontWantFormsController');
@@ -1784,10 +1784,149 @@ describe('DontWantFormsController', () => {
 
 ```
 
-Segue a cobertura de testes completa do projeto:
+&nbsp;&nbsp;&nbsp;&nbsp;Estrutura dos Testes
 
-<div align="center">
-<sub>Quadro 17 - Listagem de testes</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes foram organizados da seguinte forma:
+
+- afterEach:
+
+&nbsp;&nbsp;&nbsp;&nbsp;Restaura o estado original dos objetos stub após cada teste
+
+&nbsp;&nbsp;&nbsp;&nbsp;Métodos Testados:
+
+- create
+
+- getAll
+
+- update
+
+&nbsp;&nbsp;&nbsp;&nbsp;Resultados dos Testes
+
+- Método: create
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+
+- Descrição: Deve criar a resposta com sucesso.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.create foi configurado para resolver REASON.
+
+- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+
+- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+
+- Execução: Chamado controller.create.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O resultado deve ser igual a REASON.
+- O stub createStub deve ser chamado uma vez.
+- O stub getUserIdStub deve ser chamado uma vez.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+
+- Descrição: Deve retornar erro ao criar a resposta.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.create foi configurado para rejeitar com um erro.
+
+- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+
+- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+
+- Execução: Chamado controller.create.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- Deve lançar um erro.
+- Método: getAll
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso
+
+- Descrição: Deve retornar todos os DontWantForms.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.find foi configurado para resolver uma lista contendo REASON.
+
+- Requisição req vazia.
+- Resposta res com métodos view e serverError espiados.
+- Execução: Chamado controller.getAll.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub findStub deve ser chamado uma vez.
+- O método res.view deve ser chamado uma vez com os parâmetros corretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+
+- Descrição: Deve retornar erro ao buscar DontWantForms.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.find foi configurado para rejeitar com um erro.
+
+- Requisição req vazia.
+
+- Resposta res com métodos view e serverError espiados.
+
+- Execução: Chamado controller.getAll.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub findStub deve ser chamado uma vez.
+- O método res.serverError deve ser chamado uma vez.
+- Método: update
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+
+- Descrição: Deve atualizar DontWantForm com sucesso.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.update foi configurado para resolver true.
+
+- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+
+- Requisição req contendo id no parâmetro e reason no corpo.
+
+- Resposta res com métodos json e serverError espiados.
+
+- Execução: Chamado controller.update.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub updateStub deve ser chamado uma vez com os parâmetros corretos.
+
+- O método res.json deve ser chamado uma vez com os parâmetros corretos.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha
+
+- Descrição: Deve retornar erro ao atualizar DontWantForm.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+
+- O stub DontWantForm.update foi configurado para rejeitar com um erro.
+
+- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+
+- Requisição req contendo id no parâmetro e reason no corpo.
+
+- Resposta res com métodos json e serverError espiados.
+
+- Execução: Chamado controller.update.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+
+- O stub updateStub deve ser chamado uma vez.
+
+- O método res.serverError deve ser chamado uma vez.
+
+&nbsp;&nbsp;&nbsp;&nbsp; Este relatório, portanto, resume os objetivos, cenários, execuções e asserções dos testes unitários para o "DontWantFormsController", detalhando o comportamento esperado em cada caso de sucesso e falha.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Segue a cobertura de testes completa do projeto:
 
 | File                              | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
 |-----------------------------------|---------|----------|---------|---------|-------------------------
@@ -1852,10 +1991,8 @@ Segue a cobertura de testes completa do projeto:
 |  WhyHaveDog.js                    |      50 |      100 |       0 |      50 | 41-42
 | policies                          |      20 |        0 |       0 |      20 | 
 |  is-logged-in.js                  |      25 |        0 |       0 |      25 | 18-24
-|  is-super-admin.js                |   16.
 
-<sup>Fonte: Material produzido pelos autores(2024) </sup>
-</div>
+&nbsp;&nbsp;&nbsp;&nbsp;Na cobertura de teste são especificados em cada linha um controller e os respectivos resultados obtidos, que são esses: Percentual de declarações executadas (% Stmts), percentual de ramificações avaliadas (% Branch), percentual de funções testadas (% Funcs).
 
 ## 5.2. Testes de usabilidade
 
