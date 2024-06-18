@@ -1,6 +1,6 @@
 <img src="../assets/logointeli.png">
 
-# WAD - Web Application Document - Módulo 2 - Inteli
+# WAD - *Web Application Document* - Módulo 2 - Inteli
 
 ## Patrulha Canina
 
@@ -36,17 +36,17 @@
 
 [7. Referências](#c7)
 
-[Anexos](#c8)
+[8. Anexos](#c8)
 
 <br>
 
 
-# <a name="c1"></a>1. Introdução (sprints 1 a 5)
+# <a name="c1"></a>1. Introdução
 
-&nbsp;&nbsp;&nbsp;&nbsp; A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação web intuitiva e amigável, tanto em termos de usabilidade (front-end) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
+&nbsp;&nbsp;&nbsp;&nbsp; A problemática central está na falta de dados e base científica relacionados às motivações para adoção/compra e abandono de animais. Nosso instituto parceiro se dedica a compreender essa questão para enfrentar o desafio maior do abandono, buscando reduzir esse índice. O projeto visa preencher essa lacuna no conhecimento científico e social sobre essas relações entre os seres humanos e animais de estimação, fornecendo uma base de dados confiável e abrangente. Para isso, estamos desenvolvendo uma aplicação *web* intuitiva e amigável, tanto em termos de usabilidade (*front-end*) quanto na coleta de informações, para os tutores (pesquisados) e também os pesquisadores do INSPA que farão uso dessas informações, proporcionando uma base de dados bem estruturada e de alta qualidade, gerando análises e visualizações dos motivos e comportamentos dos tutores respondentes.
 
 
-# <a name="c2"></a>2. Visão Geral da Aplicação Web
+# <a name="c2"></a>2. Visão Geral da Aplicação *Web*
 
 ## 2.1. Escopo do Projeto
 
@@ -93,7 +93,7 @@
 
 ### 2.1.3. Análise SWOT
 
-&nbsp;&nbsp;&nbsp;&nbsp; A análise SWOT do INSPA, Instituto de Saúde e Psicologia Animal, oferece uma visão estratégica abrangente do ambiente interno e externo desta instituição(figura 2). Ao examinar as forças, fraquezas, oportunidades e ameaças que moldam o seu contexto operacional, podemos identificar áreas-chave de vantagem competitiva e potenciais desafios. Esta análise serve como uma ferramenta fundamental para o INSPA na formulação de estratégias eficazes para maximizar seus pontos fortes, superar suas fraquezas, capitalizar oportunidades emergentes e mitigar ameaças futuras. 
+&nbsp;&nbsp;&nbsp;&nbsp; A análise SWOT do INSPA, Instituto de Saúde e Psicologia Animal, oferece uma visão estratégica abrangente do ambiente interno e externo desta instituição (figura 2). Ao examinar as forças, fraquezas, oportunidades e ameaças que moldam o seu contexto operacional, podemos identificar áreas-chave de vantagem competitiva e potenciais desafios. Esta análise serve como uma ferramenta fundamental para o INSPA na formulação de estratégias eficazes para maximizar seus pontos fortes, superar suas fraquezas, capitalizar oportunidades emergentes e mitigar ameaças futuras. 
 
 ### FORÇAS:
 
@@ -154,13 +154,15 @@
 ### 2.1.4. Solução: 
 &nbsp;&nbsp;&nbsp;&nbsp; A aplicação tem o objetivo de coletar dados dos donos de animais que adotaram, compraram ou abandonaram, pois faltam trabalhos científicos para abordar a problemática do abandono de animais sob uma perspectiva do comportamento humano e de fatores socioculturais. Como fonte, extraímos informações dos doze documentos disponibilizados pelo parceiro INSPA e da palestra proferida pelo líder executivo André de Almeida Prazeres Gonçalves.
 
-&nbsp;&nbsp;&nbsp;&nbsp; A solução proposta é uma aplicação web voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [[3]](#7-referências).
+&nbsp;&nbsp;&nbsp;&nbsp; A solução proposta é uma aplicação *web* voltada para a coleta de dados das pessoas por meio de formulários que serão respondidos por elas voluntariamente. Esses dados coletados serão armazenados em um banco de dados relacional e os administradores poderão acessá-los também por meio da aplicação para fácil visualização dos dados. Isso trará, em geral, para a empresa uma consolidação para a tomada de decisões estratégicas, que é a principal função da análise de dados, segundo [[3]](#7-referências).
 
 &nbsp;&nbsp;&nbsp;&nbsp; O sucesso da aplicação será baseado na quantidade de formulários respondidos e na clareza com que os dados coletados estão sendo exibidos para os administradores, de modo a ajudá-los nas diversas tomadas de decisão dentro do instituto, levando a uma redução da taxa de abandono de animais no mundo.
 
 ### 2.1.5. Proposta de Valor
 
-&nbsp;&nbsp;&nbsp;&nbsp; A proposta de valor, segundo [[4]](#7-referências) e [[5]](#7-referências), consiste em uma análise do consumidor que visa a compreender as dores, necessidades e desejos do cliente; dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público alvo. Nesse sentido, o canvas de proposta de valor (Figura 3) é a ferramenta visual para organização da análise feita. <br>
+&nbsp;&nbsp;&nbsp;&nbsp; A proposta de valor, segundo [[4]](#7-referências) e [[5]](#7-referências), consiste em uma análise do consumidor que visa a compreender as dores, necessidades e desejos do cliente; dessa forma, o escopo dessa ferramenta é adequar a solução desenvolvida às demandas do público alvo. Nesse sentido, o canvas de proposta de valor (Figura 3) é a ferramenta visual para organização da análise feita. 
+
+
 &nbsp;&nbsp;&nbsp;&nbsp; Primeiramente, faz-se uma análise do cliente, a fim de adequar o projeto às necessidades do cliente. Nessa etapa, avaliam-se quais as dores (_Pains_) dos clientes, isto é, qual a causa da contratação da solução. Outro ponto a ser analisado são os ganhos (_Gains_) que os clientes adquirirão com a solução apresentada; ademais, realiza-se uma análise das tarefas (_Costumer Jobs_) que o cliente tenta executar, mas demanda novas soluções. Em seguida, deve-se, com base nas conclusões sobre o cliente, propor uma solução em três fases: analgésicos (_Pain Relievers_), criadores de ganho (_Gain Creators_) e produtos e serviços (_Products and Services_). Os analgésicos representam como a solução aliviará as dores do cliente, enquanto os criadores de ganho são aspectos da solução capazes de entregar valor aos clientes e, por fim, em produtos e serviços, lista-se quais são as principais entregas a serem feitas, ou seja, qual a solução proposta de forma concisa.
 
 <div align="center">
@@ -169,9 +171,9 @@
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação web proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
+&nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, a solução proposta busca agregar valor ao oferecer uma abordagem estruturada e eficiente para coletar e armazenar dados relevantes relacionados ao comportamento dos tutores e suas decisões em relação aos animais de estimação. Para cumprir esse objetivo, a aplicação *web* proporciona um formulário para a coleta de informações sobre o comportamento dos tutores em relação à adoção, compra e abandono de cães e uma base de dados para armazenar e organizar essas informações. Com esses dados, será possível analisar as condições que causam o abandono a fim de reduzir essa condição maléfica aos cães. Portanto, a construção de uma proposta de valor é fundamental para criação de um projeto voltado para as necessidades do cliente.
 
-### 2.1.6. Matriz de Riscos (sprint 1)
+### 2.1.6. Matriz de Riscos
 
 &nbsp;&nbsp;&nbsp;&nbsp; A matriz de riscos desempenha um papel crucial na gestão de projetos e no gerenciamento de riscos, sendo uma ferramenta visual que facilita a identificação, classificação e avaliação dos riscos e oportunidades em um projeto. Tipicamente, os riscos são organizados com base em sua probabilidade e impacto, oferecendo uma visão clara dos desafios principais que podem impactar o sucesso do projeto. Ao priorizar esforços de mitigação e desenvolver estratégias, as equipes de projeto podem lidar de forma eficaz com os riscos identificados. Em suma, a matriz de riscos é essencial para tomar decisões informadas e garantir que os projetos estejam prontos para enfrentar obstáculos ou aproveitar oportunidades (Figura 4).
 
@@ -218,12 +220,12 @@
     - Plano de Ação: Desenvolver, caso possível, ao final do formulário, uma página para levar o respondente a mais informações sobre o assunto do abando de cães, no sentido de conscientizá-lo.
 
 2. Potencial de expansão da pesquisa no futuro:
-    - Análise da Vertente: Os insights obtidos com a pesquisa podem servir como base para futuros estudos e investigações sobre o tema.
-    - Plano de Ação: Fazer uma base de dados robusta que possa ser utilizada com facilidade no futuro e fazer um site agradável para atrair mais respostas para o formulário.
+    - Análise da Vertente: Os *insights* obtidos com a pesquisa podem servir como base para futuros estudos e investigações sobre o tema.
+    - Plano de Ação: Fazer uma base de dados robusta que possa ser utilizada com facilidade no futuro e fazer um *site* agradável para atrair mais respostas para o formulário.
 
-3. Site agradável visualmente que atraia mais respondentes:
-    - Análise da Vertente: Um site visualmente atraente pode aumentar a participação na pesquisa e melhorar a representatividade dos dados coletados.
-    - Plano de Ação:*Investir em design de interface de usuário e experiência do usuário (UI/UX), utilizando elementos visuais atrativos e intuitivos para incentivar a participação na pesquisa.
+3. *Site* agradável visualmente que atraia mais respondentes:
+    - Análise da Vertente: Um *site* visualmente atraente pode aumentar a participação na pesquisa e melhorar a representatividade dos dados coletados.
+    - Plano de Ação: Investir em *design* de interface de usuário e experiência do usuário (UI/UX), utilizando elementos visuais atrativos e intuitivos para incentivar a participação na pesquisa.
 
 4. Proposta bem apresentada para gerar respostas mais fidedignas:
     - Análise da Vertente: Uma proposta bem apresentada pode aumentar a credibilidade da pesquisa e incentivar respostas mais honestas e detalhadas dos respondentes.
@@ -247,7 +249,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; "Personas" são representações fictícias, mas realistas, de diferentes tipos de usuários de um produto, serviço ou sistema, criadas com base em dados reais e _insights_ sobre o público-alvo. Elas são utilizadas principalmente em desenvolvimento de produtos, e são feitas para ajudar as equipes a compreenderem melhor as necessidades, comportamentos, objetivos e desafios dos usuários.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, isso acontece porque designers e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
+&nbsp;&nbsp;&nbsp;&nbsp; Dessa forma, isso acontece porque *designers* e desenvolvedores (assim como as pessoas em geral) têm a tendência de serem cativados mais por instâncias concretas do que por abstrações e generalizações. É preciso que todos os membros da equipe de produtos tenham empatia com os usuários e estejam dispostos a dar o passo extra para desenvolver algo que funcione para os usuários reais. Mas se os utilizadores forem descritos em termos estatísticos e como perfis amplos, essa informação simplesmente não se alojará tão profundamente nos cérebros dos membros da equipe, e é ai que entra a persona.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Nesse sentido, desenvolvemos três personas que representam o nosso maior público alvo do projeto, sendo elas o(a) cientista (Catarina Oliveira - figura 5), a pessoa que já teve um animal e que tem a maior chance de abandonar (José Oliveira - figura 6) e a pessoa que tem um cachorro e que tem a menor chance de abandonar (Nathalia Freitas - figura 7).
 
@@ -277,21 +279,20 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, todas essas personas serão essenciais e sublimes para se chegar à um resultado concreto ao final do projeto, sendo os melhores “exemplos” que podemos ter de usuários para a aplicação desenvolvida.
 
-## 2.3. User Stories (sprints 1 a 5)
+## 2.3. User Stories
 
 &nbsp;&nbsp;&nbsp;&nbsp; O _User Stories_ é uma descrição detalhada de funcionalidades propostas pelo desenvolvedor. Após definir a funcionalidade a ser implementada, é necessário descrever um usuário e, além disso, pensar no que ele está tentando alcançar, suas ações e como ele se sentiu durante o processo. Em resumo, o User Stories é utilizado para detalhar a solução a ser desenvolvida e definir a melhor maneira de aplicá-la.
 
 <div align="center">
-
 <sub>Quadro 1 - User Stories 1</sub>
 
 Identificação | US01
 --- | ---
 Persona | Nathalia Freitas
-User Story | "Como uma psicóloga e mãe pet, quero fornecer minhas informações no formulário para contribuir com a pesquisa realizada"
-Critério de aceite 1 | CR1: O site deve permitir que o usuário insira suas respostas para as questões do formulário. <br> Validação: O site deve coletar essas informações e armazená-las no banco de dados.
-Critério de aceite 2 | CR1: O site deve permitir que o usuário passe ou volte uma pergunta. <br> Validação: O site apresenta a pergunta correspondente.
-Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou = O site apresenta a próxima pergunta <br> Recusou = O usuário não clicou no botão correto.
+*User Story* | "Como uma psicóloga e mãe pet, quero fornecer minhas informações no formulário para contribuir com a pesquisa realizada"
+Critério de aceite 1 | CR1: O *site* deve permitir que o usuário insira suas respostas para as questões do formulário. <br> Validação: O *site* deve coletar essas informações e armazená-las no banco de dados.
+Critério de aceite 2 | CR1: O *site* deve permitir que o usuário passe ou volte uma pergunta. <br> Validação: O *site* apresenta a pergunta correspondente.
+Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou = O *site* apresenta a próxima pergunta <br> Recusou = O usuário não clicou no botão correto.
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -304,9 +305,9 @@ Teste de aceitação | CR1: Tentou passar para a próxima pergunta. <br> Aceitou
 Identificação | US02
 --- | ---
 Persona | José Freitas
-User Story | "Como um idoso, quero criar minha conta facilmente para ter acesso ao formulário"
-Critério de aceite 1 | CR1: O site deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O site deve fornecer uma tela de cadastro de dados e verificar se o usuário é um usuário comum.
-Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O site cria uma conta para o usuário, com acesso apenas ao site comum <br> Recusou = O usuário não preencheu todas as informações necessárias.
+*User Story* | "Como um idoso, quero criar minha conta facilmente para ter acesso ao formulário"
+Critério de aceite 1 | CR1: O *site* deve permitir que o usuário crie uma conta na plataforma. <br> Validação: O *site* deve fornecer uma tela de cadastro de dados e verificar se o usuário é um usuário comum.
+Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceitou = O *site* cria uma conta para o usuário, com acesso apenas ao *site* comum <br> Recusou = O usuário não preencheu todas as informações necessárias.
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -319,9 +320,9 @@ Teste de aceitação | CR1: Preencheu suas informações de cadastro. <br> Aceit
 Identificação | US03
 --- | ---
 Persona | Catarina Oliveira
-User Story | "Como pesquisadora em comportamento animal, quero acessar estatísticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
-Critério de aceite 1 | CR1: O site deve apresentar uma tela específica para administradores <br> Validação: O site deve mostrar um relátorio sobre os dados coletados.
-Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O site apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias ou clicou no lugar errado..
+*User Story* | "Como pesquisadora em comportamento animal, quero acessar estatísticas sobre donos de cachorros para analisar possíveis soluções para o abandono exagerado de animais"
+Critério de aceite 1 | CR1: O *site* deve apresentar uma tela específica para administradores <br> Validação: O *site* deve mostrar um relátorio sobre os dados coletados.
+Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O *site* apresenta os dados na tela <br> Recusou = O usuário não tem as permissões necessárias ou clicou no lugar errado..
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -334,7 +335,7 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Identificação|US04|
 |---|---|
 |Persona| José Oliveira |
-|User Story|Eu como idoso quero preencher um formulário intuitivo e de fácil utilização para conseguir respondê-lo sem ajuda.|
+|*User Story*|Eu como idoso quero preencher um formulário intuitivo e de fácil utilização para conseguir respondê-lo sem ajuda.|
 |Critério de aceite 1|CR1: A aplicação deve possuir telas com as perguntas a serem respondidas.<br>Validação: A transição entre as perguntas deve possuir uma estrutura clara e lógica, com campos intuitivos.|
 |Teste de aceitação|CR1: Apertou o botão para alterar a pergunta. <br>Aceitou = A aplicação mostrou a próxima pergunta e salvou a resposta anterior.<br>Recusou = A resposta anterior não foi preenchida.|
 
@@ -349,7 +350,7 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Identificação|US05|
 |---|---|
 |Persona| Nathália Freitas|
-|User Story| Eu como profissional quero fornecer meus dados apenas a lugares confiáveis para não usarem minhas informações de forma inadequada.|
+|*User Story*| Eu como profissional quero fornecer meus dados apenas a lugares confiáveis para não usarem minhas informações de forma inadequada.|
 |Critério de aceite 1|CR1: A aplicação deve fornecer informações claras sobre as parcerias e os propósitos para os quais os dados serão utilizados.<br> Validação: A aplicação possui uma tela com a descrição sobre o Inspa e o Alexandre Rossi.
 |Teste de aceitação| CR1: Tentou acessar a tela “sobre” na barra de navegação.<br> Aceitou = A tela com a explicação dos idealizadores foi aberta. <br> Recusou = Clicou-se no lugar errado.|
 
@@ -364,9 +365,9 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Identificação|US06|
 |---|---|
 |Persona| Nathália Freitas|
-|User Story| Eu como profissional e mãe quero saber porque preencher o formulário para não desperdiçar meu tempo.|
+|*User Story*| Eu como profissional e mãe quero saber porque preencher o formulário para não desperdiçar meu tempo.|
 |Critério de aceite 1|CR1: A aplicação deve fornecer uma explicação clara e concisa sobre o propósito da coleta de dados, informando por que preenchê-lo. <br> Validação: A aplicação possui uma tela com a descrição sobre o projeto Abandono Zero.|
-|Teste de aceitação| CR1: Tentou acessar a “home” na barra de navegação. <br>Aceitou = A tela com a explicação do projeto foi aberta. <br> Recusou = Clicou-se no lugar errado.|
+|Teste de aceitação| CR1: Tentou acessar a *home* na barra de navegação. <br>Aceitou = A tela com a explicação do projeto foi aberta. <br> Recusou = Clicou-se no lugar errado.|
 
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 
@@ -379,7 +380,7 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 |Identificação|US07|
 |---|---|
 |Persona| Nathália Freitas|
-|User Story| Eu como profissional e mãe quero poder preencher cada parte do formulário em um momento diferente para não ter que deixá-lo por falta de tempo com a rotina corrida.|
+|*User Story*| Eu como profissional e mãe quero poder preencher cada parte do formulário em um momento diferente para não ter que deixá-lo por falta de tempo com a rotina corrida.|
 |Critério de aceite 1|CR1: Deve haver a opção de salvar o progresso e continuar posteriormente, permitindo que o profissional divida o preenchimento ao longo do tempo, conforme sua conveniência.<br> Validação: A cada transição de pergunta ocorre o salvamento da resposta.|
 |Teste de aceitação| CR1: Clica-se no botão para avançar no formulário.<br>Aceitou = Avança-se para a próxima pergunta e a resposta da anterior é salva no banco de dados.<br>Recusou = A resposta anterior não foi preenchida.|
 
@@ -388,13 +389,13 @@ Teste de aceitação | CR1: Tentou acessar a página dos dados <br> Aceitou = O 
 </div>
 
 
-# <a name="c3"></a>3. Projeto da Aplicação Web (sprints 1 a 4)
+# <a name="c3"></a>3. Projeto da Aplicação *Web* 
 
-## 3.1. Arquitetura (sprints 1)
+## 3.1. Arquitetura
 
 &nbsp;&nbsp;&nbsp;&nbsp; MVC é um padrão de arquitetura de _software_ que é dividida em 3 camadas:
  * _View_: É a camada de interação com usuário, tudo que o usuário consegue enxergar está presente nessa camada
-*  _Controller_: É a camada de controle, ela é responsável por gerenciar a interação entre as outras duas camadas, aumentando a segurança do site
+*  _Controller_: É a camada de controle, ela é responsável por gerenciar a interação entre as outras duas camadas, aumentando a segurança do *site*
 * _Model_: Camada de manipulação dos dados, controla a interação entre as outras camadas e o banco de dados
 Ele está sendo utilizado pela facilidade de escalabilidade
 
@@ -409,7 +410,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 8) realiza o fluxo de dados das views de cadastro, de login, do Formulário Resenha e do Formulário de Contatos para as respectivas entidades. Seus métodos agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 8) realiza o fluxo de dados das *views* de cadastro, de *login*, do Formulário Resenha e do Formulário de Contatos para as respectivas entidades. Seus métodos agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
 <div align="center">
 <sub>Figura 9 - MVC formulário</sub>
@@ -417,13 +418,13 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores(2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 9) realiza o fluxo de dados das views de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; O MVC acima (Figura 9) realiza o fluxo de dados das *views* de formulário para as entidades correspondentes. Seus métodos são Listar, Gravar, Procurar e Deletar, os quais agem sobre os dados recebidos do usuário a fim de atualizar o banco de dados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os dados da aplicação serão armazenados em um Banco de Dados PostgreSQL, o qual será conectado à camada Model da arquitetura MVC, ao disponibilizar a essa camada os dados estruturados nela. Para que o usuário acesse a camada View, ele utilizará um browser, o que facilita o acesso, por ser uma ferramenta comumente disponível e por não precisar realizar a instalação de aplicações extras. Isso será disposto da seguinte forma:
+&nbsp;&nbsp;&nbsp;&nbsp;Os dados da aplicação serão armazenados em um Banco de Dados PostgreSQL, o qual será conectado à camada *Model* da arquitetura MVC, ao disponibilizar a essa camada os dados estruturados nela. Para que o usuário acesse a camada *View*, ele utilizará um *browser*, o que facilita o acesso, por ser uma ferramenta comumente disponível e por não precisar realizar a instalação de aplicações extras. Isso será disposto da seguinte forma:
 
-- ### Modelos (Models):
+- ### Modelos (*Models*):
 <div align="center">
-<sub>Quadro 08 - Entidades</sub>
+<sub>Quadro 8 - Entidades</sub>
 </div>
 <div align="center">
 
@@ -444,36 +445,47 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <div align="center">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
+<div align="center">
+
 &nbsp;&nbsp;&nbsp;&nbsp;A entidade Usuários relaciona-se com a entidade Formulário 0, sendo que para um usuário pode haver várias respostas (é possível responder novamente após determinado período de tempo); portanto, as relações são 1:N. Ademais, a entidade Formulário 0 relaciona-se com as entidades Formulário 1, Formulário 2, Formulário 3 e Formulário 4, sendo que para cada vez que o Formulário 0 é preenchido é possível responder apenas uma vez a algum dos demais formulários; logo, a relação é 1:1.
 
-- ### Controladores (Controllers):
+- ### Controladores (*Controllers*):
 
-|Controller|Descrição|Métodos|
+<div align="center">
+<sub>Quadro 9 - Controller</sub>
+</div>
+
+|*Controller*|Descrição|Métodos|
 |---|---|---|
-|&nbsp;&nbsp;&nbsp;&nbsp;Contacts|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário de contatos para a entidade Contact.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;Auth|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para o Firebase.|&nbsp;&nbsp;&nbsp;&nbsp;EmailCadatro, emailLogin, forgotPassword e verifyLogin.|
-|&nbsp;&nbsp;&nbsp;&nbsp;Users|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das views de cadastro e de login para a entidade Usuários.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;UserForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário resenha para a entidade UserForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll, getById, renderPage e showAllResponses.|
-|&nbsp;&nbsp;&nbsp;&nbsp;HasDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário presente para a entidade HasDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;HadDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário passado para a entidade HadDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;NeverHadForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário futuro para a entidade NeverHadForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
-|&nbsp;&nbsp;&nbsp;&nbsp;DontWantForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da view de formulário null para a entidade DontWantForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update e getAll.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Contacts|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário de contatos para a entidade Contact.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Auth|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das *views* de cadastro e de *login* para o Firebase.|&nbsp;&nbsp;&nbsp;&nbsp;EmailCadatro, emailLogin, forgotPassword e verifyLogin.|
+|&nbsp;&nbsp;&nbsp;&nbsp;Users|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados das *views* de cadastro e de *login* para a entidade Usuários.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;UserForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário resenha para a entidade UserForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll, getById, renderPage e showAllResponses.|
+|&nbsp;&nbsp;&nbsp;&nbsp;HasDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário presente para a entidade HasDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;HadDogForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário passado para a entidade HadDogForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, getAll e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;NeverHadForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário futuro para a entidade NeverHadForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
+|&nbsp;&nbsp;&nbsp;&nbsp;DontWantForms|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados da *view* de formulário null para a entidade DontWantForm.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update e getAll.|
 |&nbsp;&nbsp;&nbsp;&nbsp;OtherPets|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre outros pets para a entidade OtherPet.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
 |&nbsp;&nbsp;&nbsp;&nbsp;WhyDog|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre o motivo da inclusão do cachorro para a entidade WhyDog.|&nbsp;&nbsp;&nbsp;&nbsp;Create, update, list, delete e getById.|
 |&nbsp;&nbsp;&nbsp;&nbsp;WhyHaveDog|&nbsp;&nbsp;&nbsp;&nbsp;Realiza o fluxo de dados referentes à pergunta sobre o motivo da inclusão do cachorro para a entidade WhyHaveDog.|&nbsp;&nbsp;&nbsp;&nbsp;Create e getAll.|
 
-- ### Views (Views):
+</div>
+<div align="center">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+- ### *Views* (*Views*):
 
 <div align="center">
-<sub>Quadro 9 - Views</sub>
+<sub>Quadro 10 - Views</sub>
 </div>
 
 <div align="center">
 
 | View | Função |
 | ------- | -------- |
-| Homepage   | Disponibiliza as informações sobre o projeto, além de um botão que direciona o usuário à tela de cadastro.    |
-| Login   | Apresenta os campos a serem preenchidos pelo usuário a fim de acessar o formulário no status correto para ele.    | 
+| *Homepage*   | Disponibiliza as informações sobre o projeto, além de um botão que direciona o usuário à tela de cadastro.    |
+| *Login*   | Apresenta os campos a serem preenchidos pelo usuário a fim de acessar o formulário no status correto para ele.    | 
 | Cadastrar-se   | Apresenta os campos a serem preenchidos para a criação de um novo usuário.    | 
 | Tela Administrador   | Tela em que são dispostos alguns dos dados e onde é possível baixá-los em sua totalidade ou em partes.     | 
 | Formulário 0, Formulário 1, Formulário 2, Formulário 3, Formulário 4    | Possui os enunciados e os campos para respostas das perguntas do questionário.    | 
@@ -484,10 +496,10 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, toda a estrutura do site está completa, sendo possível imaginar como toda a interação entre as camadas funcionarão. Com isso, é mais fácil de desenvolver o código da aplicação.
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, toda a estrutura do *site* está completa, sendo possível imaginar como toda a interação entre as camadas funcionarão. Com isso, é mais fácil de desenvolver o código da aplicação.
 
-## 3.2. Wireframes
-&nbsp;&nbsp;&nbsp;&nbsp; Wireframe, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 10 a 31) foi elaborado com o objetivo de cumprir os requisitos do projeto e as user stories. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
+## 3.2. *Wireframes*
+&nbsp;&nbsp;&nbsp;&nbsp; *Wireframe*, segundo [[7]](#7-referências), é um esboço simples - sem cores, fontes, ícones e imagens - de telas de produtos sociais. Dessa forma, consegue-se demonstrar a arquitetura de uma interface com a posição dos elementos; logo, o objetivo é estruturar e validar ideias com o cliente. Nesse cenário, o _wireframe_ do projeto (Figuras 10 a 31) foi elaborado com o objetivo de cumprir os requisitos do projeto e as *user stories*. Para melhor visualização, ele pode ser acessado [aqui](https://www.figma.com/file/MNWwRggRjwBb5KCBfIvPd8/AbandonoZero?type=design&node-id=6-15&mode=design&t=EE9sqPCdfv7ZPoA1-0).
 
 <div align="center">
 <sub>Figura 10 - Wireframe da Homepage</sub> <br>
@@ -495,7 +507,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa disposição da tela inicial (Figura 10) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa disposição da tela inicial (Figura 10) facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste *site*.
 
 <div align="center">
 <sub>Figura 11 - Wireframe da barra de navegação</sub>
@@ -503,7 +515,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa página (Figura 11) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa página (Figura 11) abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: *Home*, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no *site* se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
 <sub>Figura 12 - Wireframe da tela de login</sub>
@@ -511,7 +523,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (Figura 12) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa tela (Figura 12) contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o *login*, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao *site* só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
 <sub>Figura 13 - Wireframe da tela de cadastro</sub>
@@ -519,7 +531,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; A tela de cadastro (Figura 13) segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp; A tela de cadastro (Figura 13) segue o mesmo padrão de funcionamento da tela de *login*, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de *login* e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
 <sub>Figura 14 - Wireframe da tela de descrição dos idealizadores</sub>
@@ -527,7 +539,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; O campo “Sobre” (Figura 14) possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+&nbsp;&nbsp;&nbsp;&nbsp; O campo “Sobre” (Figura 14) possui informações que o usuário que está acessando o *site* pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros *links* de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
 
 <div align="center">
 <sub>Figura 15 - Wireframe da tela de cadastro</sub>
@@ -535,7 +547,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste site.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa disposição da tela inicial facilita a navegação e fornece informações diretas para os usuários e também informações avançadas que podem ser encontradas ao clicar no botão no canto superior esquerdo. Começa com um carrossel de imagens para mostrar cachorros resgatados da situação de abandono e contextualizar o público alvo do projeto “Abandono Zero” direitos, seguidos por outra contextualização só que verbal dessa vez por meio do “Sobre”. Por fim, o botão de “Responder” com uma borda que seja intuitiva e chame a atenção do usuário para responder o formulário, que é o principal objetivo deste *site*.
 
 <div align="center">
 <sub>Figura 16 - Wireframe da tela de formulário de cadastro</sub>
@@ -543,7 +555,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa página abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: Home, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no site se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa página abre ao clicar no botão do canto superior esquerdo da tela inicial e facilita encontrar informações específicas como: *Home*, Sobre, Contato, Cadastrar-se e Entrar. O botão de “Entrar” possui um destaque a mais para que as pessoas que já possuem conta no *site* se atentem e não acabem criando outra conta, perdendo tempo e consequentemente o interesse por responder o formulário. Ao visualizar o que queria e desejar fechar essa aba o usuário pode sair clicando no botão “X”.
 
 <div align="center">
 <sub>Figura 17 - Wireframe da tela do questionário</sub>
@@ -551,7 +563,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa tela contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o login, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao site só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa tela contém dois campos de texto que o usuário deverá digitar seu email e sua senha para efetuar o *login*, ao preencher os dois campos você clica no botão “Entrar” e será redirecionado ao *site* só que com sua conta logada e assim permitido a realizar o formulário. Além desses elementos, possui uma imagem de um cachorro para ser mais “divertido” que ao clicar para preencher o campo “Senha” ele fecha o olho para dar ideia de privacidade ao usuário.
 
 <div align="center">
 <sub>Figura 18 - Wireframe da tela do questionário</sub>
@@ -559,11 +571,11 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do site (Figuras 15 a 18) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa parte do *site* (Figuras 15 a 18) é bem _clean_, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o *site* de formulários “_Typeform_”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o *site* fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do *site*.
 
- &nbsp;&nbsp;&nbsp;&nbsp;Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+ &nbsp;&nbsp;&nbsp;&nbsp;Por fim, as imagens estão no *site* para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o *site*, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
 <sub>Figura 19 - Wireframe da tela visível ao administrador</sub>
@@ -579,7 +591,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro segue o mesmo padrão de funcionamento da tela de login, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de login e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de cadastro segue o mesmo padrão de funcionamento da tela de *login*, as únicas diferenças são o botão de “Cadastrar” no lugar do botão de “Entrar” já que é um processo diferente onde o usuário ainda não possui uma conta para entrar diretamente, por esse mesmo motivo essa tela possui um campo de texto a mais para confirmar a senha logo após o campo “Senha”, já que o usuário está criando-a agora. Demais elementos também estão presentes na tela de *login* e foram escolhidos para trazer intuitividade, “diversão” e direção ao usuário.
 
 <div align="center">
 <sub>Figura 21 - Wireframe da tela visível ao administrador</sub>
@@ -589,7 +601,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 &nbsp;&nbsp;&nbsp;&nbsp; Essas telas (Figuras 20 e 21) é responsável por passar as informações sobre a pesquisa para o pesquisador, por isso, ela traz o mínimo de informações possível. Dessa forma, a facilidade de entendimento dos dados aumenta. Uma barra lateral é disposta para o usuário ter acesso à algumas páginas informativas, o relatório é elaborado pela equipe e é o foco principal do projeto, além disso, o pesquisador tem acesso às tabelas de dados de cada usuário e, para facilitar a leitura, terá a opção de filtrar algumas informações. Ao fim, ele terá a opção de baixar esses dados para eventuais necessidades.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para desktop (Figuras 22 a 31), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+&nbsp;&nbsp;&nbsp;&nbsp; Para *desktop* (Figuras 22 a 31), ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
 
 <div align="center">
 <sub>Figura 22 - Wireframe da homepage e da tela de descrição dos idealizadores</sub>
@@ -597,7 +609,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Este é o rodapé do nosso site (Figura 22), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+&nbsp;&nbsp;&nbsp;&nbsp; Este é o rodapé do nosso *site* (Figura 22), onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros *links* fornecem acesso rápido a outras seções relevantes do *site*, enquanto a opção de escolha de idioma atende à diversidade de usuários.
 
 <div align="center">
 <sub>Figura 23 - Wireframe da tela de login</sub>
@@ -605,7 +617,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” possui informações que o usuário que está acessando o site pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros links de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
+&nbsp;&nbsp;&nbsp;&nbsp;O campo “Sobre” possui informações que o usuário que está acessando o *site* pode acabar se interessando como por exemplo: Informações sobre o INSPA, informações sobre parceiros do projeto Abandono Zero e etc. Contendo juntamente dessas informações imagens para tornar a experiência do usuário mais agradável e contextualizada não verbalmente também. Logo abaixo contém algumas informações presentes no rodapé como mídias sociais para que o usuário possa ajudar com o engajamento do projeto, além de outros *links* de acesso rápido que podem ajudar o entendimento do mesmo a respeito do projeto, INSPA e etc.
 
 <div align="center">
 <sub>Figura 24 - Wireframe da tela de cadastro</sub>
@@ -613,8 +625,13 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa parte do site é bem “clean”, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o site de formulários “Typeform”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. Dessa forma, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o site fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do site. Por fim, as imagens estão no site para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
-Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o site, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa parte do *site* é bem *clean*, ou seja, com poucos elementos. Ela foi organizada dessa forma tomando como inspiração o *site* de formulários “Typeform”, que é utilizado em diversas empresas grandes. Ele foi utilizado justamente por ser um case de formulário que os respondentes têm um engajamento grande em relação a diversos outros formulários, que são considerados menos agradáveis de serem respondidos. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa maneira, os elementos citados acima, apesar de poucos, serão bem trabalhados, de forma a deixar o *site* fluido e com boa usabilidade. Pensando agora mais nos elementos em si, os textos das questões foram colocados na parte superior esquerda justamente para ser a primeira coisa que o usuário verá, pensando no fato de que nós lemos de cima para baixo e da esquerda para a direita, então nossos olhos estão “treinados” para olhar para essa direção. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;Os botões para voltar estão na posição que estão (canto inferior direito) justamente para não terem muita atenção do usuário, que só usará eles caso realmente precise. Os botões de opção e ok devem ficar logo abaixo das questões e respostas, respectivamente, para ser o elemento que o usuário verá logo após ver a pergunta ou responder a pergunta, sendo assim, poupando tempo dele para procurá-los pela tela do *site*. Por fim, as imagens estão no *site* para deixar tudo mais dinâmico, podendo, por exemplo, utilizar o espaço para colocar fotos de cachorrinhos, por exemplo. Elas ficam na parte de baixo pois não são muito importantes.
+
+&nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, essa disposição faz com que o usuário tenha que pensar menos para utilizar o *site*, assim deixa sua utilização mais rápida, garantindo mais respostas para o formulário, que é o principal intuito.
 
 <div align="center">
 <sub>Figura 25 - Wireframe </sub>
@@ -631,7 +648,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para desktop, ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
+&nbsp;&nbsp;&nbsp;&nbsp;Para *desktop*, ao invés da barra lateral, foi colocada uma barra superior para facilitar o acesso às demais páginas; além disso, as imagens e os textos foram reposicionados e redimensionados a fim de ficarem adequados ao formato da tela.
 
 <div align="center">
 <sub>Figura 27 - Wireframe da tela do questionário</sub>
@@ -639,7 +656,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Este é o rodapé do nosso site, onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros links fornecem acesso rápido a outras seções relevantes do site, enquanto a opção de escolha de idioma atende à diversidade de usuários.
+&nbsp;&nbsp;&nbsp;&nbsp;Este é o rodapé do nosso *site*, onde você pode encontrar algumas informações úteis. Essa disposição do rodapé segue uma lógica que facilita a navegação e fornece informações importantes para os usuários. Começando com os direitos autorais e os termos de uso, seguidos pela política de privacidade, mostra a preocupação com a legalidade e a transparência. As mídias sociais são colocadas em destaque para promover a interação e o engajamento com a comunidade do projeto. Os outros *links* fornecem acesso rápido a outras seções relevantes do *site*, enquanto a opção de escolha de idioma atende à diversidade de usuários.
 
 
 <div align="center">
@@ -666,25 +683,25 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Na Figura 22, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 24, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 26 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o download de todos os dados; solucionando a _User Story_ 3.
+&nbsp;&nbsp;&nbsp;&nbsp; Na Figura 22, tem-se o esboço da tela do formulário, a qual terá as perguntas, o espaço para as respostas e botões que permitem transitar entre as perguntas; dessa forma a _User Story_ 1. Na tela representada na Figura 24, será possível realizar o cadastro para criar uma conta na plataforma e, assim, obter acesso ao questionário; portanto, a _User Story_ 2 também é atendida. Ainda, a tela visível na Figura 26 poderá ser acessada pelos usuários administradores e disporá alguns dos dados coletados no formulário e possibilitará o *download* de todos os dados; solucionando a _User Story_ 3.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Portanto, por meio do _wireframe_ é possível demonstrar as informações e elementos da interface de forma simples e prática; logo, consegue-se compreender diversos aspectos do projeto a fim de criar uma interface intuitiva para o usuário que cumpra sua proposta de negócio e passe a mensagem correta de forma assertiva.
 
-## 3.3. Guia de estilos (sprints 2 e 3)
+## 3.3. Guia de estilos
 
-&nbsp;&nbsp;&nbsp;&nbsp;Um guia de estilos, segundo [[18]](#7-referências-sprints-1-a-5), é um conjunto de diretrizes de design que definem como um determinado produto, projeto ou marca deve ser apresentado. Ele é usado para garantir consistência e coesão em projetos, comunicações e produtos. Assim, o guia não é apenas um conjunto de diretrizes estáticas, mas sim um recurso dinâmico que orienta o processo de design em todas as etapas do projeto. Portanto, deve-se usar os elementos do Guia de Estilos para todo o desenvolvimento do projeto, a fim de garantir a consistência entre as diversas interfaces. Dessa forma, deve-se utilizar cores, fontes, ícones e imagens presentes nesta seção de acordo com a inteção na construção de cada interface e com a descrição aqui documentada.
+&nbsp;&nbsp;&nbsp;&nbsp;Um guia de estilos, segundo [[18]](#7-referências-sprints-1-a-5), é um conjunto de diretrizes de *design* que definem como um determinado produto, projeto ou marca deve ser apresentado. Ele é usado para garantir consistência e coesão em projetos, comunicações e produtos. Assim, o guia não é apenas um conjunto de diretrizes estáticas, mas sim um recurso dinâmico que orienta o processo de *design* em todas as etapas do projeto. Portanto, deve-se usar os elementos do Guia de Estilos para todo o desenvolvimento do projeto, a fim de garantir a consistência entre as diversas interfaces. Dessa forma, deve-se utilizar cores, fontes, ícones e imagens presentes nesta seção de acordo com a inteção na construção de cada interface e com a descrição aqui documentada.
 
 ### 3.3.1 Cores
 
-&nbsp;&nbsp;&nbsp;&nbsp;No mundo do design, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso site. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir (Figura 32), é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do design de um site.
+&nbsp;&nbsp;&nbsp;&nbsp;No mundo do *design*, as cores desempenham um papel fundamental na criação de uma experiência visual cativante e impactante para os usuários. Cada cor carrega consigo significados e emoções distintas, capazes de influenciar a percepção e a resposta emocional dos visitantes do nosso *site*. Ao escolher cuidadosamente uma paleta de cores, como as que foram selecionadas a seguir (Figura 32), é possível criar uma atmosfera única e transmitir mensagens específicas, essenciais para o sucesso do *design* de um *site*.
 
 **Alice Blue | #D9F0FF | rgb(217, 240, 255)**
 
-&nbsp;&nbsp;&nbsp;&nbsp; Essa cor foi escolhida, pois é uma cor suave e refrescante, frequentemente associada à tranquilidade e à pureza. Pode transmitir uma sensação de calma e serenidade aos visitantes do seu site, criando uma atmosfera acolhedora e relaxante. Sendo também, parecida com o branco.
+&nbsp;&nbsp;&nbsp;&nbsp; Essa cor foi escolhida, pois é uma cor suave e refrescante, frequentemente associada à tranquilidade e à pureza. Pode transmitir uma sensação de calma e serenidade aos visitantes do seu *site*, criando uma atmosfera acolhedora e relaxante. Sendo também, parecida com o branco.
 
 **Light Sky Blue | #A3D5FF | rgb(163, 213, 255)**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O azul claro do céu é frequentemente relacionado à paz e à serenidade. Essa cor pode prococar uma sensação de espaço aberto e liberdade, criando uma atmosfera agradável no site.
+&nbsp;&nbsp;&nbsp;&nbsp; O azul claro do céu é frequentemente relacionado à paz e à serenidade. Essa cor pode prococar uma sensação de espaço aberto e liberdade, criando uma atmosfera agradável no *site*.
 
 **Light Sky Blue | #83C9F4 | rgb(131, 201, 244)**
 
@@ -692,11 +709,11 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 **Medium slate blue | #6F73D2 | rgb(111, 115, 210)**
 
-&nbsp;&nbsp;&nbsp;&nbsp; Este tom de azul é mais profundo e sólido, transmitindo uma sensação de estabilidade e confiança. Sendo utilizado para fornecer contraste ou como cor de destaque em nosso site, adicionando uma sensação de solidez e profundidade ao design.
+&nbsp;&nbsp;&nbsp;&nbsp; Este tom de azul é mais profundo e sólido, transmitindo uma sensação de estabilidade e confiança. Sendo utilizado para fornecer contraste ou como cor de destaque em nosso *site*, adicionando uma sensação de solidez e profundidade ao *design*.
 
 **Glaucous | #7681B3 | rgb(118, 129, 179)**
 
-&nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu site, criando um espaço intrigante e cativante para os visitantes.
+&nbsp;&nbsp;&nbsp;&nbsp; O glaucous é um azul esverdeado que pode evocar uma sensação de mistério e tranquilidade. Essa cor única pode adicionar profundidade e interesse visual ao seu *site*, criando um espaço intrigante e cativante para os visitantes.
 
 <div align="center">
 <sub>Figura 32 - Paleta de cores</sub>
@@ -706,9 +723,9 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 
 ### 3.3.2 Tipografia
 
-&nbsp;&nbsp;&nbsp;&nbsp; A tipografia desempenha um papel fundamental na experiência do usuário em um site. Ela não apenas comunica o conteúdo textual, mas também influencia a legibilidade, a acessibilidade e a estética geral da página. A escolha da fonte certa pode transmitir a personalidade da marca, estabelecer a hierarquia visual do conteúdo e até mesmo influenciar as emoções dos visitantes.
+&nbsp;&nbsp;&nbsp;&nbsp; A tipografia desempenha um papel fundamental na experiência do usuário em um *site*. Ela não apenas comunica o conteúdo textual, mas também influencia a legibilidade, a acessibilidade e a estética geral da página. A escolha da fonte certa pode transmitir a personalidade da marca, estabelecer a hierarquia visual do conteúdo e até mesmo influenciar as emoções dos visitantes.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso site utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências) (Figura 33). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do site. Assim, garantindo uma leitura confortável para os visitantes.
+&nbsp;&nbsp;&nbsp;&nbsp; Para os textos de nosso *site* utilizaremos a fonte <b>Roboto</b>[[11]](#7-referências) (Figura 33). Roboto é uma fonte sans-serif amplamente utilizada devido à sua legibilidade e versatilidade. Ela é limpa, moderna e fácil de ler em diferentes tamanhos e dispositivos, o que a torna uma escolha sólida para o corpo do texto do *site*. Assim, garantindo uma leitura confortável para os visitantes.
 
 <div align="center">
 <sub>Figura 33 - Roboto</sub>
@@ -716,7 +733,13 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do site, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 34). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do site. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
+<div align="center">
+<sub>Figura 33 - Exemplos Roboto</sub>
+<img src="../assets/images/documentos/RobotoExample.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do *site*, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 34). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do *site*. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
 <div align="center">
 <sub>Figura 34 - Cabin</sub>
@@ -724,7 +747,13 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 35). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao design do formulário, contribuindo para uma experiência de usuário mais intuitiva.
+<div align="center">
+<sub>Figura 34 - Cabin Examples</sub>
+<img src="../assets/images/documentos/CabinExample.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 35). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao *design* do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 <div align="center">
 <sub>Figura 35 - Poppins</sub>
@@ -732,44 +761,50 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
+<div align="center">
+<sub>Figura 35 - Poppins Examples</sub>
+<img src="../assets/images/documentos/PoppinsExample.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 ### 3.3.3 Iconografia e imagens 
 
-&nbsp;&nbsp;&nbsp;&nbsp; Ícones são elementos visuais que ficam na interface do usuário. Eles representam objetos, ações, por meio de pequenas imagens. Eles são muito importantes pois agregam na usabilidade, acessibilidade e experiência do usuário em sites e apps, facilitando a comunicação entre o usuário e a interface.
+&nbsp;&nbsp;&nbsp;&nbsp; Ícones são elementos visuais que ficam na interface do usuário. Eles representam objetos, ações, por meio de pequenas imagens. Eles são muito importantes pois agregam na usabilidade, acessibilidade e experiência do usuário em *sites* e *apps*, facilitando a comunicação entre o usuário e a interface.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Os ícones têm várias funções em uma interface, como agregar e facilitar a compreensão. Eles ajudam os usuários a entender a função de um elemento em uma interface, sem ter que ler textos. Isso também agrega na otimização do espaço, já que eles são simples e pequenos, assim ocupam menos espaço e fazem com que alguns textos (que também ocupam espaço) sejam dispensáveis. Isso permite uma melhor utilização da interface, por exemplo.
 
-&nbsp;&nbsp;&nbsp;&nbsp; Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o design estético, que podem torná-la mais atraente e agradável aos olhos.
+&nbsp;&nbsp;&nbsp;&nbsp; Ainda podemos citar a maior facilidade na navegação, auxiliado os usuários na orientação e movimentação pela interface, tornando a experiência de navegação mais intuitiva e direta e também o *design* estético, que podem torná-la mais atraente e agradável aos olhos.
 
 <div align="center">
-<sub>Quadro 10 - Iconografia</sub>
+<sub>Quadro 11 - Iconografia</sub>
 
 | Ícones | Descrição |
 | ------- | -------- |
-| <img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">   | A figura x representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória. |
-| <img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">   | A figura x representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.   | 
-| <img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">   | A figura x representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do site, indicando que essa seção contêm um texto falando mais sobre o projeto.   | 
-| <img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">   |  A figura x representa um ícone de download, ela será utilizada na área do pesquisador para ele poder fazer download das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais _clean_.   | 
-| <img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">   | A figura x representa um ícone do Facebook. Ele ficará no rodapé do site para indicar a rede social do projeto em tal site caso o usuário queira acompanhar ele mais de perto.   | 
-|<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">  | A figura x representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados. | 
-| <img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">   | A figura x representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.| 
-|  <img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">  | A figura x representa um ícone de globo, ele ficará no header do site para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto. | 
-|  <img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">  | A figura x representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do site, indicando assim que aquele botão levará o usuário para a "home". | 
-| <img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de informações, ele ficará no rodapé do site para levar o usuário para uma aba que ele possa ver mais informações do projeto. | 
-| <img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto"> |  A figura x representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.| 
-| <img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto"> | A figura x representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele site. Ele servirá para esse intuito em nosso site. | 
-| <img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto"> | A figura x representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no site caso precise/deseje. | 
-| <img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto"> | A figura x representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no site. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados. | 
-| <img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto"> |  A figura x representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães. | 
-| <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
-| <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura x representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
-| <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura x representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
+| <img src="../assets/images/documentos/icons/ban.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de placa de proibido parar, ele será utilizado para indicar que o usuário não pode passar para uma próxima pergunta do formulário quando a que ele estiver respondendo é uma pergunta obrigatória. |
+| <img src="../assets/images/documentos/icons/box-arrow-in-right.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de uma seta apontando para dentro de uma caixa. Ele será utilizado para indicar o botão de login/cadastre-se, dando a entender que é o botão para entrar no formulário.   | 
+| <img src="../assets/images/documentos/icons/card-text.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de texto em uma caixa, ela será utilizada para indicar um botão que levará para a seção sobre do *site*, indicando que essa seção contêm um texto falando mais sobre o projeto.   | 
+| <img src="../assets/images/documentos/icons/download.svg" width="100%" height="auto">   |  A figura ao lado representa um ícone de *download*, ela será utilizada na área do pesquisador para ele poder fazer *download* das informações que ele deseja do banco de dados, não precisando de texto e deixando a interface mais _clean_.   | 
+| <img src="../assets/images/documentos/icons/facebook.svg" width="100%" height="auto">   | A figura ao lado representa um ícone do Facebook. Ele ficará no rodapé do *site* para indicar a rede social do projeto em tal *site* caso o usuário queira acompanhar ele mais de perto.   | 
+|<img src="../assets/images/documentos/icons/filter.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de barras, com as barras se afinando. Esse ícone é muito utilizado como filtro, e ficará na parte do pesquisador para poder filtrar os dados que ele quer visualizar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/geo-alt-fill.svg" width="100%" height="auto">   | A figura ao lado representa um ícone de localização. Ele ficará no formulário para indicar quando o usuário estiver preenchendo a seção de localização deste.| 
+|  <img src="../assets/images/documentos/icons/globe-americas.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de globo, ele ficará no header do *site* para indicar que é possível mudar de lingua, assim permitindo atingir mais pessoas de diferentes países com o projeto. | 
+|  <img src="../assets/images/documentos/icons/house.svg" width="100%" height="auto">  | A figura ao lado representa um ícone de casa, ele ficará ao lado do botão para acessar a aba home do *site*, indicando assim que aquele botão levará o usuário para a "home". | 
+| <img src="../assets/images/documentos/icons/info-circle-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de informações, ele ficará no rodapé do *site* para levar o usuário para uma aba que ele possa ver mais informações do projeto. | 
+| <img src="../assets/images/documentos/icons/instagram.svg" width="100%" height="auto"> |  A figura ao lado representa um ícone de instagram. Ele terá a mesma função do que o ícone de Facebook.| 
+| <img src="../assets/images/documentos/icons/list.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lista. Ele é comumente utilizado para aplicações no celular, onde ele fica em algum dos cantos superiores para abrir a aba de seções daquele *site*. Ele servirá para esse intuito em nosso *site*. | 
+| <img src="../assets/images/documentos/icons/person.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de pessoa. Ele servirá para que o usuário acesse o seu perfil, e mude alguma das informações de log in no *site* caso precise/deseje. | 
+| <img src="../assets/images/documentos/icons/search.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lupa. Ele é comumente utilizado para que o usuário faça pesquisas por abas no *site*. Ele será utilizado na área do pesquisador para que ele pesquise filtros ou informações que ele quer filtrar do banco de dados. | 
+| <img src="../assets/images/documentos/icons/share-fill.svg" width="100%" height="auto"> |  A figura ao lado representa um ícone de compartilhamento. Ele será utilizado para que os usuários consigam compartilhar a aplicação com outras pessoas e assim disseminem mais o formulário, assim permitindo uma maior captura de dados e informações das pessoas em relação aos seus cães. | 
+| <img src="../assets/images/documentos/icons/telephone-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de telefone, ele será utilizado para mostar um número de suporte/contato que o usuário pode entrar caso ele tenha dúvidas daquela aplicação. | 
+| <img src="../assets/images/documentos/icons/trash3-fill.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de lixo. Ele será utilizado dentro da área do usuário para indicar que ele pode deletar sua conta caso ele deseje tal. | 
+| <img src="../assets/images/documentos/icons/whatsapp.svg" width="100%" height="auto"> | A figura ao lado representa um ícone de whatsapp. Ele será utilizado para indicar que o usuário pode entrar me contato com as pessoas por trás do formulário pelo whatsapp. | 
 
 <sup>Fonte: Material produzido pelos autores(2024) </sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso site, algumas com o intuito de decorar e outras com o intuito de informar.
+&nbsp;&nbsp;&nbsp;&nbsp;Além dos ícones, algumas outras imagens foram utilizadas para estruturar o nosso *site*, algumas com o intuito de decorar e outras com o intuito de informar.
 
-&nbsp;&nbsp;&nbsp;&nbsp;A Figura x representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do site.
+&nbsp;&nbsp;&nbsp;&nbsp;A Figura x representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do *site*.
 
 <div align="center">
 <sub>Figura x - Logo</sub>
@@ -797,7 +832,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido por Portal Clinica Veterinária (2023)</sup>
 </div>
 
-## 3.4 Protótipo de alta fidelidade (sprints 2 e 3)
+## 3.4 Protótipo de alta fidelidade
 
  &nbsp;&nbsp;&nbsp;&nbsp;Ao contrário do protótipo de baixa fidelidade, que busca apenas mostrar posicionamento e informações gerais, o protótipo de alta fidelidade procura detalhar o máximo possível do produto final, representando fielmente o que vai ser entregue. Com isso, o parceiro de projeto darão um feedback mais preciso sobre os estilos, cores e fontes.
 
@@ -831,7 +866,7 @@ Dessa forma, essa disposição faz com que o usuário tenha que pensar menos par
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de login (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de *login* (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
 
  <div align="center">
 <sub>Figura 40 - Exemplo de tela de formulário (atualizado Sprint 4)</sub>
@@ -910,7 +945,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-## 3.5. Modelagem do banco de dados (sprints 2 e 3)
+## 3.5. Modelagem do banco de dados
 
 ### 3.5.1. Modelo relacional
 &nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[17]](#7-referências-sprints-1-a-5).
@@ -1103,11 +1138,14 @@ CREATE TABLE dont_want_forms (
 
 ### 3.5.2. Consultas SQL e lógica proposicional
 
-&nbsp;&nbsp;&nbsp;&nbsp;A lógica proposicional é uma área da lógica que lida com proposições, que são sentenças declarativas que podem ser verdadeiras ou falsas. Ela utiliza operadores lógicos (como AND, OR, NOT) para combinar ou modificar proposições, formando novas proposições mais complexas. Esses operadores permitem construir expressões lógicas que podem ser avaliadas quanto à sua veracidade [[19]](#7-referências-sprints-1-a-5).
+&nbsp;&nbsp;&nbsp;&nbsp;A lógica proposicional é uma área da lógica que lida com proposições, que são sentenças declarativas que podem ser verdadeiras ou falsas. Ela utiliza operadores lógicos (como *AND, OR, NOT*) para combinar ou modificar proposições, formando novas proposições mais complexas. Esses operadores permitem construir expressões lógicas que podem ser avaliadas quanto à sua veracidade [[19]](#7-referências-sprints-1-a-5).
 
-&nbsp;&nbsp;&nbsp;&nbsp;Consultas SQL compostas se relacionam com a lógica proposicional na maneira como elas utilizam operadores lógicos para filtrar e manipular dados. Em SQL, operadores como AND, OR e NOT são usados para combinar condições em cláusulas WHERE, HAVING e JOIN, permitindo a construção de consultas que retornam conjuntos de dados específicos com base em múltiplos critérios.
+&nbsp;&nbsp;&nbsp;&nbsp;Consultas SQL compostas se relacionam com a lógica proposicional na maneira como elas utilizam operadores lógicos para filtrar e manipular dados. Em SQL, operadores como *AND, OR e NOT* são usados para combinar condições em cláusulas WHERE, HAVING e JOIN, permitindo a construção de consultas que retornam conjuntos de dados específicos com base em múltiplos critérios.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, propusemos algumas consultas em SQL a serem feitas em nossa aplicação:
+
+<div align="center">
+<sub>Quadro 12 - Tabela Lógica Proposicional #1</sub>
 
 #1 | ---
 --- | ---
@@ -1116,12 +1154,24 @@ CREATE TABLE dont_want_forms (
 **Expressão lógica proposicional** | $(A \land B) \lor C$
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(A \land B)$</th> <th>$(A \land B) \lor C$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
 
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
+</div>
+
+<div align="center">
+<sub>Quadro 13 - Tabela Lógica Proposicional #2</sub>
+
 #2 | ---
 --- | ---
 **Expressão SQL** | SELECT * FROM never_had_forms <br>WHERE breed IS NULL <br>AND adopt = true <br>OR dog_expenses_value < 1000; 
 **Proposições lógicas** | $A$: A raça não está preenchida (>WHERE breed IS NULL) <br> $B$: O campo de adoção está preenchido (adopt = true) <br> $C$: A expectativa de gastos com o cão é menor do que 1000 (dog_expenses_value < 1000)
 **Expressão lógica proposicional** | $A \land (B \lor C$)
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$(B \lor C)$</th> <th>$A \land (B \lor C)$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
+
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
+</div>
+
+<div align="center">
+<sub>Quadro 14 - Tabela Lógica Proposicional #3</sub>
 
 #3 | ---
 --- | ---
@@ -1130,12 +1180,24 @@ CREATE TABLE dont_want_forms (
 **Expressão lógica proposicional** | $A \land (B \land C \land D)$
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$B \land C$</th> <th>$B \land C \land D$</th> <th>$A \land (B \land C \land D)$</th> </tr> </thead><tbody> <tr><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>V</td></tr> <tr><td>F</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>F</td><td>F</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td><td>F</td><td>V</td></tr> <tr><td>V</td><td>V</td><td>F</td><td>F</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>F</td><td>V</td><td>F</td><td>F</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>V</td><td>F</td><td>V</td><td>V</td><td>F</td></tr> <tr><td>V</td><td>V</td><td>V</td><td>V</td><td>V</td><td>F</td><td>F</td></tr> </tbody> </table>
 
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
+</div>
+
+<div align="center">
+<sub>Quadro 15 - Tabela Lógica Proposicional #4</sub>
+
 #4 | ---
 --- | ---
 **Expressão SQL** | UPDATE contact_user_forms <br> SET phone = 90000000 + phone <br>WHERE phone IS NOT NULL <br>AND id < 400
 **Proposições lógicas** | $A$: O número de telefone está preenchido (phone IS NOT NULL) <br> $B$: O ID usuário é menor do que 400 (id < 400)
 **Expressão lógica proposicional** | $A \land B$
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$A \land B$</th> </tr> </thead> <tbody> <tr> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> </tbody> </table>
+
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
+</div>
+
+<div align="center">
+<sub>Quadro 16 - Tabela Lógica Proposicional #5</sub>
 
 #5 | ---
 --- | ---
@@ -1144,114 +1206,117 @@ CREATE TABLE dont_want_forms (
 **Expressão lógica proposicional** | $(A \land B) \land (C \lor D)$
 **Tabela Verdade** | <table> <thead> <tr> <th>$A$</th> <th>$B$</th> <th>$C$</th> <th>$D$</th> <th>$(A \land B)$</th> <th>$(C \lor D)$</th> <th>$(A \land B) \land (C \lor D)$</th> </tr></thead><tbody> <tr> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>F</td> <td>V</td> <td>F</td> <td>F</td> </tr> <tr> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>F</td> <td>V</td> <td>V</td> <td>V</td> </tr> <tr> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> <td>V</td> </tr> </tbody> </table>
 
+<sup>Fonte: Material produzido pelos autores(2024) </sup>
+</div>
 
-## 3.6. WebAPI e endpoints
 
-Esta é a documentação dos endpoints da API Sails.js utilizada neste projeto, para acessar a WebAPI basta utilizar da rota /pages.
+## 3.6. *WebAPI* e *endpoints*
+
+Esta é a documentação dos *endpoints* da *API* Sails.js utilizada neste projeto, para acessar a *WebAPI* basta utilizar da rota /pages.
   
-### Endpoints
+### *Endpoints*
 
 #### POST /authLogin
-* Este endpoint faz a verificação das credenciais passadas através do corpo da requisição no Firebase.
+* Este *endpoint* faz a verificação das credenciais passadas através do corpo da requisição no Firebase.
 #### POST /authCadastro
-* Este endpoint cria um usuário com os dados fornecidos no corpo da requisição no Firebase.
+* Este *endpoint* cria um usuário com os dados fornecidos no corpo da requisição no Firebase.
 
 #### POST /userForms
-* Este endpoint cria um user_form no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um user_form no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /userForms/:id
-* Este endpoint retorna os dados de uma coluna específica da tabela user_forms, através do ID fornecido na URL.
+* Este *endpoint* retorna os dados de uma coluna específica da tabela user_forms, através do ID fornecido na URL.
 #### GET /userForms
-* Este endpoint retorna todas as colunas da tabela user_forms.
+* Este *endpoint* retorna todas as colunas da tabela user_forms.
 #### DELETE /userForms/:id
-* Este endpoint deleta um usuário específico com o ID passado na URL.
+* Este *endpoint* deleta um usuário específico com o ID passado na URL.
 #### PUT /userForms/:id
-* Este endpoint atualiza os dados de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza os dados de um usuário específico com o ID passado na URL.
 #### GET /userForms/showAllResponses
-* Este endpoint retorna todas as respostas de todos os formulários.
+* Este *endpoint* retorna todas as respostas de todos os formulários.
 #### GET /telaAdm
-* Este endpoint retorna as informações dos formulários para a view.
+* Este *endpoint* retorna as informações dos formulários para a view.
 
 
 #### POST /users
-* Este endpoint cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
+* Este *endpoint* cria um usuário novo no banco de dados com os parâmetros passados no corpo da requisição.
 #### GET /users
-* Este endpoint retorna todos os usuários do banco de dados.
+* Este *endpoint* retorna todos os usuários do banco de dados.
 #### GET /users/:id
-* Este endpoint retorna os dados de um usuário específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um usuário específico com o ID passado na URL.
 #### PUT /users/password/:id/:password
-* Este endpoint atualiza a senha de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza a senha de um usuário específico com o ID passado na URL.
 
 #### POST /contact/:id_users
-* Este endpoint cria um contato no banco de dados relacionado ao usuário através do ID passado na URL.
+* Este *endpoint* cria um contato no banco de dados relacionado ao usuário através do ID passado na URL.
 #### GET /contact
-* Este endpoint retorna todos os contatos do banco de dados.
+* Este *endpoint* retorna todos os contatos do banco de dados.
 #### GET contact/id/:id
-* Este endpoint retorna os dados de um contato específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um contato específico com o ID passado na URL.
 #### PUT contact/:id_users
-* Este endpoint atualiza os dados de um contato específico com o ID passado na URL.
+* Este *endpoint* atualiza os dados de um contato específico com o ID passado na URL.
 
 #### POST /has_dog_form
-* Este endpoint cria um has_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um has_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /has_dog_form/getAll
-* Este endpoint retorna todos os has_dog_form do banco de dados.
+* Este *endpoint* retorna todos os has_dog_form do banco de dados.
 #### GET /has_dog_form/getById/:id
-* Este endpoint retorna os dados de um has_dog_form específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um has_dog_form específico com o ID passado na URL.
 #### PUT /has_dog_form/update/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 
 #### POST /had_dog_form/create
-* Este endpoint cria um had_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um had_dog_form no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /had_dog_form/getAll
-* Este endpoint retorna todos os had_dog_form do banco de dados.
+* Este *endpoint* retorna todos os had_dog_form do banco de dados.
 #### GET /had_dog_form/getById/:id
-* Este endpoint retorna os dados de um had_dog_form específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um had_dog_form específico com o ID passado na URL.
 #### PUT /had_dog_form/update/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 
 #### POST /dontWantForm/create
-* Este endpoint cria um dontWantForm no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um dontWantForm no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /dontWantForm/getAll
-* Este endpoint retorna todos os dontWantForm do banco de dados.
+* Este *endpoint* retorna todos os dontWantForm do banco de dados.
 #### PUT /dontWantForm/update/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 
 #### POST /whyHaveDog/create
-* Este endpoint cria um whyHaveDog no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um whyHaveDog no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /whyHaveDog/getAll
-* Este endpoint retorna todos os whyHaveDog do banco de dados.
+* Este *endpoint* retorna todos os whyHaveDog do banco de dados.
 
 #### POST /whyDog
-* Este endpoint cria um whyDog no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um whyDog no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /whyDog
-* Este endpoint retorna todos os whyDog do banco de dados.
+* Este *endpoint* retorna todos os whyDog do banco de dados.
 #### GET /whyDog/:id
-* Este endpoint retorna os dados de um whyDog específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um whyDog específico com o ID passado na URL.
 #### PUT /whyDog/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 #### DELETE /whyDog/:id
-* Este endpoint deleta um whyDog específico com o ID passado na URL.
+* Este *endpoint* deleta um whyDog específico com o ID passado na URL.
 
 #### POST /otherPet
-* Este endpoint cria um otherPet no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um otherPet no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /otherPet
-* Este endpoint retorna todos os otherPet do banco de dados.
+* Este *endpoint* retorna todos os otherPet do banco de dados.
 #### GET /otherPet/:id
-* Este endpoint retorna os dados de um otherPet específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um otherPet específico com o ID passado na URL.
 #### PUT /otherPet/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 #### DELETE /otherPet/:id
-* Este endpoint deleta um otherPet específico com o ID passado na URL.
+* Este *endpoint* deleta um otherPet específico com o ID passado na URL.
 
 #### POST /neverHadForm
-* Este endpoint cria um neverHadForm no banco de dados, com os dados fornecidos no corpo da requisição.
+* Este *endpoint* cria um neverHadForm no banco de dados, com os dados fornecidos no corpo da requisição.
 #### GET /neverHadForm
-* Este endpoint retorna todos os neverHadForm do banco de dados.
+* Este *endpoint* retorna todos os neverHadForm do banco de dados.
 #### GET /neverHadForm/:id
-* Este endpoint retorna os dados de um neverHadForm específico com o ID passado na URL.
+* Este *endpoint* retorna os dados de um neverHadForm específico com o ID passado na URL.
 #### PUT /neverHadForm/:id
-* Este endpoint atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
+* Este *endpoint* atualiza as informaçõess do formulário de um usuário específico com o ID passado na URL.
 #### DELETE /neverHadForm/:id
-* Este endpoint deleta um neverHadForm específico com o ID passado na URL.
+* Este *endpoint* deleta um neverHadForm específico com o ID passado na URL.
 
 
   
@@ -1303,18 +1368,18 @@ DELETE /otherPet/821437
   
 <br>
 
-# <a name="c4"></a>4. Desenvolvimento da Aplicação Web
+# <a name="c4"></a>4. Desenvolvimento da Aplicação *Web*
 
-## 4.1. Primeira versão da aplicação web (sprint 2)
+## 4.1. Primeira versão da aplicação *web*
 
 &nbsp;&nbsp;&nbsp;&nbsp;A primeira etapa da criação da aplicação foi a escolha das tecnologias, foram elas:
 * Sails: Framework que busca facilitar o desenvolvimento do site. O sails já possui muita coisa pronta, isso auxilia o desenvolvedor a programar com menos dificuldades.
-* Arquitetura MVC: O sails utiliza da arquitetura MVC para a comunicação entre o front-end e o back-end. Seus principais padrões são Model (estrutura responsável pelas entidades do sistema), View (tudo que é visivel ao usuário final) e Controller (processa as requisições http e cria as comunicações entre os padrões.)
+* Arquitetura MVC: O sails utiliza da arquitetura MVC para a comunicação entre o *front-end* e o *back-end*. Seus principais padrões são *Model* (estrutura responsável pelas entidades do sistema), *View* (tudo que é visivel ao usuário final) e *Controller* (processa as requisições http e cria as comunicações entre os padrões.)
 Além dos principais itens do MVC, nosso projeto também contou com rotas, que servem para definir o que é acessado dentro da aplicação, e alguns helpers.
 * PostgreeSQL: Banco de dados relacional que armazena as informações obtidas dentro do nosso formulário. Ele está sendo utilizado pela facilidade de organização da relação entre os dados.
-* Linguagens: Pensando em uma aplicação WEB, o mais interessante é utilizar a "trindade da programação", as linguagens Javascript, HTML e CSS.
+* Linguagens: Pensando em uma aplicação *WEB*, o mais interessante é utilizar a "trindade da programação", as linguagens Javascript, HTML e CSS.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Definindo todas as tecnologias, foi necessário o planejamento de como usá-las. Primeiro, foi pensado no público que queríamos atingir, após isso, como nossa aplicação poderia servir a este público e, por fim, os Wireframes e Mockups(figura 52), para facilitar a visualização do que precisava ser entregue.
+&nbsp;&nbsp;&nbsp;&nbsp;Definindo todas as tecnologias, foi necessário o planejamento de como usá-las. Primeiro, foi pensado no público que queríamos atingir, após isso, como nossa aplicação poderia servir a este público e, por fim, os *Wireframes* e *Mockups*(figura 52), para facilitar a visualização do que precisava ser entregue.
 
 <div align="center">
 <sub>Figura 52 - Mockup de uma das telas</sub>
@@ -1322,7 +1387,7 @@ Além dos principais itens do MVC, nosso projeto também contou com rotas, que s
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Pensando no que vai ser entregue, utilizamos o SQLdesigner para modelar as relações entre a aplicação(figura 53). A partir disso, foi possível transferir toda a idealização para a programação.
+&nbsp;&nbsp;&nbsp;&nbsp;Pensando no que vai ser entregue, utilizamos o SQLdesigner para modelar as relações entre a aplicação (figura 53). A partir disso, foi possível transferir toda a idealização para a programação.
 
 <div align="center">
 <sub>Figura 53 - Modelo Relacional</sub>
@@ -1331,9 +1396,9 @@ Além dos principais itens do MVC, nosso projeto também contou com rotas, que s
 </div>
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Com o projeto Sails aberto, foram implementados todos os models, views, controllers e rotas. Dessa forma, toda a comunicação interna estava funcionando e, com isso, foi possivel guardar as informações dentro do banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp;Com o projeto Sails aberto, foram implementados todos os *models*, *views*, *controllers* e rotas. Dessa forma, toda a comunicação interna estava funcionando e, com isso, foi possivel guardar as informações dentro do banco de dados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Para exemplificar, segue o exemplo do model, controller e rotas do userForms
+&nbsp;&nbsp;&nbsp;&nbsp;Para exemplificar, segue o exemplo do *model*, *controller* e rotas do userForms
 
 <div align="center">
 <sub> Model do userForms</sub>
@@ -1457,7 +1522,7 @@ module.exports = {
   'PUT /userForms/:id': 'UserFormsController.update',
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Com todas essas partes prontas, faltava apenas as views, ou seja, o front-end. Utilizando apenas HTML puro, pensamos na ideia principal que cada tela exigia e montamos a base do que seria entregue (figura 54). 
+&nbsp;&nbsp;&nbsp;&nbsp;Com todas essas partes prontas, faltava apenas as *views*, ou seja, o *front-end*. Utilizando apenas HTML puro, pensamos na ideia principal que cada tela exigia e montamos a base do que seria entregue (figura 54). 
 
 <div align="center">
 <sub>Figura 54 - Rascunho de uma das telas</sub>
@@ -1465,7 +1530,7 @@ module.exports = {
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Finalizando isso, duas coisas foram feitas: a integração do front com o banco de dados e as melhorias no design, buscando entregar a versão final de algumas das telas.
+&nbsp;&nbsp;&nbsp;&nbsp;Finalizando isso, duas coisas foram feitas: a integração do front com o banco de dados e as melhorias no *design*, buscando entregar a versão final de algumas das telas.
 A integração dos formulários foi feita com sucesso, mas com necessidades de algumas melhorias futuras. Apenas uma página recebeu a estilização quase completa(figura 55), a tela inicial.
 
 <div align="center">
@@ -1510,18 +1575,18 @@ module.exports = {
 
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Dificuldades:** Por ser uma novidade para todos os membros do grupo, houveram dificuldades em quase todas as partes do projeto, seja na criação do modelo relacional, na criação dos models e controllers e, principalmente, na integração entre o front-end com o banco de dados.
+&nbsp;&nbsp;&nbsp;&nbsp; **Dificuldades:** Por ser uma novidade para todos os membros do grupo, houveram dificuldades em quase todas as partes do projeto, seja na criação do modelo relacional, na criação dos *models* e *controllers* e, principalmente, na integração entre o *front-end* com o banco de dados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Com isso, foi entregue a primeira versão da aplicação WEB, mas muitas coisas ainda precisam ser melhoradas, são elas:
+&nbsp;&nbsp;&nbsp;&nbsp;Com isso, foi entregue a primeira versão da aplicação *WEB*, mas muitas coisas ainda precisam ser melhoradas, são elas:
 
 * A criação da tela do ADM junto com todas as dependências necessárias (integração, metódos de filtragem, etc).
 * As melhorias na integração dos formulários com o banco de dados (escolha correta dos tipos de dados recebidos, armazenamento completo, correção das ligações entre as tabelas dependentes).
-* Estilização completa de todas as telas do website.
+* Estilização completa de todas as telas do *website*.
 * Navegação entre as telas.
 
-## 4.2. Segunda versão da aplicação web (sprint 3)
+## 4.2. Segunda versão da aplicação web
 
-&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão web, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o front-end e o back-end, além de melhorias na organização e estilização das telas já produzidas.
+&nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão *web*, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o *front-end* e o *back-end*, além de melhorias na organização e estilização das telas já produzidas.
 
 <div align="center">
 <sub>Figura 56 - Tela de login</sub>
@@ -1529,7 +1594,7 @@ module.exports = {
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela de login já estilizada e funcional, seguindo os feedbacks na review da sprint 3.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela de login já estilizada e funcional, seguindo os feedbacks na *review* da sprint 3.
 
 <div align="center">
 <sub>Figura 57 - Nova tela dos formulários</sub>
@@ -1537,7 +1602,7 @@ module.exports = {
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela dos formulários, que recebemos pontos de melhoria na ultima review e providenciamos a nova estilização e funcionalidade.
+&nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela dos formulários, que recebemos pontos de melhoria na ultima *review* e providenciamos a nova estilização e funcionalidade.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Na segunda versão da aplicação, um dos principais aprimoramentos foi a inclusão de uma tela de administração, destinada a fornecer aos administradores do sistema ferramentas adicionais para gerenciar e analisar os dados coletados.
 
@@ -1550,13 +1615,13 @@ module.exports = {
 &nbsp;&nbsp;&nbsp;&nbsp;A tela do administrador foi cuidadosamente projetada para ser intuitiva e eficiente, proporcionando acesso fácil a diversas funcionalidades essenciais. Uma dessas funcionalidades foi a capacidade de baixar os dados em formato JSON para análise posterior ou integração com outras ferramentas.
 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ao acessar a tela de administração, os usuários autorizados podem visualizar uma visão geral dos dados coletados, incluindo estatísticas-chave e insights importantes. Além disso, eles têm a opção de exportar todos os dados ou filtrar por critérios específicos antes de baixar o arquivo JSON.
+&nbsp;&nbsp;&nbsp;&nbsp;Ao acessar a tela de administração, os usuários autorizados podem visualizar uma visão geral dos dados coletados, incluindo estatísticas-chave e *insights* importantes. Além disso, eles têm a opção de exportar todos os dados ou filtrar por critérios específicos antes de baixar o arquivo JSON.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Essa funcionalidade de exportação em JSON oferece aos administradores flexibilidade e controle sobre como os dados são utilizados e compartilhados. Eles podem, por exemplo, realizar análises personalizadas, importar os dados em outros sistemas ou compartilhá-los com partes interessadas relevantes.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, alguns testes unitários foram realizados no código, abaixo encontra-se um exemplo:
 
-JS
+```
 const assert = require("assert");
 const sinon = require("sinon");
 const controller = require("../../api/controllers/ContactsController");
@@ -1583,22 +1648,22 @@ describe("ContactsController", () => {
     assert.strictEqual(databaseStub.calledOnce, true);
   });
 });
+```
 
 
+&nbsp;&nbsp;&nbsp;&nbsp; **Dificuldades:** A realização dos testes e as alterações do front protagonizaram as dificuldades enfrentadas pela equipe nessa sprint, mas conseguimos entregar a segunda versão da aplicação *web*.
 
-&nbsp;&nbsp;&nbsp;&nbsp; *Dificuldades:* A realização dos testes e as alterações do front protagonizaram as dificuldades enfrentadas pela equipe nessa sprint, mas conseguimos entregar a segunda versão da aplicação web.
-
-## 4.3. Terceira versão da aplicação web (sprint 4)
+## 4.3. Terceira versão da aplicação *web*
 
 *Descreva e ilustre aqui o desenvolvimento da sua terceira versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
 
-## 4.4. Versão final da aplicação web (sprint 5)
+## 4.4. Versão final da aplicação *web* 
 
 *Descreva e ilustre aqui o desenvolvimento da última versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
 
 # <a name="c5"></a>5. Testes
 
-## 5.1. Relatório de testes automatizados (sprint 4)
+## 5.1. Relatório de testes automatizados
 
 &nbsp;&nbsp;&nbsp;&nbsp;Os testes automizados garantem confiança na qualidade do software, além disso, servem para verificar as funcionalidades do código, a partir deles também é possível identificar o que está acontecendo no projeto, buscando assim verificar quais melhorias são necessárias, por exemplo, o código de testes do dontWantFormsController:
 
@@ -1947,13 +2012,13 @@ describe('DontWantFormsController', () => {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Na cobertura de teste são especificados em cada linha um controller e os respectivos resultados obtidos, que são esses: Percentual de declarações executadas (% Stmts), percentual de ramificações avaliadas (% Branch), percentual de funções testadas (% Funcs).
 
-## 5.2. Testes de usabilidade (sprint 5)
+## 5.2. Testes de usabilidade
 
 ### 5.2.1 Registros de testes e melhorias
 
 *Posicione aqui as tabelas com enunciados de tarefas, etapas e resultados de testes de usabilidade. Ou utilize um link para seu relatório de testes (mantenha o link sempre público para visualização)*
 
-# <a name="c6"></a>6. Conclusões e trabalhos futuros (sprint 5)
+# <a name="c6"></a>6. Conclusões e trabalhos futuros
 
 *Escreva de que formas a solução da aplicação web atingiu os objetivos descritos na seção 2 deste documento. Indique pontos fortes e pontos a melhorar de maneira geral.*
 
@@ -1961,7 +2026,7 @@ describe('DontWantFormsController', () => {
 
 *Relacione também quaisquer outras ideias que o grupo tenha para melhorias futuras*
 
-# <a name="c7"></a>7. Referências (sprints 1 a 5)
+# <a name="c7"></a>7. Referências
 
 [1] TAPI módulo 2 2024, parceiro INSPA
 
@@ -2001,7 +2066,7 @@ describe('DontWantFormsController', () => {
 
 [19] KLEMENT, Kevin - Internet Encyclopedia of Philosophy and its Authors: Propositional Logic. Disponível em: <https://iep.utm.edu/propositional-logic-sentential-logic/>. Acesso em: 24 mai. 2024.
 
-# <a name="c8"></a>Anexos
+# <a name="c8"></a>8. Anexos
 
 
 ### Banco de Dados
