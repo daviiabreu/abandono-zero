@@ -11,6 +11,7 @@ module.exports.routes = {
   '/end': { view: 'pages/end' },
   '/forgotPassword': { view: 'pages/forgotPassword' },
   '/check': { view: 'pages/check_forms'},
+  '/contato' : { view: 'pages/telaContatos' },
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',
