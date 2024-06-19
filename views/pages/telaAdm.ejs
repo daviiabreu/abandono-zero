@@ -23,7 +23,9 @@
 
   <!-- Gráfico do Apxarts-->
   <script>
+    // Configurações do gráfico
     var options = {
+      // Série de dados do gráfico
       series: [{
         data: [
           { x: 'Formulário Resenha', y: <%= userForms.length %> },
@@ -33,6 +35,8 @@
           { x: 'Não quer cachorro', y: <%= dontWantForms.length %> }
         ]
       }],
+
+      // Configuração gráfica
       chart: {
         id: 'barYear',
         height: 400,
@@ -42,6 +46,8 @@
           show: false
         }
       },
+
+      // Configuração de plotagem dos dados
       plotOptions: {
         bar: {
           distributed: true,
@@ -52,6 +58,8 @@
           }
         }
       },
+
+      // Configuração de labels do gráfico
       dataLabels: {
         enabled: true,
         textAnchor: 'start',
@@ -63,7 +71,11 @@
         },
         offsetX: 0,
       },
+
+      // Cores no gráfico
       colors: ['#6f73d2', '#6f73d2', '#6f73d2', '#6f73d2', '#6f73d2'],
+
+      // Estados do gráfico
       states: {
         normal: {
           filter: {
@@ -78,6 +90,8 @@
           }
         }
       },
+
+      // Configurações de tooltip do gráfico
       tooltip: {
         x: {
           show: false
@@ -90,6 +104,8 @@
           }
         }
       },
+
+      // Título do gráfico
       title: {
         text: 'Respostas por Formulário',
         offsetX: 15,
@@ -98,6 +114,8 @@
           color: '#000000' 
         }
       },
+
+      // Subtítulo do gráfico
       subtitle: {
         text: '(Clique na barra para ver detalhes)',
         offsetX: 15,
@@ -106,16 +124,21 @@
           color: '#000000'
         }
       },
+
+      // Configuração do eixo Y do gráfico
       yaxis: {
         labels: {
           show: false
         }
       },
+      
+      // Configuração de legenda do gráfico
       legend: {
     show: false
   }
     };
 
+    // Croação do gráfico:
     var chart = new ApexCharts(document.querySelector("#chart-year"), options);
     chart.render();
 

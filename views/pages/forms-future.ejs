@@ -264,6 +264,7 @@
     </div>
 
     <script>
+        // Funções para mudança de página
         let currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
         
@@ -294,6 +295,7 @@
             }
         }
 
+        // Função auxiliar para a integração com o backend
         function getPelagem(){
             const pelagens = document.getElementsByName('pelagem');
             for(let i = 0; i < pelagens.length; i++){
@@ -303,6 +305,7 @@
             }
         }
 
+        // Adiciona ação aos botões
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
         });
@@ -311,6 +314,7 @@
             changePage(1);
         });
 
+        // Adiciona o evento submit no form
         document.getElementById('future-form').addEventListener('submit', async (event) => {
             event.preventDefault();
             
@@ -329,6 +333,7 @@
             const dog_expenses_value = document.getElementById('dog_expenses_value').value;
             var idWhyHaveDog;
             try{
+                // Envia a requisição para registrar a tabela whyHaveDog
                 const r = await fetch('/whyHaveDog/create', {
                     method: 'POST',
                     headers: {
@@ -355,6 +360,7 @@
             }
 
             try {
+                // Envia a requisição para registrar as respostas
                 const response = await fetch('/neverHadForm', {
                     method: 'POST',
                     headers: {

@@ -228,6 +228,7 @@
 </div>
 
 <script>
+  // Faz o cachorro abrir o olho ao focar na senha
   const passwordField = document.getElementById("password");
   const dogImage = document.getElementById("dog-image");
   let isFieldActive = false;
@@ -259,12 +260,15 @@
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
 
 <script>
+
+  // Adiciona evento submit ao form
   const formLogin = document.getElementById("form-login");
   formLogin.addEventListener("submit", async (event) => {
     event.preventDefault();
     const emailAddress = document.getElementById("email").value;
     const password = document.getElementById("password").value;
 
+    // Faz a verificação no backend da aplicação
     const response = await fetch("/authLogin", {
       method: "POST",
       headers: {
@@ -275,12 +279,13 @@
         password: password,
       }),
     });
-    const result = await response.json();
+    const result = await response.json(); // JWT
 
     if(result.err === "Firebase: Error (auth/invalid-credential)."){
       alert("Email e/ou senha incorreto(s). Tente novamente!");
     }else {
       alert("Login realizado!");
+      localStorage.setItem("user", result); // Coloca o JWT no localstorage
       window.location.href = "/formsresenha";
     }
     

@@ -340,6 +340,7 @@
 
     <script>
 
+        // Funções que mudam as páginas do formulário
         var currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
         
@@ -370,6 +371,7 @@
             }
         }
 
+        // Funções auxiliares para a integração com o backend
         function getGender(){
             const masc = document.getElementById('masculino');
             const fem = document.getElementById('feminino');
@@ -437,6 +439,7 @@
             }
         }
 
+        // Função que verifica qual formulário o usuário quer responder
         function nextForm(){
             const relation = getDogRelate();
             switch(relation){
@@ -457,6 +460,7 @@
             }
         }
 
+        // Adiciona ação aos botões
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
         });
@@ -465,6 +469,7 @@
             changePage(1);
         });
 
+        // Adiciona evento submit no form
         document.getElementById('resenha-form').addEventListener('submit', async (event) => {
             event.preventDefault();
             
@@ -482,6 +487,7 @@
             const dogRelate = getDogRelate();
 
             try {
+                // Envia a requisição para o backend
                 const response = await fetch('/userForms', {
                     method: 'POST',
                     headers: {

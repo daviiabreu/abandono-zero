@@ -236,17 +236,20 @@
       "passwordConfirmation"
     ).value;
 
+    // Verifica se as senhas batem
     if(password !== passwordConfirmation){
       alert("As senhas devem ser iguais!");
       return;
     }
     
+    // Verifica se senha possui mais de 6 caracteres
     if(password.length < 6){
       alert("A senha deve ter mais de 6 caracteres");
       return;
     }
 
     try{
+      // Faz o cadastro no Firebase
       const response = await fetch("/authCadastro", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -256,10 +259,11 @@
         }),
       });
 
-      const result = await response.json();
+      const result = await response.json(); // JWT
       alert("Usuário criado com sucesso!");
       localStorage.setItem("user", result);
 
+      // Faz o cadastro do usuário no banco de dados local
       const addToDB = await fetch("/users", {
         method: "POST",
         headers: {
