@@ -608,7 +608,7 @@
         }
 
         const reasons = checkboxSave('reason');
-        let idWhyHaveDog;
+        var idWhyHaveDog;
 
         try {
             const reasonData = {
@@ -660,7 +660,7 @@
             const data = await response.json();
 
             if (response.ok) {
-                //window.location.href = '/end';
+                window.location.href = '/end';
             } else {
                 console.error('Error:', data);
             }

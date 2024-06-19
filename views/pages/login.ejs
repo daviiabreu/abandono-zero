@@ -281,6 +281,7 @@
       alert("Email e/ou senha incorreto(s). Tente novamente!");
     }else {
       alert("Login realizado!");
+      localStorage.setItem("user", result);
       window.location.href = "/formsresenha";
     }
     
