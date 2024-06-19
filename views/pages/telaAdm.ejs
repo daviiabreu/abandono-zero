@@ -121,7 +121,7 @@
 
     //download dos arquivos em Json
     document.getElementById('showJsonButton').addEventListener('click', function() {
-      fetch('/userForms/showAllResponses')
+      fetch('/adm/showAllResponses')
         .then(response => response.json())
         .then(data => {
           // Cria um arquivo JSON temporário
