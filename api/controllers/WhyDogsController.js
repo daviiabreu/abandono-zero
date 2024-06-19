@@ -7,6 +7,7 @@
 
 module.exports = {
 
+    // Cria uma tabela no banco de dados
     create: async function (req, res) {
         try {
             const jwt = req.headers.authorization;
@@ -19,6 +20,7 @@ module.exports = {
         }
     },
 
+    // Retorna todas as tabelas registradas
     list: async function (req, res) {
         try {
             const whyDog = await WhyDog.find();

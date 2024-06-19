@@ -6,6 +6,8 @@
  */
 
 module.exports = {
+
+  // Cria uma tabela no banco de dados
   create: async (req, res) => {
     try {
       const userId = await sails.helpers.getUserId(req.headers.authorization);
@@ -17,6 +19,7 @@ module.exports = {
     }
   },
 
+  // Retorna todas as tabelas registradas
   getAll: async function(req, res){
     try {
       const whyHaveDog = await WhyHaveDog.find();

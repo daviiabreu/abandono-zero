@@ -1,5 +1,6 @@
 module.exports = {
   
+    // Registra um formulário no banco de dados
     create: async function (req, res) {
       try {
 
@@ -14,6 +15,8 @@ module.exports = {
           return res.serverError(err);
       }
     },
+
+    // Retorna todos os formulários respondidos
     list: async (req, res) => {
         const contact = await Contact.find();
         return res.json(contact);
