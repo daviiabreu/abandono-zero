@@ -50,7 +50,7 @@ module.exports = {
       type: 'boolean',
     },
     other: {
-      type: 'boolean',
+      type: 'string',
     },
 
   },
