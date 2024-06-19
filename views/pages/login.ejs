@@ -276,11 +276,14 @@
       }),
     });
     const result = await response.json();
-    if (result) {
-      localStorage.setItem("user", result);
+
+    if(result.err === "Firebase: Error (auth/invalid-credential)."){
+      alert("Email e/ou senha incorreto(s). Tente novamente!");
+    }else {
+      alert("Login realizado!");
       window.location.href = "/formsresenha";
-    } else {
-      alert("Email ou senha incorretos!");
     }
+    
+    
   });
 </script>
