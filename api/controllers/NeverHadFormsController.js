@@ -7,6 +7,7 @@
 
 module.exports = {
 
+    // REgistra um formulário no banco de dados
     create: async function (req, res) {
         try {
             const jwt = req.headers.authorization;

@@ -1,5 +1,7 @@
 
 module.exports = {
+  
+  // Registra as credenciais do usuário no banco de dados local
   create: async function (req, res) {
     try {
       req.body.id = await sails.helpers.getUserId(req.headers.authentication);
@@ -9,6 +11,8 @@ module.exports = {
       return res.serverError(err);
     }
   },
+
+  // Retorna todos os usuários cadastrados no banco de dados local
   list: async (req, res) => {
     try {
       const users = await User.find();
@@ -17,6 +21,8 @@ module.exports = {
       return res.serverError(err);
     }
   },
+
+  // Retorna um usuário específico pelo id
   getById: async function (req, res) {
     try {
       const user = await User.findOne({ id: req.params.id });
@@ -28,6 +34,8 @@ module.exports = {
       return res.serverError(err);
     }
   },
+
+  // Atualiza o número de telefone do usuário
   updatePhone: async function (req, res) {
     try {
       // Pega o ID do usuário e o novo número a partir dos parâmetros da requisição

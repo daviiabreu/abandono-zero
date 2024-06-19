@@ -7,6 +7,7 @@
 
 module.exports = {
   
+  // Registra um formulário no banco de dados
   create: async (req, res) => {
       try {
         const jwt = req.headers.authorization;
@@ -20,6 +21,7 @@ module.exports = {
       
   },
 
+  // Retorna uma resposta específico pelo id
   getById: async function (req, res) {
       try {
           const hadDogForm = await HadDogForm.findOne({ id: req.params.id });
@@ -30,6 +32,7 @@ module.exports = {
       }
   },
 
+  // Atualiza um campo específico de um formulário existente
   update: async function (req, res) {
       try {
           await HadDogForm.update({ id: req.params.id }, req.body);
@@ -39,6 +42,7 @@ module.exports = {
       }
   },
 
+  // Retorna todos os formulários respondidos
   getAll: async function(req, res){
       try {
           const hadDogForms = await HadDogForm.find();

@@ -486,6 +486,7 @@
     </div>
 
     <script>
+        // Funções para troca de páginas do formulário
         document.addEventListener('DOMContentLoaded', () => {
     let currentPage = 0;
     const pages = document.querySelectorAll('.form-page');
@@ -511,9 +512,11 @@
         }
     }
 
+    // Adiciona ação aos botões
     prevBtn.addEventListener('click', () => changePage(-1));
     nextBtn.addEventListener('click', () => changePage(1));
 
+    // Funções auxiliares para a integração com o backend
     function getElementValue(id) {
         const element = document.getElementById(id);
         return element ? element.value : '';
@@ -549,6 +552,7 @@
         return checkedValues;
     }
 
+    // Função de submit do form
     async function submitForm(event) {
         event.preventDefault();
 
@@ -629,6 +633,7 @@
 
             console.log('Submitting reasons:', reasonData); // Debug log
 
+            // Envia a requisição para o backend
             const r = await fetch('/whyDog', {
                 method: 'POST',
                 headers: {
@@ -648,6 +653,7 @@
         formData.id_why_dog = idWhyHaveDog;
 
         try {
+            // Envia requisição para o backend
             const response = await fetch('/had_dog_form/create', {
                 method: 'POST',
                 headers: {
@@ -669,6 +675,7 @@
         }
     }
 
+    // Adiciona enento submit no form
     petForm.addEventListener('submit', submitForm);
 
     showPage(currentPage);
