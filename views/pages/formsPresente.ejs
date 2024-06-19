@@ -584,6 +584,142 @@
         });
 
         showPage(currentPage);
+
+
+        var selected;
+        function radioSave(name) {
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    selected = options[i].value;
+                    break;
+                }
+            }
+            return selected;
+        }
+
+        function booleanSave(name){
+            return radioSave(name) === "Sim";
+        }
+
+        var chose = [];
+        function checkboxSave (name){
+            let options = document.getElementsByName(name);
+            for(let i = 0; i < options.length; i++) {
+                if(options[i].checked) {
+                    chose[i] = true;
+                } else {
+                    chose[i] = false;
+                }
+            }
+        }
+
+        document.getElementById('pet-form').addEventListener('submit', async (event) => {
+            event.preventDefault();
+
+            const name = document.getElementById('dogName').value;
+            const gender = radioSave('dogGender');
+            const owner = document.getElementById('ownership').value;
+            const neutered = radioSave('neutered');
+            const how_long = document.getElementById('howLong').value;
+            const is_first = booleanSave('isFirstDog');
+            const otherPets = radioSave('otherPets');
+            const dog_age = radioSave('dogAge');
+            const breed = radioSave('breed');
+            const where_got = document.getElementById('whereGot').value;
+            const payed = booleanSave('payed');
+            const age_got = document.getElementById('ageGot').value;
+            const dog_personality = document.getElementById('dogPersonality').value;
+            const other_reasons = document.getElementById('otherReasons').value;
+            const involved_people = document.getElementById('involvedPeople').value;
+            const cant_keep_description = document.getElementById('cant_keep').value;
+            const veterinary_last_years =  booleanSave('vetLastYear');
+            const vetVisits = document.getElementById('vetVisits').value;
+            const about = document.getElementById('aboutDog').value;
+
+            checkboxSave('whyDog');
+
+            try {
+                var idWhyDog;
+                const response = await fetch('/whyDog', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: 's',
+                        child_company: chose[0],
+                        adult_company: chose[1],
+                        appearance: chose[2],
+                        dog_company: chose[3],
+                        teach_responsibility: chose[4],
+                        friends: chose[5],
+                        protection: chose[6],
+                        help_old_owner: chose[7],
+                        save_life: chose[8],
+                        cuteness: chose[9],
+                        he_chose_me: chose[10],
+                        gift: chose[11],
+                        other: chose[12]
+                    })
+                });
+
+                const data = await response.json();
+                console.log(data);
+                idWhyDog = data.id;
+
+            } catch (error) {
+                console.error('Error:', error);
+            }
+
+            try {
+                const response = await fetch('/has_dog_form', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authentication: localStorage.getItem('user')
+                    },
+                    body: JSON.stringify({
+                        id: "x",
+                        name: name,
+                        gender: gender,
+                        owner: owner,
+                        neutered: neutered,
+                        how_long: how_long,
+                        is_first: is_first,
+                        other_pet: otherPets,
+                        dog_age: dog_age,
+                        breed: breed,
+                        where_got: where_got,
+                        payed: payed,
+                        age_got: age_got,
+                        dog_personality: dog_personality,
+                        id_why_dog: idWhyDog,
+                        good_caracteristics: other_reasons,
+                        involved_people: involved_people,
+                        cant_keep_description: cant_keep_description,
+                        veterinary_last_years: veterinary_last_years,
+                        vetVisits: vetVisits,
+                        about: about,
+                        id_user: "egdwe"
+                    })
+                });
+
+                const data = await response.json();
+                console.log(data);
+
+                //window.location.href = '/end';
+
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        });
+
+        showPage(currentPage);
+
+
+
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>

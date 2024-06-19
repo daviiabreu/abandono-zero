@@ -93,10 +93,12 @@ module.exports = {
       type: 'boolean'
     },
     vet_times: {
-      type: 'number'
+      type: 'number',
+      allowNull: true
     },
     vet_reasons: {
-      type: 'string'
+      type: 'string',
+      allowNull: true
     },
     stop_living_with: {
       type: 'string'

@@ -10,6 +10,9 @@ module.exports = {
       required: true,
       unique: true
     },
+    id_user: {
+      model: 'user'
+    },
     child_company: {
       type: 'boolean',
     },
@@ -47,7 +50,7 @@ module.exports = {
       type: 'boolean',
     },
     other: {
-      type: 'boolean',
+      type: 'string',
     },
 
   },

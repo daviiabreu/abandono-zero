@@ -2,6 +2,7 @@ module.exports = {
   
     create: async function (req, res) {
       try {
+
           const jwt = req.headers.authorization;
           const userId = await sails.helpers.getUserId(jwt);
           req.body.id_user = userId;

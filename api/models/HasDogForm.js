@@ -27,8 +27,7 @@ module.exports = {
       maxLength: 50,
     },
     neutered: {
-      type: 'string',
-      maxLength: 50,
+      type: 'boolean',
     },
     how_long: {
       type: 'number',
