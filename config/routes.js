@@ -11,6 +11,7 @@ module.exports.routes = {
   '/end': { view: 'pages/end' },
   '/forgotPassword': { view: 'pages/forgotPassword' },
   '/check': { view: 'pages/check_forms'},
+  '/contato' : { view: 'pages/telaContatos' },
   
   //login
   'POST /authLogin': 'AuthController.emailLogin',
@@ -25,8 +26,8 @@ module.exports.routes = {
   'DELETE /userForms/:id': 'UserFormsController.delete',
   'PUT /userForms/:id': 'UserFormsController.update',
   
-  'GET /userForms/showAllResponses': 'UserFormsController.showAllResponses',
-  'GET /telaAdm': 'UserFormsController.renderPage',
+  'GET /adm/showAllResponses': 'AdmController.showAllResponses',
+  'GET /telaAdm': 'AdmController.renderPage',
 
   //UsersController
   "POST /users": "UsersController.create",

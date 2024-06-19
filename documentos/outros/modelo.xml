@@ -67,7 +67,7 @@
 <row name="home_members" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
-<row name="coutry" null="1" autoincrement="0">
+<row name="country" null="1" autoincrement="0">
 <datatype>VARCHAR(30)</datatype>
 <default>NULL</default></row>
 <row name="state" null="1" autoincrement="0">
@@ -101,14 +101,14 @@
 <datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="neutered" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="how_long" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
 <default>NULL</default><comment>How long you have the dog</comment>
 </row>
 <row name="is_first" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default><comment>Is it your first dog</comment>
 </row>
 <row name="id_other_pets" null="1" autoincrement="0">
@@ -126,7 +126,7 @@
 <datatype>VARCHAR(150)</datatype>
 <default>NULL</default></row>
 <row name="payed" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="age_got" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -146,7 +146,7 @@
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="have_dog_cant_keep" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="cant_keep_description" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
@@ -228,7 +228,7 @@
 <default>NULL</default><comment>years</comment>
 </row>
 <row name="is_first" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="id_other_pets" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
@@ -238,7 +238,7 @@
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
 <row name="neutered" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="months_neutered" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
@@ -286,7 +286,7 @@
 <datatype>MEDIUMTEXT</datatype>
 <default>NULL</default></row>
 <row name="another_dog" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="why" null="1" autoincrement="0">
 <datatype>MEDIUMTEXT</datatype>
@@ -349,11 +349,11 @@
 <datatype>VARCHAR(50)</datatype>
 <default>NULL</default></row>
 <row name="buy" null="0" autoincrement="0">
-<datatype>BINARY</datatype>
-<default>'0'</default></row>
+<datatype>VARCHAR(255)</datatype>
+<default>'NULL'</default></row>
 <row name="adopt" null="0" autoincrement="0">
-<datatype>BINARY</datatype>
-<default>'0'</default></row>
+<datatype>VARCHAR(255)</datatype>
+<default>'NULL'</default></row>
 <row name="when_include" null="1" autoincrement="0">
 <datatype>DATE</datatype>
 <default>NULL</default></row>
@@ -361,7 +361,7 @@
 <datatype>MEDIUMTEXT</datatype>
 <default>NULL</default></row>
 <row name="dog_expenses" null="1" autoincrement="0">
-<datatype>BINARY</datatype>
+<datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
 <row name="dog_expenses_value" null="1" autoincrement="0">
 <datatype>DECIMAL</datatype>
