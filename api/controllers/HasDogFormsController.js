@@ -35,34 +35,4 @@ module.exports = {
             return res.serverError(err);
         }
     },
-
-    getById: async function(req, res) {
-        try {
-            // Usar await com a função findOne() retorna uma Promise que pode ser aguardada
-            const hasDogForm = await HasDogForm.findOne({ id: req.params.id });
-            if (!hasDogForm) {
-                // Se não encontrar o formulário, retornar uma resposta 404 (não encontrado)
-                return res.notFound();
-            }
-            return res.json(hasDogForm);
-        } catch (err) {
-            // Se houver um erro, retornar uma resposta de erro
-            return res.serverError(err);
-        }
-    },
-
-    update: async function(req, res) {
-        try {
-            // Usar await com a função updateOne() retorna uma Promise que pode ser aguardada
-            const updatedHasDogForm = await HasDogForm.updateOne({ id: req.params.id }).set(req.body);
-            if (!updatedHasDogForm) {
-                // Se não encontrar o formulário para atualizar, retornar uma resposta 404 (não encontrado)
-                return res.notFound();
-            }
-            return res.json({ message: "HasDogForm updated successfully", data: updatedHasDogForm });
-        } catch (err) {
-            // Se houver um erro, retornar uma resposta de erro
-            return res.serverError(err);
-        }
-    }
 };

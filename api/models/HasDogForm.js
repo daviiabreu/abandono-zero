@@ -27,13 +27,15 @@ module.exports = {
       maxLength: 50,
     },
     neutered: {
-      type: 'boolean',
+      type: 'string',
+      maxLength: 50,
     },
     how_long: {
       type: 'number',
     },
     is_first: {
-      type: 'boolean',
+      type: 'string',
+      maxLength: 50,
     },
     other_pets: {
       type: 'string',
@@ -52,7 +54,8 @@ module.exports = {
       maxLength: 150
     },
     payed: {
-      type: 'boolean'
+      type: 'string',
+      maxLength: 50,
     },
     age_got: {
       type: 'number'
