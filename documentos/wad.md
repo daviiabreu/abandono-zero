@@ -1647,7 +1647,7 @@ describe("ContactsController", () => {
 
 &nbsp;&nbsp;&nbsp;&nbsp;Durante a nona semana alguns testes foram feitos, o que indicou medidas necessárias na estilização do site. Com isso, o grupo refletiu sobre as melhorias importantes e nos subdividimos para realizar essas novas tarefas. Portanto, foram iniciados os trabalhos de estilização geral dos formulários, na alteração de alguns controllers e nos testes. Entretanto, todas essas alterações foram inicializadas mas não concluídas, sendo planejadas para serem finalizadas na sprint seguinte.
 
-**Dificuldades:** A estilização dos formulários ocupou muito tempo do grupo e ainda não foi finalizada.
+**Dificuldades:** A estilização dos formulários ocupou muito tempo do grupo e ainda não foi finalizada. A organização de tarefas foi bem feita, mas o planejamneto era finalizar as atividades na semana seguinte.
 
 
 ## 4.4. Versão final da aplicação *web* 
