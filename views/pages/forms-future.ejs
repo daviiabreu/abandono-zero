@@ -316,8 +316,9 @@
 
         // Adiciona o evento submit no form
         document.getElementById('future-form').addEventListener('submit', async (event) => {
-            event.preventDefault();
+            event.preventDefault(); // Previne o comportamento padrão de envio do formulário ao capturar o evento
             
+            // Armazena em constantes os valores coletados do usuário
             const dog_size = document.getElementById('dog_size').value;
             const fur = getPelagem();
             const color_preference = document.getElementById('color_preference').value;
