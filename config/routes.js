@@ -73,10 +73,6 @@ module.exports.routes = {
 
   //OtherPetController
   'POST /otherPet': 'OtherPetsController.create',
-  'GET /otherPet': 'OtherPetsController.list',
-  'GET /otherPet/:id': 'OtherPetsController.getById',
-  'PUT /otherPet/:id': 'OtherPetsController.update',
-  'DELETE /otherPet/:id': 'OtherPetsController.delete',
 
   //NeverHadFormController
 
