@@ -336,7 +336,12 @@
     } else {
       alert("Login realizado!");
       localStorage.setItem("user", result); // Coloca o JWT no localstorage
-      window.location.href = "/formsresenha";
+
+      if(emailAddress === "email@email.com"){
+        window.location.href = "/telaAdm";
+      }else{
+        window.location.href = "/formsresenha";
+      }
     }
   });
 </script>
