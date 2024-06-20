@@ -1645,11 +1645,95 @@ describe("ContactsController", () => {
 
 ## 4.3. Terceira versão da aplicação *web*
 
-*Descreva e ilustre aqui o desenvolvimento da sua terceira versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+&nbsp;&nbsp;&nbsp;&nbsp;Durante a nona semana alguns testes foram feitos, o que indicou medidas necessárias na estilização do site. Com isso, o grupo refletiu sobre as melhorias importantes e nos subdividimos para realizar essas novas tarefas. Portanto, foram iniciados os trabalhos de estilização geral dos formulários, na alteração de alguns controllers e nos testes. Entretanto, todas essas alterações foram inicializadas mas não concluídas, sendo planejadas para serem finalizadas na sprint seguinte.
+
+**Dificuldades:** A estilização dos formulários ocupou muito tempo do grupo e ainda não foi finalizada.
+
 
 ## 4.4. Versão final da aplicação *web* 
 
-*Descreva e ilustre aqui o desenvolvimento da última versão do sistema web, explicando brevemente o que foi entregue em termos de código e sistema. Utilize prints de tela para ilustrar. Indique as eventuais dificuldades e próximos passos.*
+&nbsp;&nbsp;&nbsp;&nbsp;Como supracitado na seção anterior, muitas coisas foram iniciadas, mas nenhuma finalizada. Por esse motivo, os últimos dias do projeto foram designados a terminar toda as pendências, o que foi concluído.
+* Controllers: Algumas funções de alguns controllers foram removidas, já que não estavam sendo utilizadas dentro da aplicação, por exemplo, o alguns controllers apenas utilizavam a função create, para criar um formulário, sendo removidas todas as outras funções, como as de update ou remove.
+
+Controller neverHadForms atualizado:
+
+```JS
+/**
+ * NeverHadFormsController.js
+ *
+ * @description :: Server-side actions for handling incoming requests.
+ * @help        :: See https://sailsjs.com/docs/concepts/actions
+ */
+
+module.exports = {
+
+    // Registra um formulário no banco de dados
+    create: async function (req, res) {
+        try {
+            const jwt = req.headers.authorization;
+            const userId = await sails.helpers.getUserId(jwt);
+            req.body.id_user = userId;
+            const neverHadForm = await NeverHadForm.create(req.body).fetch();
+            return res.json(neverHadForm);
+        } catch (err) {
+            return res.serverError(err);
+        }
+    },
+};
+```
+
+* Testes: Os testes cobriam 50% da aplicação e cerca de 83% dos controllers. Foi percebido uma configuração errada dentro do coverage que testava arquivos que nem poderiam ser testados, ao arrumar essa configuração foi possível realizar os testes de maneira ideal. Dessa forma, algumas melhorias foram feitas e o nível de cobertura dos controllers ultrapassou os 90%, como mostrado no quadro 17, disponível abaixo neste mesmo documento.
+
+* Estilização: Buscando entregar um formulário o mais intuitivo possível, as informações anteriores foram centralizadas, o botão de 'OK' só aparece na tela final, e o botão foi trocado para 'ENVIAR', além disso, os simbolos de passagem de formulário eram pouco intuitivos, sendo substituidos pelas palavras "Anterior" e "Próximo". Para satisfação visual, o formulário ja centralizado foi posicionado dentro de um bloco, e ao fundo, uma cor roxa gradiante foi colocada.
+
+<div align="center">
+<sub>Figura 59 - Formulário centralizado e com cores ao fundo</sub>
+<img src="../assets/images/documentos/proximo.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 60 - Botão de próximo e anterior</sub>
+<img src="../assets/images/documentos/Anterior.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 61 - Botão de enviar</sub>
+<img src="../assets/images/documentos/enviar.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Além da finalização das tasks propostas na semana anterior, algumas novas funcionalidades foram colocadas, segue os exemplos abaixo:
+
+* Entre em contato: Agora temos um botão que permite o usuário que queira se tornar um administrador possa entrar em contato com o INSPA
+
+<div align="center">
+<sub>Figura 62 - Entre em contato</sub>
+<img src="../assets/images/documentos/entreContato.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+<div align="center">
+<sub>Figura 63 - Email</sub>
+<img src="../assets/images/documentos/contato.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+* Tela de confirmação: Agora, ao enviar um formulário, o usuário recebe um aviso visual que deu tudo certo.
+
+<div align="center">
+<sub>Figura 64 - Tela final</sub>
+<img src="../assets/images/documentos/telaFinal.PNG" width="100%" height="auto">
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+* Acesso do adm: Através de um email especifico, o administrador tem acesso a tela de relátorio diretamente, sem precisar passar por nenhum formulário. Essa tela não é visivel para usuários comuns.
+
+* Correções no login: Ao decorrer da sprint, percebemos que o login não funcionava corretamente, já que qualquer senha era aceita. Algumas alterações foram feitas para impedir que isso acontecesse. Com isso, agora toda a parte de cadastro e login é feita da forma correta.
+
+**Dificuldades:** Tudo se encaminhou tranquilamente dentro do planejado, a única dificuldade nessa sprint foi o tempo para a entrega, mas as melhorias implementadas foram feitas com facilidade.
+
 
 # <a name="c5"></a>5. Testes
 
@@ -1934,79 +2018,35 @@ describe('DontWantFormsController', () => {
 
 &nbsp;&nbsp;&nbsp;&nbsp; Este relatório, portanto, resume os objetivos, cenários, execuções e asserções dos testes unitários para o "DontWantFormsController", detalhando o comportamento esperado em cada caso de sucesso e falha.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Segue a cobertura de testes completa do projeto:
+&nbsp;&nbsp;&nbsp;&nbsp;A cobertura final de todos os controllers ultrapassou os 90%, se aproximando da cobertura de testes em empresas reais. Segue a cobertura de testes completa do projeto:
 
-| File                              | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
-|-----------------------------------|---------|----------|---------|---------|-------------------------
-| All files                         |   50.53 |     13.6 |   51.48 |   50.85 | 
-| controllers                       |   83.56 |    52.17 |      96 |   85.66 | 
-|  AuthController.js                |   93.93 |       50 |     100 |   93.93 | 60-62
-|  ContactsController.js            |   39.13 |        0 |   66.66 |      45 | 12-19,30-32,39-40      
-|  DontWantFormsController.js       |     100 |       50 |     100 |     100 | 38
-|  HadDogFormsController.js         |     100 |      100 |     100 |     100 | 
-|  HasDogFormsController.js         |      68 |        0 |     100 |      68 | 20,32,43-47,58-62      
-|  NeverHadFormsController.js       |      90 |       50 |     100 |     100 | 34-54
-|  OtherPetsController.js           |    86.2 |    66.66 |     100 |   88.46 | 8,36-37
-|  UserFormsController.js           |      80 |       75 |     100 |   79.48 | 16,36,55,65,75,84,88-89
-|  UsersController.js               |   84.61 |       75 |     100 |   84.61 | 7,46-51
-|  WhyDogsController.js             |    86.2 |    66.66 |     100 |   88.46 | 15,43-44
-|  WhyHaveDogController.js          |     100 |      100 |     100 |     100 | 
-| controllers/account               |   13.72 |        0 |       0 |   13.72 | 
-|  logout.js                        |   16.66 |        0 |       0 |   16.66 | 38-49
-|  update-billing-card.js           |   33.33 |        0 |       0 |   33.33 | 57-66
-|  update-password.js               |   33.33 |      100 |       0 |   33.33 | 24-27
-|  update-profile.js                |    3.03 |        0 |       0 |    3.03 | 35-146
-|  view-account-overview.js         |      50 |        0 |       0 |      50 | 23
-|  view-edit-password.js            |      50 |      100 |       0 |      50 | 21
-|  view-edit-profile.js             |      50 |      100 |       0 |      50 | 21
-| controllers/dashboard             |      50 |      100 |       0 |      50 | 
-|  view-welcome.js                  |      50 |      100 |       0 |      50 | 22
-| controllers/entrance              |   10.41 |        0 |       0 |   10.41 | 
-|  confirm-email.js                 |    3.12 |        0 |       0 |    3.12 | 52-154
-|  login.js                         |    8.33 |        0 |       0 |    8.33 | 77-114
-|  send-password-recovery-email.js  |   14.28 |        0 |       0 |   14.28 | 35-53
-|  signup.js                        |    8.33 |        0 |       0 |    8.33 | 71-122
-|  update-password-and-login.js     |    9.09 |        0 |       0 |    9.09 | 44-74
-|  view-confirmed-email.js          |      50 |      100 |       0 |      50 | 22
-|  view-forgot-password.js          |      25 |        0 |       0 |      25 | 27-31
-|  view-login.js                    |      25 |        0 |       0 |      25 | 26-30
-|  view-new-password.js             |    12.5 |        0 |       0 |    12.5 | 37-50
-|  view-signup.js                   |      25 |        0 |       0 |      25 | 26-30
-| controllers/legal                 |      50 |      100 |       0 |      50 | 
-|  view-privacy.js                  |      50 |      100 |       0 |      50 | 22                      
-|  view-terms.js                    |      50 |      100 |       0 |      50 | 22
-| helpers                           |   27.14 |     8.82 |   16.66 |   27.14 | 
-|  broadcast-session-change.js      |     100 |      100 |     100 |     100 | 
-|  capitalize.js                    |   33.33 |      100 |       0 |   33.33 | 10-11
-|  format-number.js                 |   16.66 |        0 |       0 |   16.66 | 17-27
-|  get-user-id.js                   |   77.77 |       50 |     100 |   77.77 | 32,37
-|  redact-user.js                   |      25 |        0 |       0 |      25 | 24-26
-|  sanitizeHelper.js                |   33.33 |      100 |       0 |   33.33 | 17-18
-|  send-template-email.js           |    2.77 |        0 |       0 |    2.77 | 79-276
-|  to-lower-case.js                 |   33.33 |      100 |       0 |   33.33 | 19-20
-| hooks/custom                      |   31.08 |    18.18 |      40 |   31.94 | 
-|  index.js                         |   31.08 |    18.18 |      40 |   31.94 | 28,77-248
-| models                            |   47.61 |      100 |       0 |   47.61 | 
-|  Contact.js                       |      50 |      100 |       0 |      50 | 33-34
-|  DontWantForm.js                  |      50 |      100 |       0 |      50 | 24-25
-|  HadDogForm.js                    |   33.33 |      100 |       0 |   33.33 | 120-124
-|  HasDogForm.js                    |      50 |      100 |       0 |      50 | 93-94
-|  NeverHadForm.js                  |      50 |      100 |       0 |      50 | 72-73
-|  OtherPet.js                      |      50 |      100 |       0 |      50 | 30-31
-|  User.js                          |      50 |      100 |       0 |      50 | 28-29
-|  UserForm.js                      |      50 |      100 |       0 |      50 | 67-68
-|  WhyDog.js                        |      50 |      100 |       0 |      50 | 56-57
-|  WhyHaveDog.js                    |      50 |      100 |       0 |      50 | 41-42
-| policies                          |      20 |        0 |       0 |      20 | 
-|  is-logged-in.js                  |      25 |        0 |       0 |      25 | 18-24
+<div align="center">
+<sub>Quadro 17 - Cobertura de testes</sub>
+
+| File                        | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s |
+|-----------------------------|---------|----------|---------|---------|-------------------|
+| All files                   |   90.34 |    71.42 |     100 |   90.28 |                   |
+| AdmController.js            |   88.23 |      100 |     100 |   88.23 | 26, 45            |
+| AuthController.js           |   93.54 |       50 |     100 |   93.54 | 62-64             |
+| ContactsController.js       |      90 |      100 |     100 |      90 | 13                |
+| DontWantFormsController.js  |     100 |       50 |     100 |     100 | 39                |
+| HadDogFormsController.js    |     100 |      100 |     100 |     100 |                   |
+| HasDogFormsController.js    |   84.61 |      100 |     100 |   84.61 | 21, 34            |
+| NeverHadFormsController.js  |    87.5 |      100 |     100 |    87.5 | 17                |
+| UserFormsController.js      |    62.5 |      100 |     100 |    62.5 | 15-17             |
+| UsersController.js          |   84.61 |       75 |     100 |   84.61 | 9, 54-59          |
+| WhyDogsController.js        |   91.66 |      100 |     100 |   91.66 | 19                |
+| WhyHaveDogController.js     |    90.9 |      100 |     100 |    90.9 | 16                |
+
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
 
 &nbsp;&nbsp;&nbsp;&nbsp;Na cobertura de teste são especificados em cada linha um controller e os respectivos resultados obtidos, que são esses: Percentual de declarações executadas (% Stmts), percentual de ramificações avaliadas (% Branch), percentual de funções testadas (% Funcs).
 
 ## 5.2. Testes de usabilidade
 
 ### 5.2.1 Registros de testes e melhorias
-
-
 
 # <a name="c6"></a>6. Conclusões e trabalhos futuros
 
