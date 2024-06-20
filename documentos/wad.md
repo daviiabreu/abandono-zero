@@ -966,12 +966,11 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
   - **Null** (`dont_want_forms`): Motivo pelo qual o usuário não tem e não deseja ter um cão.
 - **Contato** (`contact_user_forms`): Dados para contato futuro com o usuário (nome completo, nome social, celular).
 - **Por que ter** (`why_have_dog`): Alternativas em relação à questâo sobre por que ter cachorro.
-- **Outros pets** (`other_pets`): Dados sobre outros pets que residam na casa, caso haja.
 - **Por que ter** (`why_dog`): Alternativas em relação à questâo sobre por que ter cachorro.
 
 
 **Relacionamentos** <br>
-&nbsp;&nbsp;&nbsp;&nbsp;Um usuário pode preencher muitos formulários, mas cada formulário está associado a apenas um usuário. Portanto, a relação entre users e user_forms é 1:N (um para muitos). Um usuário pode ter muitos motivos pelos quais possui um cachorro, e cada motivo pode estar associado a muitos usuários. Assim, a relação entre users e why_dog é N:N (muitos para muitos). Cada formulário de usuário que possui um cachorro está associado a apenas um usuário, mas um usuário pode ter muitos formulários de cachorro. Portanto, a relação entre users e has_dog_forms é 1:N (um para muitos). Cada formulário de usuário que já teve um cachorro está associado a apenas um usuário, mas um usuário pode ter muitos formulários de cachorro já tiveram. Portanto, a relação entre users e had_dog_forms é 1:N (um para muitos). A tabela other_pets não possui relacionamentos diretos com outras tabelas, pois armazena apenas informações sobre os animais de estimação do usuário.
+&nbsp;&nbsp;&nbsp;&nbsp;Um usuário pode preencher muitos formulários, mas cada formulário está associado a apenas um usuário. Portanto, a relação entre users e user_forms é 1:N (um para muitos). Um usuário pode ter muitos motivos pelos quais possui um cachorro, e cada motivo pode estar associado a muitos usuários. Assim, a relação entre users e why_dog é N:N (muitos para muitos). Cada formulário de usuário que possui um cachorro está associado a apenas um usuário, mas um usuário pode ter muitos formulários de cachorro. Portanto, a relação entre users e has_dog_forms é 1:N (um para muitos). Cada formulário de usuário que já teve um cachorro está associado a apenas um usuário, mas um usuário pode ter muitos formulários de cachorro já tiveram. Portanto, a relação entre users e had_dog_forms é 1:N (um para muitos). 
 
 **Código SQL**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;A linguagem SQL (Structured Query Language) é usada para interagir com bancos de dados relacionais. Esses comandos podem incluir consultas para recuperar informações de um banco de dados, instruções para inserir, atualizar ou excluir dados de uma tabela, além de comandos para definir a estrutura do banco de dados, como criar tabelas, índices e restrições. Segue o código () usado para criação das tabelas do projeto:
@@ -1009,13 +1008,6 @@ CREATE TABLE user_forms (
     FOREIGN KEY (id_users) REFERENCES users(id)
 );
 
-CREATE TABLE other_pets (
-    id VARCHAR(255) PRIMARY KEY,
-    cats INTEGER,
-    dogs INTEGER,
-    other INTEGER
-);
-
 CREATE TABLE why_dog (
     id VARCHAR(255) PRIMARY KEY,
     child_company BOOLEAN DEFAULT NULL,
@@ -1042,7 +1034,7 @@ CREATE TABLE has_dog_forms (
     neutered VARCHAR(255),
     how_long INTEGER COMMENT 'How long you have the dog',
     is_first VARCHAR(255) COMMENT 'Is it your first dog',
-    id_other_pets VARCHAR(255),
+    other_pets VARCHAR(255),
     dog_age INTEGER,
     breed VARCHAR(50) COMMENT 'defined, mixed or undefined',
     where_got VARCHAR(150),
@@ -1057,7 +1049,6 @@ CREATE TABLE has_dog_forms (
     veterinary_last_years INTEGER,
     about VARCHAR(255) COMMENT 'If someone would adopt your dog, how would you describe it',
     FOREIGN KEY (id_user) REFERENCES users(id),
-    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
     FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 
@@ -1068,7 +1059,7 @@ CREATE TABLE had_dog_forms (
     owner VARCHAR(50),
     how_long_with INTEGER COMMENT 'years',
     is_first VARCHAR(255),
-    id_other_pets VARCHAR(255),
+    other_pets VARCHAR(255),
     age_got INTEGER,
     neutered VARCHAR(255),
     months_neutered INTEGER,
@@ -1088,7 +1079,6 @@ CREATE TABLE had_dog_forms (
     another_dog VARCHAR(255),
     why VARCHAR(255),
     FOREIGN KEY (id_users) REFERENCES users(id),
-    FOREIGN KEY (id_other_pets) REFERENCES other_pets(id),
     FOREIGN KEY (id_why_dog) REFERENCES why_dog(id)
 );
 

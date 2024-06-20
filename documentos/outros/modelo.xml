@@ -37,7 +37,7 @@
 		<type label="SET" length="1" sql="SET" quote=""/>
 		<type label="Bit" length="0" sql="bit" quote=""/>
 	</group>
-</datatypes><table x="1139" y="965" name="user_forms">
+</datatypes><table x="1139" y="588" name="user_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -83,7 +83,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="581" y="587" name="has_dog_forms">
+<table x="602" y="559" name="has_dog_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -111,10 +111,9 @@
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default><comment>Is it your first dog</comment>
 </row>
-<row name="id_other_pets" null="1" autoincrement="0">
+<row name="other_pets" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
-<default>NULL</default><relation table="other_pets" row="id" />
-</row>
+<default>NULL</default></row>
 <row name="dog_age" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
@@ -162,7 +161,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="595" y="1138" name="why_dog">
+<table x="608" y="1111" name="why_dog">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -209,7 +208,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="768" y="868" name="had_dog_forms">
+<table x="767" y="800" name="had_dog_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -230,10 +229,9 @@
 <row name="is_first" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
-<row name="id_other_pets" null="1" autoincrement="0">
+<row name="other_pets" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
-<default>NULL</default><relation table="other_pets" row="id" />
-</row>
+<default>NULL</default></row>
 <row name="age_got" null="1" autoincrement="0">
 <datatype>INTEGER</datatype>
 <default>NULL</default></row>
@@ -295,24 +293,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="840" y="652" name="other_pets">
-<row name="id" null="1" autoincrement="0">
-<datatype>VARCHAR(255)</datatype>
-<default>NULL</default></row>
-<row name="cats" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="dogs" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="other" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<key type="PRIMARY" name="">
-<part>id</part>
-</key>
-</table>
-<table x="1288" y="678" name="never_had_forms">
+<table x="947" y="1020" name="never_had_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -370,7 +351,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="1293" y="1119" name="why_have_dog">
+<table x="1142" y="976" name="why_have_dog">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -402,7 +383,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="948" y="1102" name="dont_want_forms">
+<table x="942" y="905" name="dont_want_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -417,7 +398,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="1005" y="923" name="users">
+<table x="975" y="778" name="users">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
@@ -431,7 +412,7 @@
 <part>id</part>
 </key>
 </table>
-<table x="950" y="745" name="contact_user_forms">
+<table x="888" y="595" name="contact_user_forms">
 <row name="id" null="1" autoincrement="0">
 <datatype>VARCHAR(255)</datatype>
 <default>NULL</default></row>
