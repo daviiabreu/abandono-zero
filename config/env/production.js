@@ -266,8 +266,7 @@ module.exports = {
     *                                                                          *
     ***************************************************************************/
      onlyAllowOrigins: [
-      'https://example.com',
-       'https://staging.example.com',
+      'https://grupo4.onrender.com',
      ],
 
 
