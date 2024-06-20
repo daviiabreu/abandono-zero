@@ -38,6 +38,10 @@ module.exports = {
     is_first: {
       type: 'boolean',
     },
+    other_pets: {
+      type: 'string',
+      maxLength: 255
+    },
     age_got: {
       type: 'string'
     },

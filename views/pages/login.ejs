@@ -34,7 +34,52 @@
     margin-left: 48px;
     margin-right: 16px;
     text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
   }
+  #cadastro:hover {
+    background-color: #4246a2;
+    color: #fff;
+    transform: scale(1.1);
+    border: none;
+  }
+
+  #cadastro-btn {
+    background-color: #6f73d2;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 16px;
+    padding: 5px 10px;
+    box-shadow: 3px 4px 4px rgba(10, 32, 54, 0.25);
+    border-radius: 16px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    border: 1.5px solid white;
+  }
+  #cadastro-btn:hover {
+    background-color: #4246a2;
+    color: #fff;
+    transform: scale(1.15);
+    border: none;
+  }
+  #forget-btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 5px 10px;
+    box-shadow: 3px 4px 4px rgba(10, 32, 54, 0.25);
+    border-radius: 16px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  #forget-btn:hover {
+    background-color: #4246a2;
+    color: #fff;
+    transform: scale(1.2);
+    border: none;
+    text-decoration: none;
+  }
+
   #nav-title {
     font-size: 2.6rem;
     font-weight: 800;
@@ -204,8 +249,8 @@
             placeholder="Digite sua senha"
           />
         </div>
-        <button type="submit" class="btn-btn-secondary">Entrar</button>
-        <a href="http://localhost:1337/forgotPassword" class="btn-forget">
+        <button type="submit" class="btn-btn-secondary" id="cadastro-btn">Entrar</button>
+        <a href="http://localhost:1337/forgotPassword" class="btn-forget" id="forget-btn">
           Esqueceu sua senha?
         </a>
       </form>
@@ -260,7 +305,6 @@
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
 
 <script>
-
   // Adiciona evento submit ao form
   const formLogin = document.getElementById("form-login");
   formLogin.addEventListener("submit", async (event) => {
@@ -281,14 +325,12 @@
     });
     const result = await response.json(); // JWT
 
-    if(result.err === "Firebase: Error (auth/invalid-credential)."){
+    if (result.err === "Firebase: Error (auth/invalid-credential).") {
       alert("Email e/ou senha incorreto(s). Tente novamente!");
-    }else {
+    } else {
       alert("Login realizado!");
       localStorage.setItem("user", result); // Coloca o JWT no localstorage
       window.location.href = "/formsresenha";
     }
-    
-    
   });
 </script>
