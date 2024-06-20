@@ -311,7 +311,11 @@
 
       const adicionaDB = await addToDB.json();
 
-      window.location.href = "/formsresenha";
+      if(emailAddress === "email@email.com"){
+        window.location.href = "/telaAdm";
+      }else{
+        window.location.href = "/formsresenha";
+      }
     } catch (FirebaseError) {
       alert("A senha deve ter mais de 6 caracteres");
     }
