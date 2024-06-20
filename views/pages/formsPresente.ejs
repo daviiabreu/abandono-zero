@@ -424,6 +424,7 @@
     </div>
 
     <script>
+        // Funções para mudança de página
         let currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
 
@@ -451,6 +452,7 @@
             changePage(1);
         });
 
+        // Funções que auxiliam coletar os valores coletados dos usuários
         var selected;
         function radioSave(name) {
             let options = document.getElementsByName(name);
@@ -479,8 +481,7 @@
             }
         }
 
-
-
+        // Evento para o envio do formulário
         document.getElementById('pet-form').addEventListener('submit', async (event) => {
             event.preventDefault();
 
@@ -508,6 +509,7 @@
 
             try {
                 var idWhyDog;
+                // Envia a requisição para o backend relacionado à tabela Why Dog
                 const response = await fetch('/whyDog', {
                     method: 'POST',
                     headers: {
@@ -541,6 +543,7 @@
             }
 
             try {
+                // Envia a requisição para o backend relacioando à tabela do forms presente
                 const response = await fetch('/has_dog_form', {
                     method: 'POST',
                     headers: {
@@ -576,7 +579,7 @@
                 const data = await response.json();
                 console.log(data);
 
-                //window.location.href = '/end';
+                window.location.href = '/check'; //redireciona para página final
 
             } catch (error) {
                 console.error('Error:', error);

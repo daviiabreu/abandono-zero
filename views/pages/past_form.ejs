@@ -486,200 +486,203 @@
     </div>
 
     <script>
-        // Funções para troca de páginas do formulário
+
+        // Adiciona um ouvinte para o evento 'DOMContentLoaded'
         document.addEventListener('DOMContentLoaded', () => {
-    let currentPage = 0;
-    const pages = document.querySelectorAll('.form-page');
-    const prevBtn = document.getElementById('prevBtn');
-    const nextBtn = document.getElementById('nextBtn');
-    const okBtn = document.getElementById('okBtn');
-    const petForm = document.getElementById('pet-form');
 
-    function showPage(page) {
-        pages.forEach((pageElement, index) => {
-            pageElement.classList.toggle('active', index === page);
-        });
+            // Funções para troca de páginas do formulário
+            let currentPage = 0;
+            const pages = document.querySelectorAll('.form-page');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const okBtn = document.getElementById('okBtn');
+            const petForm = document.getElementById('pet-form');
 
-        prevBtn.style.display = page === 0 ? 'none' : 'block';
-        nextBtn.style.display = page === pages.length - 1 ? 'none' : 'block';
-        okBtn.style.display = page === pages.length - 1 ? 'block' : 'none';
-    }
-
-    function changePage(direction) {
-        if (currentPage + direction >= 0 && currentPage + direction < pages.length) {
-            currentPage += direction;
-            showPage(currentPage);
-        }
-    }
-
-    // Adiciona ação aos botões
-    prevBtn.addEventListener('click', () => changePage(-1));
-    nextBtn.addEventListener('click', () => changePage(1));
-
-    // Funções auxiliares para a integração com o backend
-    function getElementValue(id) {
-        const element = document.getElementById(id);
-        return element ? element.value : '';
-    }
-
-    function getNumberValue(id) {
-        const element = document.getElementById(id);
-        return element ? element.value || 0 : 0;
-    }
-
-    function getCheckedRadioValue(name) {
-        const options = document.getElementsByName(name);
-        for (let i = 0; i < options.length; i++) {
-            if (options[i].checked) {
-                return options[i].value;
-            }
-        }
-        return null;
-    }
-
-    function isCheckedRadioValue(name, value) {
-        return getCheckedRadioValue(name) === value;
-    }
-
-    function checkboxSave(name) {
-        let options = document.getElementsByName(name);
-        let checkedValues = [];
-        for (let i = 0; i < options.length; i++) {
-            if (options[i].checked) {
-                checkedValues.push(options[i].value);
-            }
-        }
-        return checkedValues;
-    }
-
-    // Função de submit do form
-    async function submitForm(event) {
-        event.preventDefault();
-
-        const formData = {
-            id: 'x',
-            name: getElementValue('name'),
-            personality: getElementValue('personality'),
-            owner: getCheckedRadioValue('owner'),
-            other_owner: getElementValue('other_owner'),
-            how_long_with: getElementValue('how_long_with'),
-            is_first: isCheckedRadioValue('is_first', 'Sim'),
-            age_got: getCheckedRadioValue('age_got'),
-            neutered: isCheckedRadioValue('neutered', 'Sim'),
-            months_neutered: getElementValue('months_neutered'),
-            breed: getCheckedRadioValue('breed'),
-            where_got: getCheckedRadioValue('where_got'),
-            other_got: getElementValue('other_where_got'),
-            price: getCheckedRadioValue('price'),
-            characteristics_keep: getElementValue('characteristics_keep'),
-            who_chose_name: getElementValue('who_chose_name'),
-            what_liked_most: getElementValue('what_liked_most'),
-            didnt_like: getElementValue('didnt_like'),
-            vet: isCheckedRadioValue('vet', 'Sim'),
-            vet_times: getNumberValue('vet_times'),
-            vet_reasons: getElementValue('vet_reasons'),
-            stop_living_with: getElementValue('stop_living_with'),
-            age_at_time: getNumberValue('age_at_time'),
-            why_stopped: getElementValue('why_stopped'),
-            another_dog: isCheckedRadioValue('another_dog', 'Sim'),
-            why: getElementValue('another_dog_why')
-        };
-
-        if (isCheckedRadioValue('other_pets', 'Sim')) {
-            let idOtherPets;
-            try {
-                const res = await fetch('/otherPet', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        authorization: localStorage.getItem('user')
-                    },
-                    body: JSON.stringify({
-                        id: "x",
-                        cats: getNumberValue('num_cats'),
-                        dogs: getNumberValue('num_dogs'),
-                        other: getNumberValue('num_other')
-                    })
+            function showPage(page) {
+                pages.forEach((pageElement, index) => {
+                    pageElement.classList.toggle('active', index === page);
                 });
 
-                const data = await res.json();
-                idOtherPets = data.id;
-            } catch (err) {
-                console.error(err);
+                prevBtn.style.display = page === 0 ? 'none' : 'block';
+                nextBtn.style.display = page === pages.length - 1 ? 'none' : 'block';
+                okBtn.style.display = page === pages.length - 1 ? 'block' : 'none';
             }
 
-            formData.id_other_pet = idOtherPets;
-        }
-
-        const reasons = checkboxSave('reason');
-        var idWhyHaveDog;
-
-        try {
-            const reasonData = {
-                id: "x",
-                child_company: reasons.includes('child_company'),
-                adult_company: reasons.includes('adult_company'),
-                appearance: reasons.includes('appearance'),
-                dog_company: reasons.includes('dog_company'),
-                teach_responsibility: reasons.includes('teach_responsibility'),
-                friends: reasons.includes('friends'),
-                protection: reasons.includes('protection'),
-                help_old_owner: reasons.includes('help_old_owner'),
-                save_life: reasons.includes('save_life'),
-                cuteness: reasons.includes('cuteness'),
-                he_chose_me: reasons.includes('he_chose_me'),
-                other: getElementValue('other_reason')
-            };
-
-            console.log('Submitting reasons:', reasonData); // Debug log
-
-            // Envia a requisição para o backend
-            const r = await fetch('/whyDog', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    authorization: localStorage.getItem('user')
-                },
-                body: JSON.stringify(reasonData)
-            });
-
-            const data = await r.json();
-            console.log('Response from /whyDog:', data); // Debug log
-            idWhyHaveDog = data.id;
-        } catch (err) {
-            console.error('Error in /whyDog request:', err);
-        }
-
-        formData.id_why_dog = idWhyHaveDog;
-
-        try {
-            // Envia requisição para o backend
-            const response = await fetch('/had_dog_form/create', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    Authorization: localStorage.getItem('user')
-                },
-                body: JSON.stringify(formData)
-            });
-
-            ///const data = await response.json();
-
-            if (response.ok) {
-                window.location.href = '/end';
-            } else {
-                console.error('Error:', data);
+            function changePage(direction) {
+                if (currentPage + direction >= 0 && currentPage + direction < pages.length) {
+                    currentPage += direction;
+                    showPage(currentPage);
+                }
             }
-        } catch (error) {
-            console.error('Error:', error);
-        }
-    }
 
-    // Adiciona enento submit no form
-    petForm.addEventListener('submit', submitForm);
+            // Adiciona ação aos botões
+            prevBtn.addEventListener('click', () => changePage(-1));
+            nextBtn.addEventListener('click', () => changePage(1));
 
-    showPage(currentPage);
-});
+            // Funções auxiliares para a integração com o backend
+            function getElementValue(id) {
+                const element = document.getElementById(id);
+                return element ? element.value : '';
+            }
+
+            function getNumberValue(id) {
+                const element = document.getElementById(id);
+                return element ? element.value || 0 : 0;
+            }
+
+            function getCheckedRadioValue(name) {
+                const options = document.getElementsByName(name);
+                for (let i = 0; i < options.length; i++) {
+                    if (options[i].checked) {
+                        return options[i].value;
+                    }
+                }
+                return null;
+            }
+
+            function isCheckedRadioValue(name, value) {
+                return getCheckedRadioValue(name) === value;
+            }
+
+            function checkboxSave(name) {
+                let options = document.getElementsByName(name);
+                let checkedValues = [];
+                for (let i = 0; i < options.length; i++) {
+                    if (options[i].checked) {
+                        checkedValues.push(options[i].value);
+                    }
+                }
+                return checkedValues;
+            }
+
+            // Função de submit do form
+            async function submitForm(event) {
+                event.preventDefault();
+
+                const formData = {
+                    id: 'x',
+                    name: getElementValue('name'),
+                    personality: getElementValue('personality'),
+                    owner: getCheckedRadioValue('owner'),
+                    other_owner: getElementValue('other_owner'),
+                    how_long_with: getElementValue('how_long_with'),
+                    is_first: isCheckedRadioValue('is_first', 'Sim'),
+                    age_got: getCheckedRadioValue('age_got'),
+                    neutered: isCheckedRadioValue('neutered', 'Sim'),
+                    months_neutered: getElementValue('months_neutered'),
+                    breed: getCheckedRadioValue('breed'),
+                    where_got: getCheckedRadioValue('where_got'),
+                    other_got: getElementValue('other_where_got'),
+                    price: getCheckedRadioValue('price'),
+                    characteristics_keep: getElementValue('characteristics_keep'),
+                    who_chose_name: getElementValue('who_chose_name'),
+                    what_liked_most: getElementValue('what_liked_most'),
+                    didnt_like: getElementValue('didnt_like'),
+                    vet: isCheckedRadioValue('vet', 'Sim'),
+                    vet_times: getNumberValue('vet_times'),
+                    vet_reasons: getElementValue('vet_reasons'),
+                    stop_living_with: getElementValue('stop_living_with'),
+                    age_at_time: getNumberValue('age_at_time'),
+                    why_stopped: getElementValue('why_stopped'),
+                    another_dog: isCheckedRadioValue('another_dog', 'Sim'),
+                    why: getElementValue('another_dog_why')
+                };
+
+                if (isCheckedRadioValue('other_pets', 'Sim')) {
+                    let idOtherPets;
+                    try {
+                        const res = await fetch('/otherPet', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                authorization: localStorage.getItem('user')
+                            },
+                            body: JSON.stringify({
+                                id: "x",
+                                cats: getNumberValue('num_cats'),
+                                dogs: getNumberValue('num_dogs'),
+                                other: getNumberValue('num_other')
+                            })
+                        });
+
+                        const data = await res.json();
+                        idOtherPets = data.id;
+                    } catch (err) {
+                        console.error(err);
+                    }
+
+                    formData.id_other_pet = idOtherPets;
+                }
+
+                const reasons = checkboxSave('reason');
+                var idWhyHaveDog;
+
+                try {
+                    const reasonData = {
+                        id: "x",
+                        child_company: reasons.includes('child_company'),
+                        adult_company: reasons.includes('adult_company'),
+                        appearance: reasons.includes('appearance'),
+                        dog_company: reasons.includes('dog_company'),
+                        teach_responsibility: reasons.includes('teach_responsibility'),
+                        friends: reasons.includes('friends'),
+                        protection: reasons.includes('protection'),
+                        help_old_owner: reasons.includes('help_old_owner'),
+                        save_life: reasons.includes('save_life'),
+                        cuteness: reasons.includes('cuteness'),
+                        he_chose_me: reasons.includes('he_chose_me'),
+                        other: getElementValue('other_reason')
+                    };
+
+                    console.log('Submitting reasons:', reasonData); // Debug log
+
+                    // Envia a requisição para o backend
+                    const r = await fetch('/whyDog', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            authorization: localStorage.getItem('user')
+                        },
+                        body: JSON.stringify(reasonData)
+                    });
+
+                    const data = await r.json();
+                    console.log('Response from /whyDog:', data); // Debug log
+                    idWhyHaveDog = data.id;
+                } catch (err) {
+                    console.error('Error in /whyDog request:', err);
+                }
+
+                formData.id_why_dog = idWhyHaveDog;
+
+                try {
+                    // Envia requisição para o backend
+                    const response = await fetch('/had_dog_form/create', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            Authorization: localStorage.getItem('user')
+                        },
+                        body: JSON.stringify(formData)
+                    });
+
+                    ///const data = await response.json();
+
+                    if (response.ok) {
+                        window.location.href = '/end';
+                    } else {
+                        console.error('Error:', data);
+                    }
+                } catch (error) {
+                    console.error('Error:', error);
+                }
+            }
+
+            // Adiciona enento submit no form
+            petForm.addEventListener('submit', submitForm);
+
+            showPage(currentPage);
+        });
 
     </script>
 

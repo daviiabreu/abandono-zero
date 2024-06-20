@@ -733,12 +733,6 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-<div align="center">
-<sub>Figura 33 - Exemplos Roboto</sub>
-<img src="../assets/images/documentos/RobotoExample.PNG" width="100%" height="auto">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
-
 &nbsp;&nbsp;&nbsp;&nbsp; Já para os títulos e destaques do *site*, usaremos a fonte <b>Cabin</b>[[12]](#7-referências) (Figura 34). A Cabin é uma fonte serifada com uma personalidade amigável e elegante. As serifas adicionam um toque de sofisticação aos títulos, criando uma distinção visual entre o texto principal e os cabeçalhos. Usar esta fonte para os títulos pode ajudar a atrair a atenção dos usuários e destacar as seções importantes do *site*. Alem de que, uma combinação de uma fonte serifada para títulos com uma fonte sans-serif para o texto principal cria um contraste visual agradável.
 
 <div align="center">
@@ -747,23 +741,11 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-<div align="center">
-<sub>Figura 34 - Cabin Examples</sub>
-<img src="../assets/images/documentos/CabinExample.PNG" width="100%" height="auto">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
-
 &nbsp;&nbsp;&nbsp;&nbsp; Por fim, para as perguntas dos formulários, escolhemos a fonte <b>Poppins</b>[[13]](#7-referências) (Figura 35). Poppins é uma fonte sans-serif moderna e geométrica, muito conhecida por sua aparência amigável e contemporânea. Sendo ideal para destacar as perguntas, pois sua forma arredondada e limpa mantém legível e atraente. A fonte adiciona um toque de modernidade e coerência visual ao *design* do formulário, contribuindo para uma experiência de usuário mais intuitiva.
 
 <div align="center">
 <sub>Figura 35 - Poppins</sub>
 <img src="../assets/images/documentos/Poppins.PNG" width="100%" height="auto">
-<sup>Fonte: Material produzido pelos autores (2024)</sup>
-</div>
-
-<div align="center">
-<sub>Figura 35 - Poppins Examples</sub>
-<img src="../assets/images/documentos/PoppinsExample.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -2048,18 +2030,20 @@ describe('DontWantFormsController', () => {
 
 ### 5.2.1 Registros de testes e melhorias
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade buscam entender a qualidade do site, encontrando pontos fortes e, principalmente, pontos de melhoria.
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade buscam entender a qualidade do site, encontrando pontos fortes e, principalmente, pontos de melhoria. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;O site foi testado por 3 professores, e dentro desses testes buscamos perceber como os usuários agiam em 4 tarefas diferentes, são elas: Criar uma conta no site, Responder o formulário, passar para o próximo bloco de perguntas e recuperar senha.
 Segue abaixo o resultado dos testes:
 
 
 <div align="center">
 <sub>Quadro 18 - Testes de usabilidade</sub>
+
 | Professor                   | Criar uma conta | Responder formulário | Próximo bloco de perguntas | Recuperar senha    |
 |-----------------------------|-----------------|----------------------|---------------------------|--------------------|
 | Fabi| Conseguiu criar uma conta sem dificuldades | Conseguiu responder todo o formulário e gostou da interação do site |Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
 | Felipe Resina|Conseguiu criar uma conta sem dificuldades|Conseguiu responder todo o formulário|Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
 | Ricardo|Conseguiu criar uma conta sem dificuldades|Conseguiu responder todo o formulário|Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
+
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -2068,11 +2052,13 @@ Além de pedir aos professores para realizar tarefas específicas, colhemos feed
 
 <div align="center">
 <sub>Quadro 19 - Opiniões</sub>
+
 | Professor| Pontos positivos | Pontos negativos |
 |-----------------------------|-----------------|----------------------|
 | Fabi| A Fabi gostou do design do site e, principalmente, da facilidade da navegação entre os formulários | Acha que perguntas obrigátorias devem ser sinalizadas, erro ao enviar um formulário|
 | Felipe Resina|Gostou muito do design e da simplicidade, prático e bonito, sem ferir aos olhos|Acha que algumas perguntas podem ser desconfortáveis e é legal tirar a obrigatoriedade de respondê-las|
 | Ricardo|Gostou da interação entre o site e o quão simples é se localizar dentro da aplicação|Erro ao enviar um dos formulários|
+
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 

@@ -104,15 +104,14 @@
     </div>
 
     <script>
+        // Evento para o envio do formulário
         document.getElementById('check-form').addEventListener('submit', async (event) => {
-            event.preventDefault();
+            event.preventDefault(); // Previne o comportamento padrão de envio do formulário ao capturar o evento
             
-            // Fetch the form values here after the form is submitted
+            // Armazena em constantes os valores coletados do usuário
             const name = document.getElementById('name').value;
             const social_name = document.getElementById('social_name').value;
             const phone = document.getElementById('phone').value;
-
-            console.log(phone);
 
             // Envia a requisição para o backend
             fetch('/contact', {
@@ -137,7 +136,7 @@
             .then(data => {
                 console.log('Success:', data);
                 alert('Formulário enviado com sucesso!');
-                window.location.href = '/end';
+                window.location.href = '/end'; //redireciona para página final
             })
             .catch((error) => {
                 console.error('Error:', error);
