@@ -34,7 +34,33 @@
     margin-left: 48px;
     margin-right: 16px;
     text-decoration: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
   }
+  #cadastro:hover {
+    background-color: #4246a2;
+    color: #fff;
+    transform: scale(1.1);
+    border: none;
+  }
+  #cadastro-btn {
+    background-color: #6f73d2;
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 16px;
+    padding: 5px 10px;
+    box-shadow: 3px 4px 4px rgba(10, 32, 54, 0.25);
+    border-radius: 16px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    border: 1.5px solid white;
+  }
+  #cadastro-btn:hover {
+    background-color: #4246a2;
+    color: #fff;
+    transform: scale(1.15);
+    border: none;
+  }
+
   #nav-title {
     font-size: 2.6rem;
     font-weight: 800;
@@ -202,7 +228,7 @@
             placeholder="Digite novamente sua senha"
           />
         </div>
-        <button type="submit" class="btn-btn-secondary">Cadastrar</button>
+        <button type="submit" class="btn-btn-secondary" id="cadastro-btn">Cadastrar</button>
       </form>
     </div>
     <div class="col-md-6 right-side">
@@ -237,18 +263,18 @@
     ).value;
 
     // Verifica se as senhas batem
-    if(password !== passwordConfirmation){
+    if (password !== passwordConfirmation) {
       alert("As senhas devem ser iguais!");
       return;
     }
-    
+
     // Verifica se senha possui mais de 6 caracteres
-    if(password.length < 6){
+    if (password.length < 6) {
       alert("A senha deve ter mais de 6 caracteres");
       return;
     }
 
-    try{
+    try {
       // Faz o cadastro no Firebase
       const response = await fetch("/authCadastro", {
         method: "POST",
@@ -279,9 +305,8 @@
       const adicionaDB = await addToDB.json();
 
       window.location.href = "/formsresenha";
-      } catch(FirebaseError){
-        alert("A senha deve ter mais de 6 caracteres");
-      }
-
+    } catch (FirebaseError) {
+      alert("A senha deve ter mais de 6 caracteres");
+    }
   });
 </script>
