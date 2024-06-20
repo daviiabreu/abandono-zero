@@ -2048,6 +2048,37 @@ describe('DontWantFormsController', () => {
 
 ### 5.2.1 Registros de testes e melhorias
 
+&nbsp;&nbsp;&nbsp;&nbsp;Os testes de usabilidade buscam entender a qualidade do site, encontrando pontos fortes e, principalmente, pontos de melhoria.
+&nbsp;&nbsp;&nbsp;&nbsp;O site foi testado por 3 professores, e dentro desses testes buscamos perceber como os usuários agiam em 4 tarefas diferentes, são elas: Criar uma conta no site, Responder o formulário, passar para o próximo bloco de perguntas e recuperar senha.
+Segue abaixo o resultado dos testes:
+
+
+<div align="center">
+<sub>Quadro 18 - Testes de usabilidade</sub>
+| Professor                   | Criar uma conta | Responder formulário | Próximo bloco de perguntas | Recuperar senha    |
+|-----------------------------|-----------------|----------------------|---------------------------|--------------------|
+| Fabi| Conseguiu criar uma conta sem dificuldades | Conseguiu responder todo o formulário e gostou da interação do site |Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
+| Felipe Resina|Conseguiu criar uma conta sem dificuldades|Conseguiu responder todo o formulário|Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
+| Ricardo|Conseguiu criar uma conta sem dificuldades|Conseguiu responder todo o formulário|Conseguiu acessar os blocos de perguntas|Conseguiu recuperar a senha|
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+Os site foi pensado para ser o mais fácil e prático possível, por esse motivo, todos os testadores conseguiram realizar todas as tarefas sem ajuda de algum desenvolvedor.
+Além de pedir aos professores para realizar tarefas específicas, colhemos feedbacks de cada um. Segue abaixo essas informações.
+
+<div align="center">
+<sub>Quadro 19 - Opiniões</sub>
+| Professor| Pontos positivos | Pontos negativos |
+|-----------------------------|-----------------|----------------------|
+| Fabi| A Fabi gostou do design do site e, principalmente, da facilidade da navegação entre os formulários | Acha que perguntas obrigátorias devem ser sinalizadas, erro ao enviar um formulário|
+| Felipe Resina|Gostou muito do design e da simplicidade, prático e bonito, sem ferir aos olhos|Acha que algumas perguntas podem ser desconfortáveis e é legal tirar a obrigatoriedade de respondê-las|
+| Ricardo|Gostou da interação entre o site e o quão simples é se localizar dentro da aplicação|Erro ao enviar um dos formulários|
+<sup>Fonte: Material produzido pelos autores (2024)</sup>
+</div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;Essas opiniões foram ouvidas e implementadas dentro da aplicação, aumentando o nível de satisfação dos usuários.
+
+
 # <a name="c6"></a>6. Conclusões e trabalhos futuros
 
 &nbsp;&nbsp;&nbsp;&nbsp;Com a conclusão do MVP da aplicação web, podemos pensar em alguns pontos de melhoria e funcionalidades adicionais para futuros trabalhos. 
