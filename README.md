@@ -41,7 +41,8 @@
 
 ## 📝 Link de demonstração
 
-_Coloque aqui o link para seu projeto publicado e link para vídeo de demonstração_
+&nbsp;&nbsp;&nbsp;&nbsp;[Link para a aplicação](https://grupo4.onrender.com/).<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Link para o vídeo de demonstração]().
 
 ## 📁 Estrutura de pastas
 
@@ -123,7 +124,12 @@ sails lift --safe
 ## 🗃 Histórico de lançamentos
 
 * 0.5.0 - 21/06/2024
-    * 
+    * Corrige responsividade.
+    * Estiliza tela contato.
+    * Adiciona seção de trabalhos futuros no WAD.
+    * Atualiza o WAD.
+    * Corrige as integrações do _front-end_ com o _back-end_.
+    * Adiciona Relatório de Testes Automatizados.
 * 0.4.0 - 07/06/2024
     * Adiciona opção para recuperar senha.
     * Adiciona a estilização do formulário.
@@ -135,13 +141,13 @@ sails lift --safe
 * 0.3.0 - 24/05/2024
     * Adiciona um sails vazio.
     * Conecta o projeto ao banco de dados.
-    * Adiciona os models.
-    * Adiciona os controllers.
-    * Adiciona os helpers.
+    * Adiciona os _models_.
+    * Adiciona os _controllers_.
+    * Adiciona os _helpers_.
     * Adiciona os fronts dos formulários.
-    * Adiciona página de login e homepage.
+    * Adiciona página de _login_ e _homepage_.
     * Implementa firebase.
-    * Adiciona a integração entre o back e o front.
+    * Adiciona a integração entre o _back-end_ e o _front-end_.
     * Atualiza as seções enteriores do WAD.
     * Adiciona as tabelas de logica proposicional.
 * 0.2.0 - 12/05/2024
@@ -152,7 +158,7 @@ sails lift --safe
 * 0.1.0 - 26/04/2024
     * Adiciona toda a análise da industria.
     * Adiciona Wireframe e a arquitetura MVC.
-    * Adiciona personas e user Stories.
+    * Adiciona personas e _user Stories_.
 
 ## 📋 Licença/License
 <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2024-1B-T14-IN02-G04">Abandono Zero</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Inteli-College/2024-1B-T14-IN02-G04">Inteli, Davi Abreu da Silveira, Felipe Gutierres Zillo, Júlia Alves de Jesus, Mateus Martins Silveira Pretti, Rafael Rocha Barbosa, Renan Sabino dos Reis, Sophia Emanuele de Senne Silva</a> is licensed under <a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Creative Commons Attribution 4.0 International<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""></a></p>
