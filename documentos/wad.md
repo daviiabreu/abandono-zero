@@ -920,7 +920,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 <div align="center">
 <sub>Figura 47 - Tela de formulário PC</sub>
-<img src="../assets/images/documentos/forms_pc.jpg" width="100%" height="auto">
+<img src="../assets/images/telapcnova.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -932,7 +932,7 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 
 <div align="center">
 <sub>Figura 49 - Tela de dashboard PC</sub>
-<img src="../assets/images/documentos/dashboard_pc.jpg" width="100%" height="auto">
+<img src="../assets/images/teladashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
@@ -941,7 +941,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 
 <div align="center">
 <sub>Figura 50 - Fluxo entre telas</sub>
-<img src="../assets/images/documentos/fluxo_telas.png" width="100%" height="auto">
+<img src="../assets/images/fluxo.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
