@@ -38,8 +38,9 @@ module.exports = {
     is_first: {
       type: 'boolean',
     },
-    id_other_pet: {
-      model: 'OtherPet'
+    other_pets: {
+      type: 'string',
+      maxLength: 255
     },
     age_got: {
       type: 'string'
