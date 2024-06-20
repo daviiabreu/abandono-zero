@@ -1,5 +1,6 @@
 module.exports = {
 
+    // Cria uma tabela no banco de dados
     create: async function (req, res) {
         try {
             const userId = await sails.helpers.getUserId(req.headers.authorization);

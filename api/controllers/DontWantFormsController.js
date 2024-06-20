@@ -6,11 +6,10 @@
    */
 
   module.exports = {
+    
+    // Registra um formulário no banco de dados
     create: async (req, res) => {
       try {
-        // if (req.body.why) {
-        //   req.body.why = await sails.helpers.toLowerCase(req.body.why);
-        // }      
         const jwt = req.headers.authorization;
         req.body.id_user = await sails.helpers.getUserId(jwt);
 
@@ -24,6 +23,7 @@
       }
     },
 
+    // Retorna todos os formulários respondidos
     getAll: async function (req, res) {
       try {
         const dontWantForms = await DontWantForm.find();
@@ -33,6 +33,7 @@
       }
     },
 
+    // Atualiza um campo específico de um formulário existente
     update: async function (req, res) {
       try {
         if (req.body.reason) {

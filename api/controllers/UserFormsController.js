@@ -7,6 +7,7 @@
 
 module.exports = {
   
+  // Registra um formulário no banco de dados
   create: async function(req, res) {
     sails.log(req.body)
     try {

@@ -424,6 +424,7 @@
     </div>
 
     <script>
+        // Faz a mudança de página 
         let currentPage = 0;
         const pages = document.querySelectorAll('.form-page');
 
@@ -443,6 +444,7 @@
             }
         }
 
+        // Adiciona ação nos botões
         document.getElementById('prevBtn').addEventListener('click', () => {
             changePage(-1);
         });
@@ -451,6 +453,8 @@
             changePage(1);
         });
 
+
+        // Funções auxiliares para  a integração com o backend
         var selected;
         function radioSave(name) {
             let options = document.getElementsByName(name);
@@ -480,7 +484,7 @@
         }
 
 
-
+        // Adiciona evento submit no form
         document.getElementById('pet-form').addEventListener('submit', async (event) => {
             event.preventDefault();
 
@@ -507,6 +511,7 @@
             checkboxSave('whyDog');
 
             try {
+                // Faz a requisição para criar a tebela whyDOg
                 var idWhyDog;
                 const response = await fetch('/whyDog', {
                     method: 'POST',
@@ -541,6 +546,7 @@
             }
 
             try {
+                // Faz a requisição para registrar as respostas
                 const response = await fetch('/has_dog_form', {
                     method: 'POST',
                     headers: {

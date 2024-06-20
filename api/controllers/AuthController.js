@@ -6,6 +6,7 @@ const { default: firebase } = require('firebase/compat/app');
 
 
 module.exports = {
+    // Login com email e senha através do Firebase
     emailLogin: async function (req, res){
         let emailAddress = req.body.emailAddress;
         let password = req.body.password
@@ -22,6 +23,7 @@ module.exports = {
 
     },
 
+    // Cria um usuário novo no Firebase
     emailCadastro: async function (req, res){
         let emailAddress = req.body.emailAddress;
         let password = req.body.password;
@@ -37,6 +39,7 @@ module.exports = {
         }
     },
 
+    // Envia um email de redefinição de senha
     forgotPassword: async function (req, res){
         const authorization = auth.getAuth();
         auth.sendPasswordResetEmail(authorization, req.body.email)
@@ -48,6 +51,7 @@ module.exports = {
         })
     },
 
+    // Verifica se o usuário está logado no site
     verifyLogin: async function(req, res){
         const token = req.body.token;
         try {

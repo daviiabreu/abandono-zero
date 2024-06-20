@@ -10,6 +10,7 @@ const HasDogForm = require("../models/HasDogForm");
 
 module.exports = {
 
+    // Registra um formulário no banco de dados
     create: async function(req, res) {
         try {
             const jwt = req.headers.authorization;
@@ -25,6 +26,7 @@ module.exports = {
 
     },
 
+    // Retorna todos os formulários já respondidos
     getAll: async function(req, res) {
         try {
             // Usar await com a função find() retorna uma Promise que pode ser aguardada

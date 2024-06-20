@@ -97,12 +97,16 @@
 </div>
 
 <script>  
+  
+  // Adiciona evento de submit ao form
   document.getElementById('null-form').addEventListener('submit', async (event) => {
     event.preventDefault();
     
     const why = document.getElementById('why').value;
 
     try {
+      
+      // Registra as respostas no banco de dados
       const response = await fetch('/dontWantForm/create', {
         method: 'POST',
         headers: {
