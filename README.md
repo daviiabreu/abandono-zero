@@ -41,8 +41,8 @@
 
 ## 📝 Link de demonstração
 
-&nbsp;&nbsp;&nbsp;&nbsp;[Link para a aplicação](https://grupo4.onrender.com/).<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Link para o vídeo de demonstração](https://drive.google.com/file/d/1KhNF6A-R9WmRIwpFNk47R1nG7KGLgA41/view?usp=drivesdk).
+&nbsp;&nbsp;&nbsp;&nbsp;[Link para a aplicação](https://grupo4.onrender.com/)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Link para o vídeo de demonstração](https://drive.google.com/file/d/1KhNF6A-R9WmRIwpFNk47R1nG7KGLgA41/view?usp=drivesdk)
 
 ## 📁 Estrutura de pastas
 
@@ -160,9 +160,7 @@ sails lift --safe
     * Adiciona Wireframe e a arquitetura MVC.
     * Adiciona personas e _user Stories_.
 
+
 ## 📋 Licença/License
-<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2024-1B-T14-IN02-G04">Abandono Zero</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Inteli-College/2024-1B-T14-IN02-G04">Inteli, Davi Abreu da Silveira, Felipe Gutierres Zillo, Júlia Alves de Jesus, Mateus Martins Silveira Pretti, Rafael Rocha Barbosa, Renan Sabino dos Reis, Sophia Emanuele de Senne Silva</a> is licensed under <a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Creative Commons Attribution 4.0 International<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""></a></p>
 
-<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Intelihub/Template_M2/">MODELO GIT INTELI</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.yggbrasil.com.br/vr">Inteli, Davi Abreu da Silveira, Felipe Gutierres Zillo, Júlia Alves de Jesus, Mateus Martins Silveira Pretti, Rafael Rocha Barbosa, Renan Sabino dos Reis, 
-</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
-
+<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/Inteli-College/2024-1B-T14-IN02-G04">Patrulha Canina</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.inteli.edu.br/">Inteli</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/daviiabreu">Davi Abreu da Silveira</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/felipe-zillo-72b367247/">Felipe Gutierres Zillo</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/j%C3%BAlia-alvesdejesus/">Júlia Alves de Jesus</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/MateusPretti05">Mateus Martins Silveira Pretti</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/rafael-barbosa-b4386b293/">Rafael Rocha Barbosa</a>, <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://github.com/Renan-Coding">Renan Sabino dos Reis</a> and <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/sophia-emanuele-de-senne-silva/">Shophia Emanuele de Senne Silva</a> is licensed under <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
