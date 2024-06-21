@@ -789,27 +789,27 @@ Ele está sendo utilizado pela facilidade de escalabilidade
 &nbsp;&nbsp;&nbsp;&nbsp;A Figura x representa a logo do Inspa, ela está sendo reutilizada como logo do projeto da equipe. A imagem estará presente como simbolo do *site*.
 
 <div align="center">
-<sub>Figura x - Logo</sub>
+<sub>Figura 36 - Logo</sub>
 <img src="../assets/images/documentos/logoInspa.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelo INSPA (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura x) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 34) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 35)[[15]](#7-referências), graduada em medicina veterinária.
+&nbsp;&nbsp;&nbsp;&nbsp;As imagens abaixo estarão na descrição de alguns responsáveis pelo projeto, o INSPA (Figura 37) [[16]](#7-referências-sprints-1-a-5), O Alexandre Rossi (Figura 38) [[14]](#7-referências), especialista em comportamento animal e, por fim, a Ceres Berger (Figura 39)[[15]](#7-referências), graduada em medicina veterinária.
 
 <div align="center">
-<sub>Figura 33 - Imagem que ilustra o INSPA</sub>
+<sub>Figura 37 - Imagem que ilustra o INSPA</sub>
 <img src="../assets/images/documentos/MulherCachorro.png" width="100%" height="auto">
 <sup> Fonte: Material produzido por CRMVMS (2020)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 34 - Alexandre Rossi</sub>
+<sub>Figura 38 - Alexandre Rossi</sub>
 <img src="../assets/images/documentos/alexandre_cachorro.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelo INSPA (2024) </sup>
 </div>
 
 <div align="center">
-<sub>Figura 35 - Ceres Berger</sub>
+<sub>Figura 39 - Ceres Berger</sub>
 <img src="../assets/images/documentos/ceres.png" width="100%" height="auto">
 <sup>Fonte: Material produzido por Portal Clinica Veterinária (2023)</sup>
 </div>
@@ -819,110 +819,110 @@ Ele está sendo utilizado pela facilidade de escalabilidade
  &nbsp;&nbsp;&nbsp;&nbsp;Ao contrário do protótipo de baixa fidelidade, que busca apenas mostrar posicionamento e informações gerais, o protótipo de alta fidelidade procura detalhar o máximo possível do produto final, representando fielmente o que vai ser entregue. Com isso, o parceiro de projeto darão um feedback mais preciso sobre os estilos, cores e fontes.
 
  <div align="center">
-<sub>Figura 36 - Tela inicial</sub>
+<sub>Figura 40- Tela inicial</sub>
 <img src="../assets/images/documentos/home_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela inicial (Figura 36) possui uma breve descrição do projeto, buscando engajar o usuário e motivá-lo a participar dessa iniciativa. Abaixo temos descrições breves de parceiros do projeto, para aqueles que gostam de entender todo o objetivo, mas para aqueles que não gostam, o botão de responder formulário foi posicionado logo no inicio, assim, qualquer pessoa poderá ir direto ao ponto.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela inicial (Figura 40) possui uma breve descrição do projeto, buscando engajar o usuário e motivá-lo a participar dessa iniciativa. Abaixo temos descrições breves de parceiros do projeto, para aqueles que gostam de entender todo o objetivo, mas para aqueles que não gostam, o botão de responder formulário foi posicionado logo no inicio, assim, qualquer pessoa poderá ir direto ao ponto.
 
  <div align="center">
-<sub>Figura 37 - Caminho curto para pontos do site</sub>
+<sub>Figura 41 - Caminho curto para pontos do site</sub>
 <img src="../assets/images/documentos/help_navibar_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto superior da tela, os ícones de todos os atalhos aparecem (Figura 37), permitindo o cliente final a se direcionar onde ele desejar.
+&nbsp;&nbsp;&nbsp;&nbsp;Buscando encurtar o caminho do usuário, ao clicar nos três tracinhos no canto superior da tela, os ícones de todos os atalhos aparecem (Figura 41), permitindo o cliente final a se direcionar onde ele desejar.
 
  <div align="center">
-<sub>Figura 38 - Tela de cadastro</sub>
+<sub>Figura 42 - Tela de cadastro</sub>
 <img src="../assets/images/documentos/cadastro_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Visando melhorar a estética do site, a tela de cadastro (Figura 38) passou por algumas mudanças visuais. Após as alterações, ela se tornou visualmente agradável e prática, mostrando apenas informações realmente necessárias, evitando a poluição.
+&nbsp;&nbsp;&nbsp;&nbsp;Visando melhorar a estética do site, a tela de cadastro (Figura 42) passou por algumas mudanças visuais. Após as alterações, ela se tornou visualmente agradável e prática, mostrando apenas informações realmente necessárias, evitando a poluição.
 
  <div align="center">
-<sub>Figura 39 - Tela de login</sub>
+<sub>Figura 43 - Tela de login</sub>
 <img src="../assets/images/documentos/entrar_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de *login* (Figura 39) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de *login* (Figura 43) é visualmente muito parecida com a tela de cadastro e segue o mesmo propósito.
 
  <div align="center">
-<sub>Figura 40 - Exemplo de tela de formulário (atualizado Sprint 4)</sub>
+<sub>Figura 45 - Exemplo de tela de formulário (atualizado Sprint 4)</sub>
 <img src="../assets/images/formulario-atualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
  <div align="center">
-<sub>Figura 41 - Exemplo de tela de formulário</sub>
+<sub>Figura 46 - Exemplo de tela de formulário</sub>
 <img src="../assets/images/forms2mobileatualizado.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 40 e 41) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com setas.
+&nbsp;&nbsp;&nbsp;&nbsp;Todos os formulários vão acumular muitas informações, por esse motivo, fizemos duas telas (Figura 44 e 45) que compactam todos os tipos de perguntas que estarão no questionário. Dessa forma, o cliente pode visualizar cada uma das opções, mesmo sem ver todo o formulário. Assim, temos uma caixa de resposta, escolha única, seleção entre opções e, por fim, uma pergunta com multiplas escolhas de respostas. Além disso, o formulário final será dividido em várias telas e o usuário passará entre as telas com setas.
 
  <div align="center">
-<sub>Figura 42 - Tela de relátorio</sub>
+<sub>Figura 46 - Tela de relátorio</sub>
 <img src="../assets/images/documentos/relatorio_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;A tela de relátorio (Figura 42) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa.
+&nbsp;&nbsp;&nbsp;&nbsp;A tela de relátorio (Figura 46) é muito simplificada, o objetivo para tal é facilitar o trabalho do pesquisador, visando reduzir tempo. Dessa forma, temos apenas um botão de acompanhamento de dados e um relátorio da pesquisa.
 
 <div align="center">
-<sub>Figura 43 - Tela de dashboard</sub>
+<sub>Figura 47 - Tela de dashboard</sub>
 <img src="../assets/images/dashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ao clicar em estatisticas o pesquisador tem acesso a um dashboard (Figura 43)com várias curiosidades sobre as respostas obtidas, essa tela também foi pensada para esclarecer da melhor maneira possível o que está sendo proposto.
+&nbsp;&nbsp;&nbsp;&nbsp;Ao clicar em estatisticas o pesquisador tem acesso a um dashboard (Figura 47)com várias curiosidades sobre as respostas obtidas, essa tela também foi pensada para esclarecer da melhor maneira possível o que está sendo proposto.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Por fim, segue as mesmas telas mas na versão de computador.
 
 <div align="center">
-<sub>Figura 44 - Tela inicial PC</sub>
+<sub>Figura 48 - Tela inicial PC</sub>
 <img src="../assets/images/documentos/home_pc.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 45 - Tela de login PC</sub>
+<sub>Figura 49 - Tela de login PC</sub>
 <img src="../assets/images/documentos/entrar_pc.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 46 - Tela de cadastro PC</sub>
+<sub>Figura 50 - Tela de cadastro PC</sub>
 <img src="../assets/images/documentos/cadastro_pc.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 47 - Tela de formulário PC</sub>
+<sub>Figura 51 - Tela de formulário PC</sub>
 <img src="../assets/images/telapcnova.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 48 - Tela de relátorio PC</sub>
+<sub>Figura 52 - Tela de relátorio PC</sub>
 <img src="../assets/images/documentos/relatorio_pc.jpg" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 49 - Tela de dashboard PC</sub>
+<sub>Figura 53 - Tela de dashboard PC</sub>
 <img src="../assets/images/teladashboard.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;O fluxo entre as telas (Figura 50) é importante para entender onde cada página vai levar o usuário. A partir dela, é possível determinar o quão ágil a aplicação pode se tornar.
+&nbsp;&nbsp;&nbsp;&nbsp;O fluxo entre as telas (Figura 54) é importante para entender onde cada página vai levar o usuário. A partir dela, é possível determinar o quão ágil a aplicação pode se tornar.
 Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com isso, é possível ter uma navegação muito fluída e fácil, evitando possíveis abandonos da pesquisa por parte de pessoas com poucas habilidades com a tecnologia.
 
 <div align="center">
-<sub>Figura 50 - Fluxo entre telas</sub>
+<sub>Figura 54 - Fluxo entre telas</sub>
 <img src="../assets/images/fluxo.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -933,7 +933,7 @@ Devido ao tamanho do nosso site, poucas telas acabam sendo necessárias, com iss
 &nbsp;&nbsp;&nbsp;&nbsp;Um banco de dados relacional é um tipo de banco de dados que organiza os dados em tabelas compostas por linhas e colunas, onde as relações entre essas tabelas são estabelecidas através de chaves primárias e estrangeiras. Cada linha em uma tabela representa uma entrada única de dados e cada coluna representa um atributo específico desses dados [[17]](#7-referências-sprints-1-a-5).
 
 <div align="center">
-<sub>Figura 51 - Modelo Relacional</sub>
+<sub>Figura 55 - Modelo Relacional</sub>
 <img src="../assets/images/documentos/modelo_relacional.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1351,18 +1351,18 @@ Além dos principais itens do MVC, nosso projeto também contou com rotas, que s
 * PostgreeSQL: Banco de dados relacional que armazena as informações obtidas dentro do nosso formulário. Ele está sendo utilizado pela facilidade de organização da relação entre os dados.
 * Linguagens: Pensando em uma aplicação *WEB*, o mais interessante é utilizar a "trindade da programação", as linguagens Javascript, HTML e CSS.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Definindo todas as tecnologias, foi necessário o planejamento de como usá-las. Primeiro, foi pensado no público que queríamos atingir, após isso, como nossa aplicação poderia servir a este público e, por fim, os *Wireframes* e *Mockups*(figura 52), para facilitar a visualização do que precisava ser entregue.
+&nbsp;&nbsp;&nbsp;&nbsp;Definindo todas as tecnologias, foi necessário o planejamento de como usá-las. Primeiro, foi pensado no público que queríamos atingir, após isso, como nossa aplicação poderia servir a este público e, por fim, os *Wireframes* e *Mockups*(figura 56), para facilitar a visualização do que precisava ser entregue.
 
 <div align="center">
-<sub>Figura 52 - Mockup de uma das telas</sub>
+<sub>Figura 56 - Mockup de uma das telas</sub>
 <img src="../assets/images/documentos/forms2_mobile.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Pensando no que vai ser entregue, utilizamos o SQLdesigner para modelar as relações entre a aplicação (figura 53). A partir disso, foi possível transferir toda a idealização para a programação.
+&nbsp;&nbsp;&nbsp;&nbsp;Pensando no que vai ser entregue, utilizamos o SQLdesigner para modelar as relações entre a aplicação (figura 57). A partir disso, foi possível transferir toda a idealização para a programação.
 
 <div align="center">
-<sub>Figura 53 - Modelo Relacional</sub>
+<sub>Figura 57 - Modelo Relacional</sub>
 <img src="../assets/images/documentos/modelo_relacional.png" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1494,19 +1494,19 @@ module.exports = {
   'PUT /userForms/:id': 'UserFormsController.update',
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Com todas essas partes prontas, faltava apenas as *views*, ou seja, o *front-end*. Utilizando apenas HTML puro, pensamos na ideia principal que cada tela exigia e montamos a base do que seria entregue (figura 54). 
+&nbsp;&nbsp;&nbsp;&nbsp;Com todas essas partes prontas, faltava apenas as *views*, ou seja, o *front-end*. Utilizando apenas HTML puro, pensamos na ideia principal que cada tela exigia e montamos a base do que seria entregue (figura 58). 
 
 <div align="center">
-<sub>Figura 54 - Rascunho de uma das telas</sub>
+<sub>Figura 58 - Rascunho de uma das telas</sub>
 <img src="../assets/images/documentos/formularioBase.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Finalizando isso, duas coisas foram feitas: a integração do front com o banco de dados e as melhorias no *design*, buscando entregar a versão final de algumas das telas.
-A integração dos formulários foi feita com sucesso, mas com necessidades de algumas melhorias futuras. Apenas uma página recebeu a estilização quase completa(figura 55), a tela inicial.
+A integração dos formulários foi feita com sucesso, mas com necessidades de algumas melhorias futuras. Apenas uma página recebeu a estilização quase completa(figura 59), a tela inicial.
 
 <div align="center">
-<sub>Figura 55 - Rascunho de uma das telas</sub>
+<sub>Figura 59 - Rascunho de uma das telas</sub>
 <img src="../assets/images/documentos/telaEstilizada.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1561,7 +1561,7 @@ module.exports = {
 &nbsp;&nbsp;&nbsp;&nbsp; Seguindo o planejamento e os pontos de melhoria descritos a partir do desenvolvimento da primeira versão *web*, a segunda versão foi um processo evolutivo que visou aprimorar a experiência do usuário, a integração entre o *front-end* e o *back-end*, além de melhorias na organização e estilização das telas já produzidas.
 
 <div align="center">
-<sub>Figura 56 - Tela de login</sub>
+<sub>Figura 60 - Tela de login</sub>
 <img src="../assets/images/documentos/login.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1569,7 +1569,7 @@ module.exports = {
 &nbsp;&nbsp;&nbsp;&nbsp;Essa é a tela de login já estilizada e funcional, seguindo os feedbacks na *review* da sprint 3.
 
 <div align="center">
-<sub>Figura 57 - Nova tela dos formulários</sub>
+<sub>Figura 61 - Nova tela dos formulários</sub>
 <img src="../assets/images/documentos/nullform.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1579,7 +1579,7 @@ module.exports = {
 &nbsp;&nbsp;&nbsp;&nbsp;Na segunda versão da aplicação, um dos principais aprimoramentos foi a inclusão de uma tela de administração, destinada a fornecer aos administradores do sistema ferramentas adicionais para gerenciar e analisar os dados coletados.
 
 <div align="center">
-<sub>Figura 58 - Tela dos administradores </sub>
+<sub>Figura 62 - Tela dos administradores </sub>
 <img src="../assets/images/documentos/telaAdm.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1669,35 +1669,35 @@ module.exports = {
 * Estilização: Buscando entregar um formulário o mais intuitivo possível, as informações anteriores foram centralizadas, o botão de 'OK' só aparece na tela final, e o botão foi trocado para 'ENVIAR', além disso, os simbolos de passagem de formulário eram pouco intuitivos, sendo substituidos pelas palavras "Anterior" e "Próximo". Para satisfação visual, o formulário ja centralizado foi posicionado dentro de um bloco, e ao fundo, uma cor roxa gradiante foi colocada.
 
 <div align="center">
-<sub>Figura 59 - Formulário centralizado e com cores ao fundo</sub>
+<sub>Figura 63 - Formulário centralizado e com cores ao fundo</sub>
 <img src="../assets/images/documentos/proximo.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 60 - Botão de próximo e anterior</sub>
+<sub>Figura 64 - Botão de próximo e anterior</sub>
 <img src="../assets/images/documentos/Anterior.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 61 - Botão de enviar</sub>
+<sub>Figura 65 - Botão de enviar</sub>
 <img src="../assets/images/documentos/enviar.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Além da finalização das tasks propostas na semana anterior, algumas novas funcionalidades foram colocadas, segue os exemplos abaixo:
+&nbsp;&nbsp;&nbsp;&nbsp; Além da finalização das tasks propostas na semana anterior, algumas novas funcionalidades foram colocadas, segue os exemplos abaixo:
 
 * Entre em contato: Agora temos um botão que permite o usuário que queira se tornar um administrador possa entrar em contato com o INSPA
 
 <div align="center">
-<sub>Figura 62 - Entre em contato</sub>
+<sub>Figura 66 - Entre em contato</sub>
 <img src="../assets/images/documentos/entreContato.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
 
 <div align="center">
-<sub>Figura 63 - Email</sub>
+<sub>Figura 67 - Email</sub>
 <img src="../assets/images/documentos/contato.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
@@ -1705,7 +1705,7 @@ module.exports = {
 * Tela de confirmação: Agora, ao enviar um formulário, o usuário recebe um aviso visual que deu tudo certo.
 
 <div align="center">
-<sub>Figura 64 - Tela final</sub>
+<sub>Figura 68 - Tela final</sub>
 <img src="../assets/images/documentos/telaFinal.PNG" width="100%" height="auto">
 <sup>Fonte: Material produzido pelos autores (2024)</sup>
 </div>
