@@ -1858,145 +1858,153 @@ describe('DontWantFormsController', () => {
 
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;Estrutura dos Testes
+### Estrutura dos Testes
 
-&nbsp;&nbsp;&nbsp;&nbsp;Os testes foram organizados da seguinte forma:
+&nbsp;&nbsp;&nbsp;&nbsp; Os testes foram organizados da seguinte forma:
 
 - afterEach:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Restaura o estado original dos objetos stub após cada teste
 
-&nbsp;&nbsp;&nbsp;&nbsp;Métodos Testados:
+- Métodos Testados:
 
-- create
+      create
 
-- getAll
+      getAll
 
-- update
+      update
 
-&nbsp;&nbsp;&nbsp;&nbsp;Resultados dos Testes
+#### Resultados dos Testes
 
 - Método: create
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Sucesso:
 
-- Descrição: Deve criar a resposta com sucesso.
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve criar a resposta com sucesso.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+- Cenário:
 
-- O stub DontWantForm.create foi configurado para resolver REASON.
+      O stub DontWantForm.create foi configurado para resolver REASON.
+    
+      O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
 
-- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+      Requisição req contendo REASON no corpo e um cabeçalho de autorização.
 
-- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+      Execução: Chamado controller.create.
 
-- Execução: Chamado controller.create.
+- Asserções:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+      O resultado deve ser igual a REASON.
+  
+      O stub createStub deve ser chamado uma vez.
+  
+      O stub getUserIdStub deve ser chamado uma vez.
 
-- O resultado deve ser igual a REASON.
-- O stub createStub deve ser chamado uma vez.
-- O stub getUserIdStub deve ser chamado uma vez.
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Falha:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve retornar erro ao criar a resposta.
 
-- Descrição: Deve retornar erro ao criar a resposta.
+- Cenário:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+      O stub DontWantForm.create foi configurado para rejeitar com um erro.
 
-- O stub DontWantForm.create foi configurado para rejeitar com um erro.
+      O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
 
-- O stub sails.helpers.getUserId foi configurado para resolver REASON.id.
+      Requisição req contendo REASON no corpo e um cabeçalho de autorização.
 
-- Requisição req contendo REASON no corpo e um cabeçalho de autorização.
+      Execução: Chamado controller.create.
 
-- Execução: Chamado controller.create.
+- Asserções:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+      Deve lançar um erro.
 
-- Deve lançar um erro.
 - Método: getAll
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Sucesso:
 
-- Descrição: Deve retornar todos os DontWantForms.
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve retornar todos os DontWantForms.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+- Cenário:
 
-- O stub DontWantForm.find foi configurado para resolver uma lista contendo REASON.
+      O stub DontWantForm.find foi configurado para resolver uma lista contendo REASON.
 
-- Requisição req vazia.
-- Resposta res com métodos view e serverError espiados.
-- Execução: Chamado controller.getAll.
+      Requisição req vazia.
+  
+      Resposta res com métodos view e serverError espiados.
+  
+      Execução: Chamado controller.getAll.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+- Asserções:
 
-- O stub findStub deve ser chamado uma vez.
-- O método res.view deve ser chamado uma vez com os parâmetros corretos.
+      O stub findStub deve ser chamado uma vez.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha:
+      O método res.view deve ser chamado uma vez com os parâmetros corretos.
 
-- Descrição: Deve retornar erro ao buscar DontWantForms.
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Falha:
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve retornar erro ao buscar DontWantForms.
 
-- O stub DontWantForm.find foi configurado para rejeitar com um erro.
+- Cenário:
 
-- Requisição req vazia.
+      O stub DontWantForm.find foi configurado para rejeitar com um erro.
 
-- Resposta res com métodos view e serverError espiados.
+      Requisição req vazia.
 
-- Execução: Chamado controller.getAll.
+      Resposta res com métodos view e serverError espiados.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+      Execução: Chamado controller.getAll.
 
-- O stub findStub deve ser chamado uma vez.
-- O método res.serverError deve ser chamado uma vez.
+- Asserções:
+
+      O stub findStub deve ser chamado uma vez.
+
+      O método res.serverError deve ser chamado uma vez.
+
 - Método: update
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Sucesso:
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Sucesso:
 
-- Descrição: Deve atualizar DontWantForm com sucesso.
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve atualizar DontWantForm com sucesso.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+- Cenário:
 
-- O stub DontWantForm.update foi configurado para resolver true.
+      O stub DontWantForm.update foi configurado para resolver true.
 
-- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+      O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
 
-- Requisição req contendo id no parâmetro e reason no corpo.
+      Requisição req contendo id no parâmetro e reason no corpo.
 
-- Resposta res com métodos json e serverError espiados.
+      Resposta res com métodos json e serverError espiados.
 
-- Execução: Chamado controller.update.
+      Execução: Chamado controller.update.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+- Asserções:
 
-- O stub updateStub deve ser chamado uma vez com os parâmetros corretos.
+      O stub updateStub deve ser chamado uma vez com os parâmetros corretos.
 
-- O método res.json deve ser chamado uma vez com os parâmetros corretos.
+      O método res.json deve ser chamado uma vez com os parâmetros corretos.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Caso de Falha
+&nbsp;&nbsp;&nbsp;&nbsp; Caso de Falha:
 
-- Descrição: Deve retornar erro ao atualizar DontWantForm.
+&nbsp;&nbsp;&nbsp;&nbsp; Descrição: Deve retornar erro ao atualizar DontWantForm.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Cenário:
+- Cenário:
 
-- O stub DontWantForm.update foi configurado para rejeitar com um erro.
+      O stub DontWantForm.update foi configurado para rejeitar com um erro.
 
-- O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
+      O stub sails.helpers.toLowerCase foi configurado para resolver 'reason'.
 
-- Requisição req contendo id no parâmetro e reason no corpo.
+      Requisição req contendo id no parâmetro e reason no corpo.
 
-- Resposta res com métodos json e serverError espiados.
+      Resposta res com métodos json e serverError espiados.
 
-- Execução: Chamado controller.update.
+      Execução: Chamado controller.update.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Asserções:
+- Asserções:
 
-- O stub updateStub deve ser chamado uma vez.
+      O stub updateStub deve ser chamado uma vez.
 
-- O método res.serverError deve ser chamado uma vez.
+      O método res.serverError deve ser chamado uma vez.
 
 &nbsp;&nbsp;&nbsp;&nbsp; Este relatório, portanto, resume os objetivos, cenários, execuções e asserções dos testes unitários para o "DontWantFormsController", detalhando o comportamento esperado em cada caso de sucesso e falha.
 
