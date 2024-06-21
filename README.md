@@ -42,7 +42,7 @@
 ## 📝 Link de demonstração
 
 &nbsp;&nbsp;&nbsp;&nbsp;[Link para a aplicação](https://grupo4.onrender.com/).<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Link para o vídeo de demonstração]().
+&nbsp;&nbsp;&nbsp;&nbsp;[Link para o vídeo de demonstração](https://drive.google.com/file/d/1KhNF6A-R9WmRIwpFNk47R1nG7KGLgA41/view?usp=drivesdk).
 
 ## 📁 Estrutura de pastas
 
